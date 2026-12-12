@@ -102,22 +102,22 @@ Purified Hand | Worth: 10 | Demand: 5/5 | Status: LC CM
 Energy Nature Scroll | Worth: 10 | Demand: 5/5 | Status: BM
 Scroll of Mantis Kick | Worth: 5 | Demand: 1/5 | Status: WB
 Scroll of Acid Spit | Worth: 5 | Demand: 1/5 | Status: WB
-Demon Finger | Worth: 1 | Demand: 5/5 | Status: LC CM SP
+
 
 ==================================================
 THE TRADING SITE - GAMEPASSES
 ==================================================
-Item Notifier | Worth: 225 | Demand: 5/6 | Status: RBX - Robux ($)
-Heavenly Restriction | Worth: 150 | Demand: 5/5 | Status: RBX - Robux ($)
-Innate Bag | Worth: 125 | Demand: 5/6 | Status: RBX - Robux ($)
-Premium Battlepass | Worth: 100 | Demand: 5/5 | Status: RBX - Robux ($)
-500 spins | Worth: 100 | Demand: 5/5 | Status: RBX - Robux ($)
-250 spins | Worth: 65 | Demand: 5/5 | Status: RBX - Robux ($)
-100 spins | Worth: 20 | Demand: 5/5 | Status: RBX - Robux ($)
-50 spins | Worth: 20 | Demand: 5/5 | Status: RBX - Robux ($)
-4th Innate Slot | Worth: 50 | Demand: 6/5 | Status: RBX - Robux ($)
-3rd Innate Slot | Worth: 50 | Demand: 6/5 | Status: RBX - Robux ($)
-Skip spins | Worth: 30 | Demand: 5/5 | Status: RBX - Robux ($)
+Item Notifier | Worth: 225DF | Demand: 5/6 | Status: RBX - Robux ($)
+Heavenly Restriction | Worth: 150DF | Demand: 5/5 | Status: RBX - Robux ($)
+Innate Bag | Worth: 125DF | Demand: 5/6 | Status: RBX - Robux ($)
+Premium Battlepass | Worth: 100DF | Demand: 5/5 | Status: RBX - Robux ($)
+500 spins | Worth: 100DF | Demand: 5/5 | Status: RBX - Robux ($)
+250 spins | Worth: 65DF | Demand: 5/5 | Status: RBX - Robux ($)
+100 spins | Worth: 20DF | Demand: 5/5 | Status: RBX - Robux ($)
+50 spins | Worth: 20DF | Demand: 5/5 | Status: RBX - Robux ($)
+4th Innate Slot | Worth: 50DF | Demand: 6/5 | Status: RBX - Robux ($)
+3rd Innate Slot | Worth: 50DF | Demand: 6/5 | Status: RBX - Robux ($)
+Skip spins | Worth: 30DF | Demand: 5/5 | Status: RBX - Robux ($)
 
 ==================================================
 THE TRADING SITE - SETS
