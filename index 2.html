@@ -1,0 +1,1490 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090b10">
+<title>JJI AI</title>
+
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#090b10;
+  --panel:#10141c;
+  --panel2:#151b25;
+  --line:#252d3a;
+  --text:#eef2f8;
+  --muted:#8d98aa;
+  --accent:#dce7f7;
+  --user:#202a39;
+  --danger:#ff7777;
+  --accent-main:#9bb8e8;
+  --accent-soft:#25364f;
+  --accent-glow:rgba(155,184,232,.16);
+}
+
+*{box-sizing:border-box}
+
+html,body{
+  width:100%;
+  height:100%;
+  min-height:0;
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  overflow:hidden;
+}
+
+button,textarea,input{font:inherit}
+button{cursor:pointer;color:inherit}
+button:focus-visible,textarea:focus-visible,input:focus-visible{
+  outline:2px solid var(--accent-main);
+  outline-offset:3px;
+}
+
+.app{
+  width:100%;
+  height:100vh;
+  height:100dvh;
+  min-height:0;
+  display:grid;
+  grid-template-columns:280px minmax(0,1fr);
+  overflow:hidden;
+  background:var(--bg);
+}
+
+.sidebar{
+  background:#0d1118;
+  border-right:1px solid var(--line);
+  display:flex;
+  flex-direction:column;
+  padding:18px 14px;
+  min-width:0;
+  min-height:0;
+  overflow:hidden;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  padding:4px 7px 20px;
+  flex-shrink:0;
+}
+
+.logo,.welcome-mark{
+  background:linear-gradient(145deg,#e7edf7,#8496b0);
+  color:#101722;
+  display:grid;
+  place-items:center;
+  font-weight:900;
+}
+
+.logo{
+  height:34px;
+  width:34px;
+  border-radius:11px;
+  letter-spacing:-1px;
+}
+
+.brand-name{font-weight:750;letter-spacing:.2px}
+.brand-sub{font-size:11px;color:var(--muted);margin-top:1px}
+
+.new-chat{
+  border:1px solid #354153;
+  background:#171e29;
+  border-radius:11px;
+  padding:11px 12px;
+  text-align:left;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-weight:650;
+  margin-bottom:20px;
+  flex-shrink:0;
+}
+
+.new-chat:hover,.icon-btn:hover,.nav-btn:hover{
+  background:#202938;
+}
+
+.section-label{
+  font-size:10px;
+  letter-spacing:1.5px;
+  color:#778397;
+  font-weight:750;
+  padding:0 9px 8px;
+  flex-shrink:0;
+}
+
+.chat-list{
+  overflow-y:auto;
+  overflow-x:hidden;
+  flex:1;
+  min-height:0;
+  overscroll-behavior:contain;
+  -webkit-overflow-scrolling:touch;
+}
+
+.chat-item{
+  width:100%;
+  border:0;
+  background:transparent;
+  text-align:left;
+  padding:9px 10px;
+  border-radius:9px;
+  color:#b9c3d1;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  font-size:13px;
+}
+
+.chat-item.active{background:#1b2431;color:#fff}
+.chat-item:hover{background:#171f2b}
+
+.sidebar-bottom{
+  border-top:1px solid var(--line);
+  padding-top:12px;
+  flex-shrink:0;
+}
+
+.nav-btn{
+  width:100%;
+  border:0;
+  background:transparent;
+  text-align:left;
+  padding:10px;
+  border-radius:9px;
+  color:#aab5c5;
+  display:flex;
+  gap:10px;
+  align-items:center;
+  font-size:13px;
+}
+
+.main{
+  min-width:0;
+  min-height:0;
+  height:100%;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  position:relative;
+  background:
+    radial-gradient(ellipse at 50% -20%,#172131 0%,transparent 48%),
+    var(--bg);
+}
+
+.topbar{
+  height:calc(64px + env(safe-area-inset-top));
+  min-height:calc(64px + env(safe-area-inset-top));
+  border-bottom:1px solid rgba(37,45,58,.75);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:env(safe-area-inset-top) 22px 0;
+  flex-shrink:0;
+  position:relative;
+  z-index:2;
+  background:rgba(9,11,16,.55);
+  backdrop-filter:blur(16px);
+  -webkit-backdrop-filter:blur(16px);
+}
+
+.top-left{display:flex;align-items:center;gap:12px}
+.model-label{font-size:13px;font-weight:650}
+.top-actions{display:flex;gap:8px}
+
+.icon-btn{
+  width:36px;
+  height:36px;
+  border:1px solid transparent;
+  background:transparent;
+  border-radius:10px;
+  color:#aab5c5;
+  display:grid;
+  place-items:center;
+}
+
+.mobile-menu{display:none}
+
+.messages{
+  flex:1 1 auto;
+  min-height:0;
+  min-width:0;
+  overflow-y:auto;
+  overflow-x:hidden;
+  padding:34px 20px 24px;
+  scroll-behavior:smooth;
+  overscroll-behavior:contain;
+  -webkit-overflow-scrolling:touch;
+}
+
+.message-wrap{
+  max-width:780px;
+  margin:0 auto 23px;
+  display:flex;
+  gap:12px;
+  align-items:flex-start;
+}
+
+.avatar{
+  width:29px;
+  height:29px;
+  flex:0 0 29px;
+  border-radius:9px;
+  display:grid;
+  place-items:center;
+  font-size:11px;
+  font-weight:800;
+  background:#202b3b;
+  color:#e5edf8;
+}
+
+.message.user .avatar{
+  background:#dce7f7;
+  color:#111927;
+}
+
+.bubble{
+  min-width:0;
+  max-width:100%;
+  padding:2px 0;
+  color:#e2e8f1;
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
+}
+
+.message.user .bubble{
+  background:var(--user);
+  border:1px solid #2c394b;
+  padding:11px 14px;
+  border-radius:14px;
+  color:#f3f6fb;
+}
+
+.message.assistant .bubble{padding-top:3px}
+.message.error .bubble{color:var(--danger)}
+
+.welcome{
+  max-width:680px;
+  margin:8vh auto 0;
+  text-align:center;
+  padding:0 12px;
+}
+
+.welcome-mark{
+  width:54px;
+  height:54px;
+  border-radius:17px;
+  font-size:20px;
+  margin:0 auto 20px;
+}
+
+.welcome h1{
+  font-size:clamp(27px,5vw,39px);
+  line-height:1.13;
+  letter-spacing:-1.3px;
+  margin:0 0 12px;
+}
+
+.welcome p{
+  color:var(--muted);
+  margin:0 auto;
+  max-width:460px;
+}
+
+.suggestions{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
+  margin:30px auto 0;
+  max-width:560px;
+}
+
+.suggestion{
+  background:#111720;
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:13px;
+  text-align:left;
+  color:#c5cfdd;
+  font-size:13px;
+  transition:border-color .15s,background .15s,transform .15s;
+}
+
+.suggestion:hover{
+  border-color:#52627a;
+  background:#151e2b;
+}
+
+.suggestion:active{transform:scale(.985)}
+
+.composer-area{
+  padding:10px 20px max(16px,env(safe-area-inset-bottom));
+  flex-shrink:0;
+  background:linear-gradient(180deg,transparent,rgba(9,11,16,.96) 25%);
+  position:relative;
+  z-index:1;
+}
+
+.composer{
+  max-width:780px;
+  margin:0 auto;
+  border:1px solid #303b4b;
+  background:#111720;
+  border-radius:16px;
+  padding:10px 11px 8px;
+  box-shadow:0 12px 40px #0005;
+  transition:border-color .15s;
+}
+
+.composer:focus-within{border-color:var(--accent-main);box-shadow:0 12px 40px #0005,0 0 0 3px var(--accent-glow)}
+
+.composer textarea{
+  width:100%;
+  resize:none;
+  max-height:180px;
+  min-height:28px;
+  border:0;
+  outline:0;
+  background:transparent;
+  color:var(--text);
+  padding:4px 5px;
+  line-height:1.5;
+}
+
+.composer textarea::placeholder{color:#758195}
+
+.composer-foot{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:4px 1px 0;
+}
+
+.hint{font-size:10px;color:#6f7b8d}
+
+.send{
+  height:36px;
+  width:38px;
+  border:0;
+  border-radius:10px;
+  background:#e2eaf5;
+  color:#111927;
+  display:grid;
+  place-items:center;
+  font-weight:900;
+  transition:opacity .15s,transform .15s;
+}
+
+.send:active{transform:scale(.94)}
+.send:disabled{opacity:.35;cursor:not-allowed}
+
+.disclaimer{
+  text-align:center;
+  color:#697589;
+  font-size:10px;
+  margin:9px auto 0;
+  max-width:780px;
+}
+
+.empty-hidden{display:none!important}
+
+/* Internal information pages */
+
+.page-view{
+  display:none;
+  flex:1 1 0;
+  min-width:0;
+  min-height:0;
+  height:0;
+  overflow-x:hidden;
+  overflow-y:auto;
+  padding:30px 22px 40px;
+  overscroll-behavior-y:contain;
+  -webkit-overflow-scrolling:touch;
+  touch-action:pan-y;
+  scrollbar-width:thin;
+  scrollbar-color:#39475b transparent;
+}
+
+.page-view.active{
+  display:block;
+  flex:1 1 0;
+  min-height:0;
+  height:auto;
+}
+
+.page-inner{
+  width:100%;
+  max-width:820px;
+  margin:0 auto;
+  padding-bottom:18px;
+}
+
+.page-heading{
+  margin:0 0 7px;
+  font-size:clamp(25px,4vw,34px);
+  letter-spacing:-.8px;
+  line-height:1.2;
+}
+
+.page-intro{
+  margin:0 0 24px;
+  color:var(--muted);
+  max-width:680px;
+  line-height:1.7;
+}
+
+.page-card{
+  background:linear-gradient(145deg,#121923,#10151d);
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:18px;
+  margin:0 0 13px;
+}
+
+.page-card h2{
+  font-size:16px;
+  margin:0 0 8px;
+}
+
+.page-card p{
+  color:#bdc7d5;
+  margin:0 0 11px;
+  line-height:1.75;
+}
+
+.page-card p:last-child{margin-bottom:0}
+
+.page-back{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  border:1px solid #354153;
+  background:#171e29;
+  border-radius:10px;
+  padding:9px 12px;
+  margin:0 0 20px;
+  color:#dce7f7;
+  transition:background .15s,border-color .15s;
+}
+
+.page-back:hover{
+  background:#202938;
+  border-color:#52627a;
+}
+
+.completion-list{
+  display:grid;
+  gap:10px;
+}
+
+.completion-item{
+  border:1px solid #293445;
+  background:#0e141d;
+  border-radius:12px;
+  padding:14px 15px;
+  transition:border-color .15s,background .15s;
+}
+
+.completion-item:hover{
+  border-color:#3b4a60;
+  background:#111923;
+}
+
+.completion-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  margin-bottom:9px;
+}
+
+.completion-name{
+  font-weight:650;
+  font-size:13px;
+}
+
+.completion-percent{
+  font-variant-numeric:tabular-nums;
+  color:#cbd8e9;
+  font-size:12px;
+  font-weight:750;
+}
+
+.progress-track{
+  height:7px;
+  border-radius:99px;
+  background:#273141;
+  overflow:hidden;
+}
+
+.progress-fill{
+  height:100%;
+  width:0;
+  background:linear-gradient(90deg,var(--accent-main),#eef4ff);
+  border-radius:99px;
+  transition:width .35s ease;
+}
+
+.completion-note{
+  font-size:12px;
+  color:#9eabbc;
+  margin-top:9px;
+  line-height:1.6;
+}
+
+.completion-summary{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin:0 0 17px;
+  padding:15px;
+  border:1px solid #34445a;
+  background:linear-gradient(120deg,var(--accent-soft),#131b27);
+  border-radius:12px;
+}
+
+.completion-summary strong{font-size:14px}
+.completion-summary span{
+  color:#dce7f7;
+  font-size:13px;
+  font-weight:750;
+}
+
+.about-tabs{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:0 0 16px;
+}
+
+.about-tab{
+  border:1px solid #303d50;
+  background:#111720;
+  color:#aebbd0;
+  border-radius:9px;
+  padding:9px 12px;
+  font-size:12px;
+  transition:background .15s,border-color .15s;
+}
+
+.about-tab:hover{background:#1b2635}
+
+.about-tab.active{
+  background:#253247;
+  border-color:#536985;
+  color:#fff;
+}
+
+.about-section[hidden]{display:none}
+
+/* Settings */
+.settings-grid{display:grid;gap:14px}
+.settings-card{background:linear-gradient(145deg,#121923,#10151d);border:1px solid var(--line);border-radius:15px;padding:18px}
+.settings-card h2{font-size:15px;margin:0 0 5px}
+.settings-card .setting-description{font-size:12px;color:var(--muted);margin:0 0 15px;line-height:1.6}
+.setting-row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 0;border-top:1px solid rgba(57,69,87,.48)}
+.setting-row:first-of-type{border-top:0;padding-top:0}
+.setting-copy{min-width:0}.setting-name{font-size:13px;font-weight:650}.setting-help{font-size:11px;color:var(--muted);margin-top:3px;line-height:1.45}
+.segmented{display:flex;gap:5px;padding:4px;border:1px solid #303d50;background:#0b1017;border-radius:11px;flex-shrink:0}
+.segmented button{border:0;background:transparent;color:#9eabbc;border-radius:8px;padding:8px 11px;font-size:12px}
+.segmented button.active{background:var(--accent-soft);color:#fff;box-shadow:inset 0 0 0 1px var(--accent-main)}
+.accent-options{display:flex;gap:10px;align-items:center}
+.accent-choice{width:29px;height:29px;border:2px solid transparent;border-radius:50%;padding:0;display:grid;place-items:center;background:var(--swatch)}
+.accent-choice.active{outline:2px solid var(--swatch);outline-offset:3px}
+.accent-choice span{width:7px;height:7px;border-radius:50%;background:#fff;opacity:0}
+.accent-choice.active span{opacity:1}
+.switch{position:relative;width:44px;height:26px;flex:0 0 44px}
+.switch input{position:absolute;opacity:0;width:1px;height:1px}
+.switch-track{position:absolute;inset:0;border-radius:99px;background:#303b4b;transition:background .18s}
+.switch-track:after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#dce7f7;transition:transform .18s}
+.switch input:checked+.switch-track{background:var(--accent-main)}
+.switch input:checked+.switch-track:after{transform:translateX(18px);background:#101722}
+.switch input:focus-visible+.switch-track{outline:2px solid var(--accent-main);outline-offset:3px}
+.danger-button{border:1px solid #75434a;background:#28171b;color:#ffb4bb;border-radius:10px;padding:9px 12px;font-size:12px;font-weight:650}
+.danger-button:hover{background:#3a1c22}
+.settings-footnote{font-size:11px;color:#778397;line-height:1.6;margin:13px 2px 0}
+.about-hero{padding:24px;background:radial-gradient(ellipse at 90% 0%,var(--accent-glow),transparent 55%),linear-gradient(145deg,#151e2b,#10151d);border:1px solid #34445a;border-radius:18px;margin:0 0 17px}
+.about-hero .eyebrow{font-size:10px;font-weight:800;letter-spacing:1.7px;text-transform:uppercase;color:var(--accent-main);margin-bottom:10px}
+.about-hero h2{font-size:clamp(23px,4vw,31px);letter-spacing:-.7px;line-height:1.2;margin:0 0 10px}
+.about-hero p{color:#c0ccdc;line-height:1.75;margin:0;max-width:680px}
+.target-date{display:inline-flex;align-items:center;gap:9px;margin-top:18px;padding:10px 13px;border:1px solid #435671;background:#0c1420;border-radius:11px;color:#e5edf8;font-size:13px;font-weight:750}
+.target-date small{font-size:10px;color:#9eabbc;font-weight:550;display:block}
+body.compact .message-wrap{margin-bottom:13px;gap:9px}
+body.compact .message.user .bubble{padding:8px 11px}
+
+body[data-theme="light"]{--bg:#f3f5f8;--panel:#fff;--panel2:#edf1f6;--line:#dce2eb;--text:#17202d;--muted:#657286;--user:#e8eef7;color:var(--text);background:var(--bg)}
+body[data-theme="light"] .app,body[data-theme="light"] .main{background:var(--bg)}
+body[data-theme="light"] .sidebar{background:#fff;border-color:#dce2eb}
+body[data-theme="light"] .topbar{background:rgba(255,255,255,.82);border-color:#dce2eb}
+body[data-theme="light"] .model-label,body[data-theme="light"] .brand-name{color:#17202d}
+body[data-theme="light"] .new-chat,body[data-theme="light"] .page-back{background:#edf1f6;border-color:#d6deea;color:#263449}
+body[data-theme="light"] .nav-btn,body[data-theme="light"] .chat-item{color:#526176}
+body[data-theme="light"] .chat-item.active{background:#e8eef7;color:#17202d}
+body[data-theme="light"] .messages{color:#17202d}
+body[data-theme="light"] .bubble{color:#273449}
+body[data-theme="light"] .message.user .bubble{background:#e8eef7;border-color:#d4deeb;color:#17202d}
+body[data-theme="light"] .avatar{background:#e3eaf4;color:#263449}
+body[data-theme="light"] .composer{background:#fff;border-color:#d2dbe8}
+body[data-theme="light"] .composer textarea{color:#17202d}
+body[data-theme="light"] .composer textarea::placeholder{color:#8995a6}
+body[data-theme="light"] .composer-area{background:linear-gradient(180deg,transparent,rgba(243,245,248,.97) 25%)}
+body[data-theme="light"] .disclaimer,body[data-theme="light"] .hint{color:#788598}
+body[data-theme="light"] .suggestion,body[data-theme="light"] .page-card,body[data-theme="light"] .settings-card{background:#fff;border-color:#dce2eb;color:#263449}
+body[data-theme="light"] .suggestion:hover{background:#f2f5f9}
+body[data-theme="light"] .page-card p,body[data-theme="light"] .setting-description,body[data-theme="light"] .setting-help{color:#5e6b7d}
+body[data-theme="light"] .completion-item{background:#fff;border-color:#dce2eb}
+body[data-theme="light"] .completion-name{color:#263449}
+body[data-theme="light"] .completion-percent{color:#40516a}
+body[data-theme="light"] .progress-track{background:#e3e8ef}
+body[data-theme="light"] .completion-summary{background:#eaf0f8;border-color:#d5dfed;color:#263449}
+body[data-theme="light"] .completion-summary span{color:#40516a}
+body[data-theme="light"] .about-tab,body[data-theme="light"] .segmented{background:#edf1f6;border-color:#dce2eb;color:#526176}
+body[data-theme="light"] .about-tab.active,body[data-theme="light"] .segmented button.active{background:#dfe8f5;color:#17202d}
+body[data-theme="light"] .about-hero{background:linear-gradient(145deg,#eaf0f8,#fff);border-color:#d5dfed}
+body[data-theme="light"] .about-hero p{color:#526176}
+body[data-theme="light"] .target-date{background:#fff;border-color:#d5dfed;color:#263449}
+body[data-theme="light"] .target-date small{color:#657286}
+body[data-theme="light"] .setting-row{border-color:#e4e9f0}
+@media(prefers-color-scheme:light){body[data-theme="system"]{--bg:#f3f5f8;--panel:#fff;--panel2:#edf1f6;--line:#dce2eb;--text:#17202d;--muted:#657286;--user:#e8eef7;color:var(--text);background:var(--bg)}body[data-theme="system"] .app,body[data-theme="system"] .main{background:var(--bg)}body[data-theme="system"] .sidebar,body[data-theme="system"] .composer,body[data-theme="system"] .suggestion,body[data-theme="system"] .page-card,body[data-theme="system"] .settings-card,body[data-theme="system"] .completion-item{background:#fff;border-color:#dce2eb}body[data-theme="system"] .topbar{background:rgba(255,255,255,.82);border-color:#dce2eb}body[data-theme="system"] .new-chat,body[data-theme="system"] .page-back,body[data-theme="system"] .about-tab,body[data-theme="system"] .segmented{background:#edf1f6;color:#263449}body[data-theme="system"] .model-label,body[data-theme="system"] .brand-name,body[data-theme="system"] .completion-name{color:#17202d}body[data-theme="system"] .bubble,body[data-theme="system"] .page-card p,body[data-theme="system"] .setting-help{color:#526176}body[data-theme="system"] .message.user .bubble{background:#e8eef7;color:#17202d;border-color:#d4deeb}body[data-theme="system"] .composer textarea{color:#17202d}body[data-theme="system"] .progress-track{background:#e3e8ef}body[data-theme="system"] .completion-summary{background:#eaf0f8;border-color:#d5dfed;color:#263449}body[data-theme="system"] .completion-summary span{color:#40516a}body[data-theme="system"] .about-hero{background:linear-gradient(145deg,#eaf0f8,#fff);border-color:#d5dfed}body[data-theme="system"] .about-hero p{color:#526176}body[data-theme="system"] .target-date{background:#fff;color:#263449;border-color:#d5dfed}}
+
+
+/* Mobile layout */
+
+@media(max-width:720px){
+  .app{grid-template-columns:minmax(0,1fr)}
+
+  .sidebar{
+    position:fixed;
+    z-index:10;
+    inset:0 auto 0 0;
+    width:min(290px,84vw);
+    padding-top:max(18px,env(safe-area-inset-top));
+    padding-bottom:max(18px,env(safe-area-inset-bottom));
+    transform:translateX(-102%);
+    transition:transform .22s ease;
+    box-shadow:20px 0 60px #0008;
+  }
+
+  .sidebar.open{transform:translateX(0)}
+
+  .mobile-menu{display:grid}
+
+  .topbar{
+    padding-left:13px;
+    padding-right:13px;
+  }
+
+  .messages{
+    padding:24px 14px;
+  }
+
+  .composer-area{
+    padding-left:12px;
+    padding-right:12px;
+  }
+
+  .welcome{margin-top:9vh}
+
+  .suggestions{grid-template-columns:1fr}
+
+  .message-wrap{gap:9px}
+  .hint{display:none}
+
+  .page-view{
+    padding:22px 14px max(36px,env(safe-area-inset-bottom));
+    min-height:0;
+    flex:1 1 0;
+    -webkit-overflow-scrolling:touch;
+    touch-action:pan-y;
+  }
+
+  .page-inner{padding-bottom:20px}
+
+  .page-card{padding:15px}
+
+  .completion-item{padding:13px}
+
+  .completion-summary{
+    align-items:flex-start;
+    flex-direction:column;
+    gap:4px;
+  }
+
+  .about-tabs{gap:7px}
+  .about-tab{padding:9px 10px}
+  .settings-card{padding:15px}
+  .setting-row{align-items:flex-start}
+  .segmented button{padding:8px 9px}
+  .about-hero{padding:19px}
+}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    scroll-behavior:auto!important;
+    transition-duration:.01ms!important;
+    animation-duration:.01ms!important;
+  }
+}
+</style>
+</head>
+
+<body>
+<div class="app">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="logo">J</div>
+      <div>
+        <div class="brand-name">JJI AI</div>
+        <div class="brand-sub">Jujutsu Infinite assistant</div>
+      </div>
+    </div>
+
+    <button class="new-chat" id="newChat">
+      <span>＋</span> New chat
+    </button>
+
+    <div class="section-label">YOUR CHATS</div>
+    <div class="chat-list" id="chatList"></div>
+
+    <div class="sidebar-bottom">
+      <button class="nav-btn" id="settingsBtn">⚙ <span>Settings</span></button>
+      <button class="nav-btn" id="completionBtn">▤ <span>Completion Rate</span></button>
+      <button class="nav-btn" id="aboutBtn">ⓘ <span>About JJI AI</span></button>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <header class="topbar">
+      <div class="top-left">
+        <button class="icon-btn mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
+        <div>
+          <div class="model-label">
+            JJI AI <span style="color:#718096;font-weight:400">/</span> Assistant
+          </div>
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <button class="icon-btn" id="clearBtn" title="Clear current chat" aria-label="Clear current chat">⌫</button>
+      </div>
+    </header>
+
+    <section class="messages" id="messages">
+      <div class="welcome" id="welcome">
+        <div class="welcome-mark">J</div>
+        <h1>What are we working on?</h1>
+        <p>Your Jujutsu Infinite companion. Ask about items, values, builds, trades, and game mechanics.</p>
+
+        <div class="suggestions">
+          <button class="suggestion">Help me evaluate a trade</button>
+          <button class="suggestion">Explain an item or abbreviation</button>
+          <button class="suggestion">Help me build a loadout</button>
+          <button class="suggestion">Compare two items</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="composer-area">
+      <div class="composer">
+        <textarea id="prompt" rows="1" placeholder="Message JJI AI..." aria-label="Message JJI AI"></textarea>
+        <div class="composer-foot">
+          <span class="hint">Enter to send · Shift + Enter for a new line</span>
+          <button class="send" id="sendBtn" aria-label="Send message" disabled>↑</button>
+        </div>
+      </div>
+      <div class="disclaimer">JJI AI can make mistakes. Verify important values and game information.</div>
+    </div>
+
+    <!-- COMPLETION RATE PAGE -->
+
+    <section class="page-view" id="completionPage" aria-label="Completion rate">
+      <div class="page-inner">
+
+        <button class="page-back" data-back-chat>← Back to chat</button>
+
+        <h1 class="page-heading">Completion Rate</h1>
+
+        <p class="page-intro">
+          A transparent overview of how much JJI AI's planned Jujutsu Infinite knowledge has been documented and checked. A 0% category means its information has not been completed yet; it does not mean the feature does not exist in the game.
+        </p>
+
+        <div class="completion-summary">
+          <strong>Trading values are fully complete</strong>
+          <span>Trading coverage: 100%</span>
+        </div>
+
+        <div class="completion-list" id="completionList"></div>
+
+      </div>
+    </section>
+
+    <!-- SETTINGS PAGE -->
+    <section class="page-view" id="settingsPage" aria-label="Settings">
+      <div class="page-inner">
+        <button class="page-back" data-back-chat>← Back to chat</button>
+        <h1 class="page-heading">Settings</h1>
+        <p class="page-intro">Personalize the appearance and behaviour of JJI AI. Your preferences are saved on this device.</p>
+        <div class="settings-grid">
+          <section class="settings-card">
+            <h2>Appearance</h2>
+            <p class="setting-description">Choose how JJI AI looks on this device.</p>
+            <div class="setting-row">
+              <div class="setting-copy"><div class="setting-name">Theme</div><div class="setting-help">Choose dark, light, or follow your device.</div></div>
+              <div class="segmented" id="themeChoices" role="group" aria-label="Theme">
+                <button type="button" data-theme-choice="dark">Dark</button><button type="button" data-theme-choice="light">Light</button><button type="button" data-theme-choice="system">System</button>
+              </div>
+            </div>
+            <div class="setting-row">
+              <div class="setting-copy"><div class="setting-name">Accent colour</div><div class="setting-help">Change highlights and progress indicators.</div></div>
+              <div class="accent-options" role="group" aria-label="Accent colour">
+                <button class="accent-choice" type="button" data-accent-choice="blue" aria-label="Blue accent" style="--swatch:#9bb8e8"><span></span></button>
+                <button class="accent-choice" type="button" data-accent-choice="violet" aria-label="Violet accent" style="--swatch:#b79ae8"><span></span></button>
+                <button class="accent-choice" type="button" data-accent-choice="teal" aria-label="Teal accent" style="--swatch:#80cfc4"><span></span></button>
+              </div>
+            </div>
+          </section>
+          <section class="settings-card">
+            <h2>Chat preferences</h2>
+            <p class="setting-description">Adjust how messages are composed and displayed.</p>
+            <div class="setting-row">
+              <div class="setting-copy"><div class="setting-name">Enter to send</div><div class="setting-help">Press Enter to send. Turn this off to use the send button only.</div></div>
+              <label class="switch"><input id="enterToSendToggle" type="checkbox" aria-label="Enter to send"><span class="switch-track"></span></label>
+            </div>
+            <div class="setting-row">
+              <div class="setting-copy"><div class="setting-name">Compact messages</div><div class="setting-help">Reduce the space between messages.</div></div>
+              <label class="switch"><input id="compactToggle" type="checkbox" aria-label="Compact messages"><span class="switch-track"></span></label>
+            </div>
+          </section>
+          <section class="settings-card">
+            <h2>Chat data</h2>
+            <p class="setting-description">Your conversations are stored locally in this browser on this device.</p>
+            <div class="setting-row">
+              <div class="setting-copy"><div class="setting-name">Clear all conversations</div><div class="setting-help">Permanently remove every saved chat from this device.</div></div>
+              <button class="danger-button" id="clearAllChats" type="button">Clear all chats</button>
+            </div>
+            <p class="settings-footnote">Clearing conversations does not affect the JJI AI backend, knowledge base, or your settings.</p>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT PAGE -->
+
+    <section class="page-view" id="aboutPage" aria-label="About JJI AI">
+      <div class="page-inner">
+
+        <button class="page-back" data-back-chat>← Back to chat</button>
+
+        <h1 class="page-heading">About JJI AI</h1>
+
+        <p class="page-intro">
+          An independent companion project focused on helping players understand Jujutsu Infinite.
+        </p>
+
+        <nav class="about-tabs" aria-label="About page sections">
+          <button class="about-tab active" data-about-tab="overview">Overview</button>
+          <button class="about-tab" data-about-tab="knowledge">Knowledge & coverage</button>
+          <button class="about-tab" data-about-tab="accuracy">Accuracy & limitations</button>
+        </nav>
+
+        <div class="about-section" data-about-section="overview">
+          <article class="page-card">
+            <h2>What is JJI AI?</h2>
+            <p>
+              JJI AI is an independent assistant project made to help players with Jujutsu Infinite. Its goal is to make information about the game easier to find, understand, and use without having to search through scattered notes or remember every detail yourself. Players can use the chat to ask questions, explore game systems, compare items, understand terminology, and think through trading decisions. The experience is designed to feel like a dedicated companion for the game, not a generic chatbot with a JJI label attached.
+            </p>
+            <p>
+              The project is built around a dedicated JJI knowledge base, which gives the assistant structured reference material about the game's progression, quests, bosses, equipment, abilities, mechanics, and player trading. The frontend connects to a dedicated backend so questions can be answered using the supplied conversation history and the project's game-specific information. JJI AI is intended to keep improving as the game changes and its reference material is reviewed.
+            </p>
+          </article>
+        </div>
+
+        <div class="about-section" data-about-section="knowledge" hidden>
+          <article class="page-card">
+            <h2>Knowledge and coverage</h2>
+            <p>
+              JJI AI's information is organized into categories so its coverage can be tracked transparently. Trading values are now marked as 100% complete, with no missing trading entries. Other categories remain listed separately so their research and documentation progress can be expanded without confusing it with the completed trading database.
+            </p>
+            <p>
+              Coverage may include story progression, quests, bosses, missions, investigations, items, weapons, armor, accessories, cursed techniques, skill trees, crafting, materials, drops, locations, game mechanics, events, and trading information. The list is a project roadmap, not a claim that every category is already fully researched.
+            </p>
+          </article>
+        </div>
+
+        <div class="about-section" data-about-section="accuracy" hidden>
+          <article class="page-card">
+            <h2>Accuracy and limitations</h2>
+            <p>
+              JJI AI is an AI assistant, so it can misunderstand a question, miss context, or produce an incorrect answer. Game updates can also make previously correct information outdated. For important decisions—especially trades, rare drops, and progression requirements—check current in-game information and trusted community sources rather than treating an AI response as guaranteed.
+            </p>
+            <p>
+              Completion percentages describe the project's documentation progress, not a guarantee that every individual AI response is perfect. Trading values are fully documented in the current project data, but game updates or newly discovered information can still require revisions. The goal is to be transparent, correct mistakes when they are found, and avoid presenting guesses as confirmed facts. JJI AI's planned date for reaching 100% overall project completion is January 3rd, 2027.
+            </p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script>
+(() => {
+
+  // Live JJI AI Cloudflare Worker endpoint.
+  const API_URL = "https://jji-ai-backend.aholeofmoney8.workers.dev/chat";
+
+  const STORAGE_KEY = "jji-ai-conversations-v1";
+  const MAX_HISTORY = 20;
+  const SETTINGS_KEY = "jji-ai-settings-v1";
+  const DEFAULT_SETTINGS = {theme:"dark",accent:"blue",enterToSend:true,compact:false};
+
+  const $ = id => document.getElementById(id);
+
+  // Storage is best-effort: Safari privacy settings, quota limits, or
+  // corrupted old data must never prevent the chat UI from starting.
+  let storageAvailable = true;
+  let memoryChats = [];
+  let chats = loadChats();
+  let activeId = chats[0]?.id || createChat();
+  let busy = false;
+
+  function loadChats(){
+    try{
+      const raw = window.localStorage.getItem(STORAGE_KEY);
+      if(!raw) return [];
+      const parsed = JSON.parse(raw);
+      if(!Array.isArray(parsed)) return [];
+      return parsed
+        .filter(c => c && typeof c.id === "string")
+        .map(c => ({
+          id: c.id,
+          title: typeof c.title === "string" ? c.title : "New chat",
+          messages: Array.isArray(c.messages)
+            ? c.messages.filter(m => m && ["user","assistant"].includes(m.role) && typeof m.content === "string")
+            : [],
+          updated: Number.isFinite(c.updated) ? c.updated : Date.now()
+        }));
+    }catch(error){
+      storageAvailable = false;
+      return memoryChats;
+    }
+  }
+
+  function persist(){
+    memoryChats = chats;
+    if(!storageAvailable) return;
+    try{
+      window.localStorage.setItem(STORAGE_KEY,JSON.stringify(chats));
+    }catch(error){
+      storageAvailable = false;
+      // Keep the current session usable even if persistent storage fails.
+    }
+  }
+
+  function loadSettings(){
+    try{
+      const saved=JSON.parse(localStorage.getItem(SETTINGS_KEY)||"{}");
+      return {...DEFAULT_SETTINGS,...(saved&&typeof saved==="object"?saved:{})};
+    }catch(error){return {...DEFAULT_SETTINGS}}
+  }
+
+  let settings=loadSettings();
+
+  function saveSettings(){
+    try{localStorage.setItem(SETTINGS_KEY,JSON.stringify(settings))}catch(error){}
+    applySettings();
+  }
+
+  function applySettings(){
+    const theme=settings.theme||"dark";
+    document.body.dataset.theme=theme;
+    document.body.classList.toggle("compact",!!settings.compact);
+    const accents={
+      blue:["#9bb8e8","#25364f","rgba(155,184,232,.16)"],
+      violet:["#b79ae8","#34264f","rgba(183,154,232,.17)"],
+      teal:["#80cfc4","#1f3e3b","rgba(128,207,196,.16)"]
+    };
+    const chosen=accents[settings.accent]||accents.blue;
+    document.documentElement.style.setProperty("--accent-main",chosen[0]);
+    document.documentElement.style.setProperty("--accent-soft",chosen[1]);
+    document.documentElement.style.setProperty("--accent-glow",chosen[2]);
+    document.querySelectorAll("[data-theme-choice]").forEach(button=>{
+      const active=button.dataset.themeChoice===theme;
+      button.classList.toggle("active",active);
+      button.setAttribute("aria-pressed",String(active));
+    });
+    document.querySelectorAll("[data-accent-choice]").forEach(button=>{
+      const active=button.dataset.accentChoice===settings.accent;
+      button.classList.toggle("active",active);
+      button.setAttribute("aria-pressed",String(active));
+    });
+    $("enterToSendToggle").checked=!!settings.enterToSend;
+    $("compactToggle").checked=!!settings.compact;
+  }
+
+  function makeId(){
+    return "chat_"+Date.now().toString(36)+"_"+Math.random().toString(36).slice(2,7);
+  }
+
+  function createChat(){
+    const c={
+      id:makeId(),
+      title:"New chat",
+      messages:[],
+      updated:Date.now()
+    };
+
+    chats.unshift(c);
+    persist();
+    return c.id;
+  }
+
+  function current(){
+    return chats.find(c=>c.id===activeId);
+  }
+
+  function save(){
+    persist();
+    renderChatList();
+  }
+
+  function renderChatList(){
+    const list=$("chatList");
+    list.replaceChildren();
+
+    chats.forEach(c=>{
+      const b=document.createElement("button");
+
+      b.className="chat-item"+(c.id===activeId?" active":"");
+      b.textContent=c.title||"New chat";
+      b.title=c.title||"New chat";
+
+      b.onclick=()=>{
+        activeId=c.id;
+        render();
+        showPage("chat");
+        $("sidebar").classList.remove("open");
+      };
+
+      list.appendChild(b);
+    });
+  }
+
+  function render(){
+    renderChatList();
+
+    const area=$("messages");
+
+    area.querySelectorAll(".message-wrap").forEach(n=>n.remove());
+
+    const c=current();
+
+    $("welcome").classList.toggle("empty-hidden",!!c.messages.length);
+
+    c.messages.forEach(m=>{
+      appendMessage(m.role,m.content,m.error);
+    });
+
+    area.scrollTop=area.scrollHeight;
+  }
+
+  function appendMessage(role,content,error=false){
+    $("welcome").classList.add("empty-hidden");
+
+    const wrap=document.createElement("div");
+    wrap.className="message-wrap message "+role+(error?" error":"");
+
+    const avatar=document.createElement("div");
+    avatar.className="avatar";
+    avatar.textContent=role==="user"?"YOU":"J";
+
+    const bubble=document.createElement("div");
+    bubble.className="bubble";
+    bubble.textContent=content;
+
+    wrap.append(avatar,bubble);
+    $("messages").appendChild(wrap);
+
+    $("messages").scrollTop=$("messages").scrollHeight;
+
+    return bubble;
+  }
+
+  function syncSendButton(){
+    const hasText=!!$("prompt").value.trim();
+    const button=$("sendBtn");
+    button.disabled=busy;
+    button.classList.toggle("ready",hasText&&!busy);
+    button.classList.toggle("busy",busy);
+    button.setAttribute("aria-disabled",String(busy));
+  }
+
+  function setBusy(v){
+    busy=v;
+    $("sendBtn").textContent=v?"…":"↑";
+    syncSendButton();
+  }
+
+  function updateTitle(c){
+    if(c.title==="New chat"&&c.messages.length){
+      c.title=c.messages.find(m=>m.role==="user")?.content.slice(0,34)||"New chat";
+    }
+
+    c.updated=Date.now();
+    chats.sort((a,b)=>b.updated-a);
+    save();
+  }
+
+  async function send(text){
+    text=text.trim();
+
+    if(!text||busy)return;
+
+    const c=current();
+
+    c.messages.push({role:"user",content:text});
+    c.messages=c.messages.slice(-MAX_HISTORY);
+
+    appendMessage("user",text);
+
+    $("prompt").value="";
+    resize();
+    setBusy(true);
+    updateTitle(c);
+
+    const pending=appendMessage("assistant","Thinking…");
+
+    try{
+
+      const history=c.messages.slice(-MAX_HISTORY).map(m=>({
+        role:m.role,
+        content:m.content
+      }));
+
+      const response=await fetch(API_URL,{
+        method:"POST",
+        headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({
+          conversationId:c.id,
+          messages:history
+        })
+      });
+
+      if(!response.ok){
+        throw new Error("Backend returned HTTP "+response.status);
+      }
+
+      const data=await response.json();
+
+      const answer=
+        data.reply||
+        data.response||
+        data.message||
+        data.choices?.[0]?.message?.content;
+
+      if(typeof answer!=="string"||!answer.trim()){
+        throw new Error("The backend response did not contain a reply.");
+      }
+
+      pending.textContent=answer;
+
+      c.messages.push({
+        role:"assistant",
+        content:answer
+      });
+
+      c.messages=c.messages.slice(-MAX_HISTORY);
+      save();
+
+    }catch(err){
+
+      pending.textContent=
+        "I couldn't get a response from JJI AI. Please try again in a moment. ("+err.message+")";
+
+      pending.parentElement.classList.add("error");
+
+      c.messages.push({
+        role:"assistant",
+        content:pending.textContent,
+        error:true
+      });
+
+      c.messages=c.messages.slice(-MAX_HISTORY);
+      save();
+
+    }finally{
+      setBusy(false);
+      $("prompt").focus();
+    }
+  }
+
+  function resize(){
+    const t=$("prompt");
+
+    t.style.height="auto";
+    t.style.height=Math.min(t.scrollHeight,180)+"px";
+
+    syncSendButton();
+  }
+
+  // COMPLETION RATE DATA
+
+  const completionCategories=[
+
+    {name:"Main story",percent:0},
+    {name:"Quests",percent:0},
+    {name:"Bosses",percent:0},
+    {name:"Missions",percent:0},
+    {name:"Investigations",percent:0},
+    {name:"Items & consumables",percent:0},
+    {name:"Weapons",percent:0},
+    {name:"Armor",percent:0},
+    {name:"Accessories",percent:0},
+    {name:"Cursed techniques",percent:0},
+    {name:"Skill trees & abilities",percent:0},
+    {name:"Crafting & recipes",percent:0},
+    {name:"Materials & drops",percent:0},
+    {name:"NPCs & trainers",percent:0},
+    {name:"Locations & exploration",percent:0},
+    {name:"Game mechanics & progression",percent:0},
+    {name:"Events & codes",percent:0},
+
+    {
+      name:"Trading values",
+      percent:100,
+      note:"All currently documented trading-value entries are complete. Nothing is missing from the trading-value list."
+    }
+
+  ];
+
+  function renderCompletion(){
+
+    const list=$("completionList");
+    list.replaceChildren();
+
+    completionCategories.forEach(category=>{
+
+      const item=document.createElement("article");
+      item.className="completion-item";
+
+      const top=document.createElement("div");
+      top.className="completion-top";
+
+      const name=document.createElement("span");
+      name.className="completion-name";
+      name.textContent=category.name;
+
+      const percent=document.createElement("span");
+      percent.className="completion-percent";
+      percent.textContent=category.percent+"%";
+
+      top.append(name,percent);
+
+      const track=document.createElement("div");
+      track.className="progress-track";
+
+      const fill=document.createElement("div");
+      fill.className="progress-fill";
+      fill.style.width=category.percent+"%";
+
+      track.append(fill);
+      item.append(top,track);
+
+      if(category.note){
+        const note=document.createElement("div");
+        note.className="completion-note";
+        note.textContent=category.note;
+        item.append(note);
+      }
+
+      list.append(item);
+    });
+  }
+
+  // PAGE NAVIGATION
+
+  function showPage(page){
+
+    const chatVisible=page==="chat";
+
+    const label=
+      page==="completion"?"Completion Rate":
+      page==="about"?"About JJI AI":
+      page==="settings"?"Settings":
+      "Assistant";
+
+    document.querySelector(".model-label").innerHTML=
+      'JJI AI <span style="color:#718096;font-weight:400">/</span> '+label;
+
+    $("messages").style.display=chatVisible?"block":"none";
+
+    $("completionPage").classList.toggle(
+      "active",
+      page==="completion"
+    );
+
+    $("aboutPage").classList.toggle(
+      "active",
+      page==="about"
+    );
+
+    document.querySelector(".composer-area")
+      .classList.toggle("empty-hidden",!chatVisible);
+
+    $("clearBtn").style.visibility=
+      chatVisible?"visible":"hidden";
+
+    $("sidebar").classList.remove("open");
+
+    // Reset the page scroll position when opening it.
+    if(page==="completion"){
+      renderCompletion();
+      $("completionPage").scrollTop=0;
+    }
+
+    if(page==="about"){
+      $("aboutPage").scrollTop=0;
+    }
+
+    if(chatVisible){
+      $("messages").scrollTop=$("messages").scrollHeight;
+    }
+  }
+
+  function showAboutTab(tab){
+
+    document.querySelectorAll("[data-about-tab]").forEach(b=>{
+      b.classList.toggle("active",b.dataset.aboutTab===tab);
+    });
+
+    document.querySelectorAll("[data-about-section]").forEach(section=>{
+      section.hidden=section.dataset.aboutSection!==tab;
+    });
+
+    $("aboutPage").scrollTop=0;
+  }
+
+  // EVENT LISTENERS
+
+  $("newChat").onclick=()=>{
+    activeId=createChat();
+    render();
+    showPage("chat");
+    $("prompt").focus();
+    $("sidebar").classList.remove("open");
+  };
+
+  $("sendBtn").onclick=()=>send($("prompt").value);
+
+  $("prompt").addEventListener("input",resize);
+
+  $("prompt").addEventListener("keydown",e=>{
+    if(e.key==="Enter"&&!e.shiftKey&&settings.enterToSend){
+      e.preventDefault();
+      send($("prompt").value);
+    }
+  });
+
+  $("menuBtn").onclick=()=>{
+    $("sidebar").classList.toggle("open");
+  };
+
+  $("clearBtn").onclick=()=>{
+    const c=current();
+
+    if(!c)return;
+
+    c.messages=[];
+    c.title="New chat";
+
+    save();
+    render();
+  };
+
+  $("settingsBtn").onclick=()=>showPage("settings");
+
+  document.querySelectorAll("[data-theme-choice]").forEach(button=>{
+    button.onclick=()=>{settings.theme=button.dataset.themeChoice;saveSettings()};
+  });
+
+  document.querySelectorAll("[data-accent-choice]").forEach(button=>{
+    button.onclick=()=>{settings.accent=button.dataset.accentChoice;saveSettings()};
+  });
+
+  $("enterToSendToggle").onchange=event=>{
+    settings.enterToSend=event.target.checked;
+    saveSettings();
+  };
+
+  $("compactToggle").onchange=event=>{
+    settings.compact=event.target.checked;
+    saveSettings();
+  };
+
+  $("clearAllChats").onclick=()=>{
+    if(!window.confirm("Delete all saved JJI AI conversations on this device? This cannot be undone."))return;
+    chats=[];
+    activeId=createChat();
+    render();
+    showPage("chat");
+  };
+
+  $("completionBtn").onclick=()=>{
+    showPage("completion");
+  };
+
+  $("aboutBtn").onclick=()=>{
+    showPage("about");
+    showAboutTab("overview");
+  };
+
+  document.querySelectorAll("[data-back-chat]").forEach(b=>{
+    b.onclick=()=>showPage("chat");
+  });
+
+  document.querySelectorAll("[data-about-tab]").forEach(b=>{
+    b.onclick=()=>showAboutTab(b.dataset.aboutTab);
+  });
+
+  document.querySelectorAll(".suggestion").forEach(b=>{
+    b.onclick=()=>{
+      $("prompt").value=b.textContent;
+      resize();
+      $("prompt").focus();
+    };
+  });
+
+  // Close the mobile navigation with Escape and keep its state accessible.
+  document.addEventListener("keydown",event=>{
+    if(event.key==="Escape")$("sidebar").classList.remove("open");
+  });
+  $("menuBtn").addEventListener("click",()=>{
+    $("menuBtn").setAttribute("aria-expanded",String($("sidebar").classList.contains("open")));
+  });
+
+  // INITIALIZATION
+
+  if(!chats.length){
+    activeId=createChat();
+  }
+
+  applySettings();
+  render();
+  renderCompletion();
+  showPage("chat");
+
+})();
+</script>
+</body>
+</html>
