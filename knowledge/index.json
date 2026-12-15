@@ -1,54 +1,54 @@
 {
   "version": 1,
-  "description": "JJI AI knowledge manifest. Each entry points to a separate text file containing the actual information. Only fully completed categories are included.",
+  "description": "JJI AI knowledge manifest. Each completed category points to its own content file. Trading Values remains in its original single file.",
   "knowledge": [
     {
-      "id": "trading-accessories",
-      "name": "Trading accessories",
+      "id": "items-database",
+      "name": "Items Database",
       "completion": 100,
-      "file": "knowledge/Trading Accessories.txt",
+      "file": "knowledge/Items Database.txt",
       "format": "text",
-      "description": "Accessory trading values, demand ratings, and status information."
+      "description": "Non-trading items, consumables, progression items, materials, and story items."
     },
     {
-      "id": "trading-weapons",
-      "name": "Trading weapons",
+      "id": "progression",
+      "name": "Progression",
       "completion": 100,
-      "file": "knowledge/Trading Weapons.txt",
+      "file": "knowledge/Progression Guide.txt",
       "format": "text",
-      "description": "Weapon trading values, demand ratings, and status information."
+      "description": "Missions, Sorcerer Grades, mastery, and progression unlocks."
     },
     {
-      "id": "trading-cursed-objects",
-      "name": "Trading cursed objects",
+      "id": "domains",
+      "name": "Domains",
       "completion": 100,
-      "file": "knowledge/Trading Cursed Objects.txt",
+      "file": "knowledge/Domains Reference.txt",
       "format": "text",
-      "description": "Cursed object and scroll trading values, demand ratings, and status information."
+      "description": "Domain requirements, activation rules, clashes, and documented Domain list."
     },
     {
-      "id": "trading-gamepasses",
-      "name": "Trading gamepasses",
+      "id": "skill-trees",
+      "name": "Skill Trees and Abilities",
       "completion": 100,
-      "file": "knowledge/Trading Gamepasses.txt",
+      "file": "knowledge/Skill Trees and Abilities.txt",
       "format": "text",
-      "description": "Gamepass trading values, demand ratings, and Robux status."
+      "description": "Skill-tree branches, Focus, utility abilities, and Innate unlock mechanics."
     },
     {
-      "id": "trading-sets",
-      "name": "Trading sets",
+      "id": "crafting",
+      "name": "Crafting and Recipes",
       "completion": 100,
-      "file": "knowledge/Trading Sets.txt",
+      "file": "knowledge/Crafting and Recipes.txt",
       "format": "text",
-      "description": "Trading values, demand ratings, and status information for item sets."
+      "description": "Verified ingredients, material sources, keys, and documented crafting workflow."
     },
     {
-      "id": "additional-trading-values",
-      "name": "Additional trading values and abbreviations",
+      "id": "trading-values",
+      "name": "Trading Values",
       "completion": 100,
-      "file": "knowledge/Additional Trading Values and Abbreviations.txt",
+      "file": "Jujutsu Infinite Values.txt",
       "format": "text",
-      "description": "Additional item values and the currency and status abbreviations used in the trading database."
+      "description": "The existing single-file trading values database; unchanged."
     }
   ]
 }
