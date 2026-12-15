@@ -1,0 +1,11 @@
+THE TRADING SITE - SETS
+==================================================
+Unob Set | Worth: 8000 | Demand: 10/10 | Status: UNOB
+Dark Heian Set | Worth: 3500 | Demand: 5/5 | Status: UNOB
+Hollow Set + Hollow Sword | Worth: 700 | Demand: 8/5 | Status: SEC
+Hollow Purple Armor Set | Worth: 250 | Demand: 7/5 | Status: SEC
+Festive Set | Worth: 160 | Demand: 5/5 | Status: EV
+Fortune Set | Worth: 120 | Demand: 5/5 | Status: WB
+Lapse Blue Armor Set | Worth: 110 | Demand: 5/5 | Status: -
+Reversal Red Armor Set | Worth: 110 | Demand: 5/5 | Status: -
+Frost Armor Set | Worth: 50 | Demand: 5/5 | Status: -
