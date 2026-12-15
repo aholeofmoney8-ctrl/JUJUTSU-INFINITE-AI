@@ -1,0 +1,69 @@
+JUJUTSU INFINITE — ITEMS DATABASE
+Reviewed: 2026-12-15
+Scope: non-trading item reference. Trading values remain in the single existing root file: Jujutsu Infinite Values.txt.
+
+OVERVIEW
+The public item reference separates items into consumables, ingredients/materials, boss materials, progression items, story items, and unobtainable/legacy items. Many consumables come from chests; specific materials are associated with regions, quests, investigations, or boss rewards.
+
+CONSUMABLES
+• Dorayaki — temporary EXP boost (+25% for up to 10 minutes in the public listing).
+• Mastery Talisman — raises mastery by half a level for all Innate Techniques.
+• Damage Vial — listed as +15% damage for 2 minutes.
+• Health Vial — listed as +8% HP in PvE; 2-minute cooldown.
+• Agility Vial — listed as +30% running speed and jump height for 2 minutes.
+• Focus Vial — listed as +15% Focus gain for 2 minutes.
+• Luck Vial — listed as +5% Luck for 2 minutes.
+• Damage Gourd — listed as +50% damage for 2 minutes.
+• Focus Gourd — listed as +50% Focus gain for 2 minutes.
+• Rage Gourd — listed as +40% damage and -40% defense for 5 minutes; the reference also describes a small heal and Focus gain on defeating an enemy while active.
+• Fortune Gourd — listed as +100% Luck and 2x cash/EXP for the next mission, raid, or investigation; consumed when that activity's rewards are received.
+• Beckoning Cats — boost Luck for the next 10 chests: Withered +10%, Wooden +20%, Polished +30%, Golden +50%.
+• White Lotus — prevents common loot from appearing in the next chest.
+• Sapphire Lotus — makes the next chest rare-rarity or higher.
+• Jade Lotus — makes the next chest legendary-rarity or higher.
+• Iridescent Lotus — described as guaranteeing special-grade-or-higher loot in the next chest.
+
+SOURCE CONFLICTS
+Public item pages disagree about Takoyaki: one entry describes a temporary Focus-gain boost, while another describes a temporary Mastery boost. Do not treat either exact effect as confirmed until checked in-game. The Iridescent Lotus entry also has inconsistent wording; its intended effect is described as special-grade-or-higher chest loot.
+
+INGREDIENTS AND MATERIALS
+• Paper Talisman — open-world pickup; currently described as granting EXP and having no crafting purpose.
+• Cursebloom — associated with the Swamp, away from Zen Forest; used in concoctions.
+• Spring Puff — associated with Zen Forest; used in recipes related to agility or nature.
+• Frost Petal — associated with the Tundra; used in frost-related crafting and sometimes appears in Daily Quest objectives.
+
+BOSS / INVESTIGATION MATERIALS
+• Cursed Fragment — associated with Finger Bearer rewards.
+• Cursed Tentacle — associated with Ocean Curse rewards.
+• Transfigured Human — associated with Soul Curse rewards.
+• Volcanic Ash — associated with Volcano Curse rewards.
+• Heavenly Chains — associated with Sorcerer Killer rewards.
+• Demon Blob — associated with Heian Imaginary Demon rewards; also referenced in the Frost Sorcerer questline.
+• Cursed School Key, Yasohachi Bridge Key, Tokyo Subway Key, Eerie Farm Key, Detention Center Key — investigation rewards associated with unlocking their corresponding boss stages and related crafting access.
+
+PROGRESSION ITEMS
+• Domain Shard — unlocks one eligible Innate Technique Domain Expansion. Listed acquisition sources include chests, map spawns, and the Curse Market. One shard unlocks one Domain.
+• Demon Finger — main Curse Market currency; listed from chests, missions, investigations, and boss raids.
+• Mission Essence — used for Sorcerer Grade promotions and some Curse Market exchanges; listed from boss chests, Volcano Curse drops, and quest rewards.
+• Maximum Scroll — unlocks an eligible Innate Technique Maximum; listed from chests, map spawns, the Curse Market, and a storyline reward.
+• Energy Nature Scroll — grants a random Energy Nature. Listed examples: Dense, Concussive, Wet, Flaming, Rough, and Electric.
+• Purified Curse Hand — permanently increases stat points and grants a random cosmetic awakening; later uses allow a choice between retaining the stat benefit or cosmetic.
+• Mastery Scroll — grants 15 mastery levels to a selected Innate Technique or eligible equipment mastery.
+
+STORY ITEMS
+• Dimensional Finger — enables entry to Dimensional Rifts unlocked through story progression.
+• Dimensional Maximum Scroll — unlocks a Maximum for an eligible technique; listed as a storyline reward after the second Volcano Curse fight at level 360+ and described as untradeable.
+
+UNOBTAINABLE / LEGACY ITEMS
+The public Items page has a separate category for event, code, and tester-era items. Status can change if an event returns; check current announcements before treating an item as permanently unobtainable.
+
+REFERENCE NOTES
+This is a structured reference, not a live drop-rate feed. Exact drop rates and item effects can change. Conflicts are recorded instead of guessed.
+
+SOURCES
+https://jujutsuinfinite.fandom.com/wiki/Items
+https://jujutsuinfinite.fandom.com/wiki/Consumable_Items
+https://jujutsuinfinite.fandom.com/wiki/Progression_Items
+https://jujutsuinfinite.fandom.com/wiki/Story_Items
+https://jujutsuinfinite.fandom.com/wiki/Ingredients_-_Material
+https://jujutsuinfinite.fandom.com/wiki/Boss_Items
