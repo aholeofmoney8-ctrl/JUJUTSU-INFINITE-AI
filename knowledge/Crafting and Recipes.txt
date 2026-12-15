@@ -1,0 +1,48 @@
+JUJUTSU INFINITE — CRAFTING AND RECIPES
+Reviewed: 2026-12-15
+
+OVERVIEW
+Crafting uses materials collected from the open world, quests, investigations, and boss rewards. Public references describe ingredient materials as inputs for concoctions and equipment-related crafting. Boss-specific materials are tied to the encounter that drops them.
+
+KNOWN INGREDIENTS
+• Paper Talisman — found in the open world; currently described as an EXP-granting pickup rather than a crafting ingredient.
+• Cursebloom — associated with the Swamp, away from Zen Forest; described as an ingredient for concoctions.
+• Spring Puff — associated with Zen Forest; used in recipes related to agility or nature.
+• Frost Petal — associated with the Tundra; described as an ingredient for frost-related crafting and sometimes a Daily Quest objective.
+
+BOSS-LINKED MATERIALS
+• Cursed Fragment — Finger Bearer reward material.
+• Cursed Tentacle — Ocean Curse reward material.
+• Transfigured Human — Soul Curse reward material.
+• Volcanic Ash — Volcano Curse reward material.
+• Heavenly Chains — Sorcerer Killer reward material.
+• Demon Blob — Heian Imaginary Demon reward material; also has a stated Frost Sorcerer questline use.
+
+INVESTIGATION KEYS
+The Items reference lists these keys as investigation chest rewards:
+• Cursed School Key
+• Yasohachi Bridge Key
+• Tokyo Subway Key
+• Eerie Farm Key
+• Detention Center Key
+
+The keys unlock their corresponding boss stages and are also associated with crafting access for content tied to those stages.
+
+BOSS-MATERIAL EXCHANGE
+A public crafting reference describes collecting 100 units of a corresponding boss material as a guaranteed/pity-style crafting exchange for a boss-linked item. The exact output depends on the material and associated encounter. Treat the 100-material exchange as a documented pattern, not a universal rule for every recipe.
+
+CRAFTING WORKFLOW
+1. Identify the activity, region, or encounter associated with the needed material.
+2. Collect the required ingredient or boss-linked material.
+3. Check the matching crafting interface or stage-specific access requirement.
+4. Confirm the exact recipe and quantity in-game before spending rare materials.
+5. Keep quest/progression materials separate from ordinary crafting ingredients; some materials unlock access or progression rather than being freely interchangeable.
+
+RECIPE-COVERAGE NOTE
+The public pages reviewed provide ingredient locations, material-to-encounter associations, and a general boss-material exchange rule, but they do not expose a complete, stable text-only table of every current recipe. This file records the system information that could be verified and explicitly avoids inventing missing recipe rows. Recipe outputs and quantities should be checked in the live crafting interface.
+
+SOURCES
+https://jujutsuinfinite.fandom.com/wiki/Crafting_and_Boss_drops
+https://jujutsuinfinite.fandom.com/wiki/Ingredients_-_Material
+https://jujutsuinfinite.fandom.com/wiki/Boss_Items
+https://jujutsuinfinite.fandom.com/wiki/Items
