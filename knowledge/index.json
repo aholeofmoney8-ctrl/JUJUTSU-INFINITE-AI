@@ -1,14 +1,54 @@
 {
   "version": 1,
-  "description": "JJI AI knowledge manifest. Only categories marked 100% in the Completion Rate page belong here.",
+  "description": "JJI AI knowledge manifest. Each entry points to a separate text file containing the actual information. Only fully completed categories are included.",
   "knowledge": [
     {
-      "id": "trading-values",
-      "name": "Trading values",
+      "id": "trading-accessories",
+      "name": "Trading accessories",
       "completion": 100,
-      "file": "Jujutsu Infinite Values.txt",
+      "file": "knowledge/Trading Accessories.txt",
       "format": "text",
-      "description": "Complete trading values database: accessories, weapons, cursed objects, gamepasses, sets, Demon Finger values and abbreviations."
+      "description": "Accessory trading values, demand ratings, and status information."
+    },
+    {
+      "id": "trading-weapons",
+      "name": "Trading weapons",
+      "completion": 100,
+      "file": "knowledge/Trading Weapons.txt",
+      "format": "text",
+      "description": "Weapon trading values, demand ratings, and status information."
+    },
+    {
+      "id": "trading-cursed-objects",
+      "name": "Trading cursed objects",
+      "completion": 100,
+      "file": "knowledge/Trading Cursed Objects.txt",
+      "format": "text",
+      "description": "Cursed object and scroll trading values, demand ratings, and status information."
+    },
+    {
+      "id": "trading-gamepasses",
+      "name": "Trading gamepasses",
+      "completion": 100,
+      "file": "knowledge/Trading Gamepasses.txt",
+      "format": "text",
+      "description": "Gamepass trading values, demand ratings, and Robux status."
+    },
+    {
+      "id": "trading-sets",
+      "name": "Trading sets",
+      "completion": 100,
+      "file": "knowledge/Trading Sets.txt",
+      "format": "text",
+      "description": "Trading values, demand ratings, and status information for item sets."
+    },
+    {
+      "id": "additional-trading-values",
+      "name": "Additional trading values and abbreviations",
+      "completion": 100,
+      "file": "knowledge/Additional Trading Values and Abbreviations.txt",
+      "format": "text",
+      "description": "Additional item values and the currency and status abbreviations used in the trading database."
     }
   ]
 }
