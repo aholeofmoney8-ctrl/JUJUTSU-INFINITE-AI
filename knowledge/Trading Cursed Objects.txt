@@ -1,18 +1,1 @@
-THE TRADING SITE - CURSED OBJECTS
-==================================================
-Sleigh Brigade Skill Scroll | Worth: 800 | Demand: 7.5/8 | Status: EV
-Healing Frost Skill Scroll | Worth: 800 | Demand: 6/6 | Status: EV
-Scroll of Absolute Zero | Worth: 130 | Demand: 5/6 | Status: UNOB BP
-Scroll of Golden Wind | Worth: 100 | Demand: 6/5 | Status: EV
-Snow Brigade Skill Scroll | Worth: 100 | Demand: 7/5 | Status: EV UNOB
-Scroll of Overwhelming Cursed Energy | Worth: 60 | Demand: 5/5 | Status: -
-Domain Shard | Worth: 55 | Demand: 7/5 | Status: WB
-Maximum Scroll | Worth: 50 | Demand: 5/5 | Status: LC CM
-Scroll of Demonic Hellstomp | Worth: 30 | Demand: 5/5 | Status: BM
-Purified Hand | Worth: 10 | Demand: 5/5 | Status: LC CM
-Energy Nature Scroll | Worth: 10 | Demand: 5/5 | Status: BM
-Scroll of Mantis Kick | Worth: 5 | Demand: 1/5 | Status: WB
-Scroll of Acid Spit | Worth: 5 | Demand: 1/5 | Status: WB
-
-
-==================================================
+DEPRECATED — This split trading file is not used by JJI AI. The canonical trading database remains in the single root file: Jujutsu Infinite Values.txt.
