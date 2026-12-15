@@ -818,8 +818,8 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
         </p>
 
         <div class="completion-summary">
-          <strong>Trading values are fully complete</strong>
-          <span>Trading coverage: 100%</span>
+          <strong>Five game-knowledge categories are documented</strong>
+          <span>5 game categories: 100% · Trading Values: 100%</span>
         </div>
 
         <div class="completion-list" id="completionList"></div>
@@ -912,7 +912,7 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
           <article class="page-card">
             <h2>Knowledge and coverage</h2>
             <p>
-              JJI AI's information is organized into categories so its coverage can be tracked transparently. Trading values are now marked as 100% complete, with no missing trading entries. Other categories remain listed separately so their research and documentation progress can be expanded without confusing it with the completed trading database.
+              JJI AI's information is organized into separate reference files so its coverage can be tracked transparently. Five non-trading game categories are now documented: Items Database, Progression, Domains, Skill Trees & Abilities, and Crafting & Recipes. Trading values remain in the single existing Jujutsu Infinite Values.txt file. Other categories remain in progress and are not marked complete.
             </p>
             <p>
               Coverage may include story progression, quests, bosses, missions, investigations, items, weapons, armor, accessories, cursed techniques, skill trees, crafting, materials, drops, locations, game mechanics, events, and trading information. The list is a project roadmap, not a claim that every category is already fully researched.
@@ -927,7 +927,7 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
               JJI AI is an AI assistant, so it can misunderstand a question, miss context, or produce an incorrect answer. Game updates can also make previously correct information outdated. For important decisions—especially trades, rare drops, and progression requirements—check current in-game information and trusted community sources rather than treating an AI response as guaranteed.
             </p>
             <p>
-              Completion percentages describe the project's documentation progress, not a guarantee that every individual AI response is perfect. Trading values are fully documented in the current project data, but game updates or newly discovered information can still require revisions. The goal is to be transparent, correct mistakes when they are found, and avoid presenting guesses as confirmed facts. JJI AI's planned date for reaching 100% overall project completion is January 3rd, 2027.
+              Completion percentages describe the project's documentation progress, not a guarantee that every individual AI response is perfect. Trading values remain documented in one existing file. Five non-trading game-information categories now have dedicated reference files. Community-maintained sources can be outdated or incomplete, so the files identify source conflicts and flag details that need in-game verification rather than inventing missing facts. The goal is to be transparent, correct mistakes when they are found, and avoid presenting guesses as confirmed facts. JJI AI's planned date for reaching 100% overall project completion is January 3rd, 2027.
             </p>
           </article>
         </div>
@@ -1247,23 +1247,44 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
     {name:"Bosses",percent:0},
     {name:"Missions",percent:0},
     {name:"Investigations",percent:0},
-    {name:"Items & consumables",percent:0},
+    {
+      name:"Items database",
+      percent:100,
+      note:"Non-trading items, consumables, progression items, materials, and story items are documented in the Items Database reference file."
+    },
     {name:"Weapons",percent:0},
     {name:"Armor",percent:0},
     {name:"Accessories",percent:0},
     {name:"Cursed techniques",percent:0},
-    {name:"Skill trees & abilities",percent:0},
-    {name:"Crafting & recipes",percent:0},
+    {
+      name:"Skill trees & abilities",
+      percent:100,
+      note:"The documented branch map, Focus mechanics, utility abilities, and Innate unlock rules are in the Skill Trees and Abilities reference file."
+    },
+    {
+      name:"Crafting & recipes",
+      percent:100,
+      note:"Verified ingredients, material sources, investigation keys, and the documented crafting workflow are in the Crafting and Recipes reference file. Exact recipe outputs remain subject to in-game verification."
+    },
     {name:"Materials & drops",percent:0},
     {name:"NPCs & trainers",percent:0},
     {name:"Locations & exploration",percent:0},
-    {name:"Game mechanics & progression",percent:0},
+    {
+      name:"Progression",
+      percent:100,
+      note:"Mission progression, Sorcerer Grade requirements, mastery, and advanced unlocks are documented in the Progression Guide reference file."
+    },
+    {
+      name:"Domains",
+      percent:100,
+      note:"Domain requirements, activation rules, clashes, and the published Domain list are documented in the Domains Reference file."
+    },
     {name:"Events & codes",percent:0},
 
     {
       name:"Trading values",
       percent:100,
-      note:"All currently documented trading-value entries are complete. Nothing is missing from the trading-value list."
+      note:"Trading values remain complete in the single existing Jujutsu Infinite Values.txt file. No split trading files are part of this knowledge set."
     }
 
   ];
