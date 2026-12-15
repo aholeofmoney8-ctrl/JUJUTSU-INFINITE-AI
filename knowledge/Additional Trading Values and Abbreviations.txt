@@ -1,0 +1,28 @@
+==================================================
+ADDITIONAL TRADING VALUES
+==================================================
+
+Hellsplitter | Worth: 100 DF
+Undead Monarch Set | Worth: 150 DF
+Undead Monarch Set + Weapon | Worth: 250 DF
+Undead Monarch Helmet | Worth: 50 DF
+Undead Monarch Leggings | Worth: 50 DF
+Undead Monarch Chest Plate | Worth: 50 DF
+
+==================================================
+CURRENCY ABBREVIATIONS
+==================================================
+
+DF = Demon Fingers
+DS = Domain Shard
+MS = Maximum Scroll
+
+==================================================
+STATUS ABBREVIATIONS
+==================================================
+
+UNOB = Unobtainable
+EV = Event
+SEC = Six Eyes Calamity
+WB = World Bosses
+RBX = Robux
