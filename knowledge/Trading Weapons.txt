@@ -1,0 +1,23 @@
+THE TRADING SITE - WEAPONS
+==================================================
+Heian Gauntlet | Worth: 3100 | Demand: 6/5 | Status: UNOB
+Turbo Mask | Worth: 800 | Demand: 7/5 | Status: EV
+Hollow Sword | Worth: 525 | Demand: 6/5 | Status: SEC
+Sword of Lapse Blue | Worth: 250 | Demand: 5/5 | Status: SEC
+Sword of Reversal Red | Worth: 250 | Demand: 5/5 | Status: SEC
+Spiked Gauntlets | Worth: 200 | Demand: 5/5 | Status: CM CT IG
+Hollowed Scythe | Worth: 100 | Demand: 5/5 | Status: -
+Winter Bell | Worth: 100 | Demand: 5/5 | Status: CM CT BR
+Infinity Piercer | Worth: 25 | Demand: 5/5 | Status: CM CT IG
+Inverted Spear of Heaven | Worth: 20 | Demand: 6/5 | Status: CM SP MS
+Vengeance Viscera Scythe | Worth: 5 | Demand: 4/5 | Status: CM CT IG
+Ravenous Axe | Worth: 10 | Demand: 5/5 | Status: CM
+The Impossible Dream | Worth: 5 | Demand: 2/5 | Status: CM
+Playful Cloud | Worth: 2 | Demand: 4/5 | Status: CM CT BR
+Blood Sword | Worth: 2 | Demand: 4/5 | Status: IG
+Spirit Soul | Worth: 2 | Demand: 4/5 | Status: IG
+Electric Staff | Worth: 4 | Demand: 2/5 | Status: CM
+Dragon Bone | Worth: 4 | Demand: 2/5 | Status: CM
+Jet Black Feathered Spear | Worth: 4 | Demand: 2/5 | Status: CM
+
+==================================================
