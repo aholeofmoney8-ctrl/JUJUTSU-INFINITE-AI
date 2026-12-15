@@ -1,0 +1,38 @@
+JUJUTSU INFINITE — DOMAIN EXPANSION REFERENCE
+Reviewed: 2026-12-15
+
+HOW DOMAIN EXPANSION WORKS
+• A Domain Expansion is tied to an eligible Innate Technique.
+• A Domain Shard unlocks one eligible Domain. Not every Innate Technique has a Domain.
+• The public Domains reference says a normal Domain requires a full Domain Meter. The meter fills through dealing or receiving damage.
+• If two Domains activate at the same time, a Domain Clash can occur.
+• A Domain generally cannot be activated while the player is already inside another Domain.
+• Gambler Fever is described as an exception: activation uses a Fever Meter / Jackpot system rather than the ordinary Domain Meter.
+• The Incomplete Domain is a separate unlock described as available after defeating Heian Imaginary Demon at level 420+; it does not require a Domain Shard.
+
+DOCUMENTED DOMAIN NAMES AND EFFECT SUMMARIES
+The public Domains page lists the following names and associates them with Innate Techniques. These are concise summaries of that community reference.
+
+• Unlimited Void — Infinity; temporarily stuns opponents inside and enhances selected moves.
+• Malevolent Shrine — Demon Vessel; applies repeated area effects and enhances the user's damage and defense.
+• Self-Embodiment of Perfection — Soul Manipulation; enhances Soul Touch and applies Transfiguration effects through regular attacks.
+• Idle Death Gamble — Gambler Fever; uses a Fever Meter to trigger Jackpot, improving speed, damage, and selected move behavior.
+• Hometown Memories — Soul King; uses periodic skill checks and builds Soul Style meter when targets fail them.
+• Unequivocal Love — Curse Queen; enhances Rika-related abilities and provides a choice-based special-move mechanic.
+• Raijin — Thunder God; applies a persistent electrical effect and enhances the user's abilities.
+• Celestial Opera — Star Rage; provides enhanced control and maintains maximum Mass meter during its duration.
+• Threefold Affliction — Ancient Construction; enhances selected movement and technique functions and increases damage/defense.
+• Coffin of the Iron Mountain — Volcano; a heat-themed Domain with ongoing area effects.
+• Horizon of the Captivating Skandha — Hydrokinesis; changes the arena and applies Wet status effects.
+• Deadly Sentencing — Judgeman; uses a courtroom-themed judgement mechanic with different outcomes.
+• Time Cell Moon Palace — listed with a timing/reaction mechanic that punishes actions made during its active watch state.
+• Blooming Ocean of Flowers — listed as applying Curse Rose and changing selected ability behavior.
+• Incomplete Domain — basic Domain unlocked through the Heian Imaginary Demon progression route; the reference says it can participate in Domain Clashes.
+
+IMPORTANT LIMITATIONS
+The Domains page is community-maintained and explicitly warns that new Domains may be added. Technique-to-Domain mapping and individual effects should be rechecked after major updates. This file records the published reference list reviewed for this knowledge-base pass, not a guarantee that the list is permanently exhaustive.
+
+SOURCES
+https://jujutsuinfinite.fandom.com/wiki/Domains
+https://jujutsuinfinite.fandom.com/wiki/Domain_Shards
+https://jujutsuinfinite.fandom.com/wiki/Progression_Items
