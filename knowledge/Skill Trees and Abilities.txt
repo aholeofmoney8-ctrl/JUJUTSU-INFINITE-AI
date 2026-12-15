@@ -1,0 +1,55 @@
+JUJUTSU INFINITE — SKILL TREES AND ABILITIES
+Reviewed: 2026-12-15
+
+OVERVIEW
+The Skill Tree / Ability Tree lets players spend stat points earned through leveling to customize their character. Public references describe branches for health, Focus, technique output, physical attributes, Innate Techniques, and Heavenly Restriction-related abilities.
+
+BRANCHES IDENTIFIED IN THE DECEMBER 2026 GUIDE INDEX
+• Health — health and survivability upgrades.
+• Focus — Focus capacity, Focus gain, and Black Flash-related upgrades.
+• Technique — technique-oriented upgrades and utility abilities.
+• Strength — physical-stat upgrades.
+• Innates — unlocks and upgrades for equipped Innate Techniques.
+• Heavenly Restriction — a distinct branch/system for characters using Heavenly Restriction.
+
+The December 2026 guide index lists these six branch labels. An older detailed Fandom page describes five main branches and warns that some information is outdated. Use the six-branch index as the category map, but verify exact point costs and effects in-game.
+
+FOCUS BRANCH
+The older Skill Tree reference describes Focus as the system that enables Focus and Black Flash:
+• Unlock Focus Tree — grants three Focus bars and access to Black Flash.
+• Focus Token upgrades — increase maximum Focus capacity; the older page lists upgrades to four and then five bars.
+• Focus Increase upgrades — improve Black Flash damage.
+• Total Concentration — after a Black Flash, grants a temporary state that increases damage and reduces cooldowns.
+• Lock In — increases Focus gain.
+• Additional technique-related upgrades are listed in the same section.
+
+TECHNIQUE / UTILITY ABILITIES
+The older public page lists these examples:
+• Cursed Reinforcement — a defensive reinforcement effect.
+• Veil — creates a temporary barrier.
+• Divergent Fist — temporarily changes regular attack behavior.
+• Simple Domain — temporarily counters Domain effects within an area.
+• Hollow Wicker Basket — an anti-Domain option with a restriction on using Innate Techniques while active.
+• Curse Vision — allows the user to see cursed energy in the environment, including Domains.
+• Barrier Mastery — listed as extending Domain duration and changing Domain activation behavior.
+
+INNATE TECHNIQUE UNLOCKS
+• The older Skill Tree page says players can equip up to four Innate Techniques.
+• Each Innate has its own unlockable skills.
+• Unlocks require in-game currency and the required mastery level.
+• Domain Expansions and Maximum skills have separate item requirements: Domain Shards and Maximum Scrolls.
+• Mastery can be built by using the corresponding Innate during missions and other activities, or accelerated with mastery items.
+
+HOW TO READ THE TREE
+• Stat-point upgrades improve selected attributes or abilities.
+• Equippable abilities are distinct from passive upgrades.
+• Innate-specific unlocks depend on the equipped Innate and its mastery.
+• A Domain or Maximum unlock has its own progression-item requirement; it is not simply an ordinary stat-point purchase.
+
+SOURCE QUALITY NOTE
+The Fandom Skill Tree page explicitly warns that some information is outdated. The December 2026 guide index lists six branches, while the older detailed page provides examples and mechanics. Exact costs, percentages, unlock requirements, and branch completeness should be confirmed in the live game after updates.
+
+SOURCES
+https://jujutsuinfinite.fandom.com/wiki/Skill_Tree
+https://jujutsucalc.com/wiki
+https://jujutsuinfinite.fandom.com/wiki/Mastery
