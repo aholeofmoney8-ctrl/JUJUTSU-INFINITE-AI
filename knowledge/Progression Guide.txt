@@ -1,0 +1,55 @@
+JUJUTSU INFINITE — PROGRESSION GUIDE
+Reviewed: 2026-12-15
+
+PROGRESSION LOOP
+A new character begins as a Non-sorcerer. Progress is built through missions, exploration, experience, Sorcerer Grade promotions, mastery, and unlocking advanced technique systems.
+
+LEVELING AND MISSIONS
+• The Mission Board is listed in Zen Forest.
+• Missions provide EXP and rewards scaled to the character's level.
+• Public examples include Exorcise Enemies, Capture Point, Kill Curse User, Kill a Band of Curse Users, and Kill an Unregistered Cursed Spirit.
+• Open-world talisman pickups are also described as useful for early EXP.
+• An older guide describes group rooms with a maximum of 10 players; treat room limits and available activities as update-sensitive.
+
+SORCERER GRADES
+The Clan Head NPC in Zen Forest is listed as the Grade promotion contact. Promotions require money and Mission Essence and unlock higher-level mission ranges.
+
+Publicly listed requirements:
+• Grade 4 — $5,000 and 10 Mission Essence; listed mission range level 60–120.
+• Grade 3 — $50,000 and 10 Mission Essence; mission range level 120–180.
+• Grade 2 — $100,000 and 10 Mission Essence; mission range level 180–240.
+• Grade 1 — $250,000 and 10 Mission Essence; mission range level 240–300.
+• Special Grade — $500,000 and 10 Mission Essence; mission range level 300–480.
+
+These costs and level bands come from a community-maintained progression page. Confirm the current Clan Head prompt before spending currency.
+
+MASTERY
+• Mastery is tracked separately for Innate Techniques and eligible equipment.
+• The public Mastery reference says mastery EXP is earned by using the corresponding ability during missions, investigations, or boss activities.
+• The same reference reports 1,000 mastery EXP per level and a maximum mastery level of 500; these figures may change.
+• Mastery unlocks additional abilities at required levels.
+• Mastery Scrolls and Mastery Talismans accelerate mastery. A Mastery Scroll is listed as granting 15 levels; a Mastery Talisman is listed as granting half a level to all Innate Techniques.
+• The older progression guide distinguishes ordinary and super mastery boosts and says they do not stack.
+
+ADVANCED UNLOCKS
+• Domain Shard — unlocks an eligible Domain. The item reference says it is usable after reaching the level cap and fully mastering the relevant Innate; not every Innate has a Domain.
+• Maximum Scroll — unlocks an eligible Maximum Technique. A storyline source is listed at level 360.
+• Energy Nature Scroll — grants a random Energy Nature.
+• Purified Curse Hand — provides a permanent stat-point benefit and a cosmetic awakening choice.
+• Dimensional Finger — grants access to story-unlocked Dimensional Rifts.
+• Dimensional Maximum Scroll — unlocks an eligible Maximum and is listed as a level-360+ storyline reward after the second Volcano Curse fight.
+
+PRACTICAL CHECKLIST
+1. Use the Mission Board and level-appropriate missions to gain EXP.
+2. Collect open-world talismans while exploring, especially early on.
+3. Visit the Clan Head in Zen Forest when promotion requirements are met.
+4. Use the relevant Innate during activities to build its mastery.
+5. Keep progression items for the system they unlock; a Domain Shard and Maximum Scroll have different purposes.
+6. Confirm current requirements in-game because level bands, costs, and item conditions are patch-sensitive.
+
+SOURCES
+https://jujutsuinfinite.fandom.com/wiki/Progression
+https://jujutsuinfinite.fandom.com/wiki/Mastery
+https://jujutsuinfinite.fandom.com/wiki/Progression_Items
+https://jujutsuinfinite.fandom.com/wiki/Story_Items
+https://jujutsuinfinite.fandom.com/wiki/Domain_Shards
