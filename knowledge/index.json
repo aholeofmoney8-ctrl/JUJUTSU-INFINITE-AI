@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "description": "JJI AI knowledge manifest. Only categories marked 100% in the Completion Rate page belong here.",
+  "knowledge": [
+    {
+      "id": "trading-values",
+      "name": "Trading values",
+      "completion": 100,
+      "file": "Jujutsu Infinite Values.txt",
+      "format": "text",
+      "description": "Complete trading values database: accessories, weapons, cursed objects, gamepasses, sets, Demon Finger values and abbreviations."
+    }
+  ]
+}
