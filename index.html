@@ -766,7 +766,7 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
     </div>
 
     <button class="new-chat" id="newChat">
-      <span>ï¼</span> New chat
+      <span aria-hidden="true">+</span> New chat
     </button>
 
     <div class="section-label">YOUR CHATS</div>
@@ -977,43 +977,76 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
 
   // Storage is best-effort: Safari privacy settings, quota limits, or
   // corrupted old data must never prevent the chat UI from starting.
-  let storageAvailable = true;
-  let memoryChats = [];
-  let chats = loadChats();
-  let activeId = chats[0]?.id || createChat();
+  let chats = [];
+  let activeId = null;
   let busy = false;
 
-  function loadChats(){
+  function normalizeChats(value){
+    if(!Array.isArray(value)) return [];
+    return value
+      .filter(c => c && typeof c.id === "string")
+      .map(c => ({
+        id:c.id,
+        title:typeof c.title === "string" ? c.title : "New chat",
+        messages:Array.isArray(c.messages)
+          ? c.messages.filter(m => m && ["user","assistant"].includes(m.role) && typeof m.content === "string")
+          : [],
+        updated:Number.isFinite(c.updated) ? c.updated : Date.now()
+      }))
+      .sort((a,b)=>b.updated-a.updated);
+  }
+
+  function openChatDB(){
+    return new Promise(resolve=>{
+      if(!window.indexedDB){resolve(null);return;}
+      let request;
+      try{request=window.indexedDB.open("jji-ai-local-data",1);}
+      catch(error){resolve(null);return;}
+      request.onupgradeneeded=()=>{
+        const db=request.result;
+        if(!db.objectStoreNames.contains("app")) db.createObjectStore("app");
+      };
+      request.onsuccess=()=>resolve(request.result);
+      request.onerror=()=>resolve(null);
+      request.onblocked=()=>resolve(null);
+    });
+  }
+
+  async function readIndexedChats(){
+    const db=await openChatDB();
+    if(!db)return [];
+    return new Promise(resolve=>{
+      try{
+        const request=db.transaction("app","readonly").objectStore("app").get("conversations");
+        request.onsuccess=()=>resolve(normalizeChats(request.result));
+        request.onerror=()=>resolve([]);
+      }catch(error){resolve([])}
+    });
+  }
+
+  async function loadChats(){
+    let local=[];
     try{
-      const raw = window.localStorage.getItem(STORAGE_KEY);
-      if(!raw) return [];
-      const parsed = JSON.parse(raw);
-      if(!Array.isArray(parsed)) return [];
-      return parsed
-        .filter(c => c && typeof c.id === "string")
-        .map(c => ({
-          id: c.id,
-          title: typeof c.title === "string" ? c.title : "New chat",
-          messages: Array.isArray(c.messages)
-            ? c.messages.filter(m => m && ["user","assistant"].includes(m.role) && typeof m.content === "string")
-            : [],
-          updated: Number.isFinite(c.updated) ? c.updated : Date.now()
-        }));
-    }catch(error){
-      storageAvailable = false;
-      return memoryChats;
-    }
+      local=normalizeChats(JSON.parse(window.localStorage.getItem(STORAGE_KEY)||"[]"));
+    }catch(error){}
+    const indexed=await readIndexedChats();
+    if(!local.length)return indexed;
+    if(!indexed.length)return local;
+    return (indexed[0].updated>local[0].updated)?indexed:local;
   }
 
   function persist(){
-    memoryChats = chats;
-    if(!storageAvailable) return;
-    try{
-      window.localStorage.setItem(STORAGE_KEY,JSON.stringify(chats));
-    }catch(error){
-      storageAvailable = false;
-      // Keep the current session usable even if persistent storage fails.
-    }
+    const snapshot=chats.map(c=>({
+      id:c.id,title:c.title,messages:c.messages,updated:c.updated
+    }));
+    try{window.localStorage.setItem(STORAGE_KEY,JSON.stringify(snapshot))}catch(error){}
+    openChatDB().then(db=>{
+      if(!db)return;
+      try{
+        const tx=db.transaction("app","readwrite");
+        tx.objectStore("app").put(snapshot,"conversations");
+      }catch(error){}
+    });
   }
 
   function loadSettings(){
@@ -1081,6 +1114,9 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
   }
 
   function save(){
+    const c=current();
+    if(c)c.updated=Date.now();
+    chats.sort((a,b)=>b.updated-a.updated);
     persist();
     renderChatList();
   }
@@ -1534,14 +1570,16 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
 
   // INITIALIZATION
 
-  if(!chats.length){
-    activeId=createChat();
-  }
-
-  applySettings();
-  render();
-  renderCompletion();
-  showPage("chat");
+  // Load saved conversations from IndexedDB first (with localStorage fallback)
+  // before drawing the sidebar, so previous chats survive browser reloads.
+  (async()=>{
+    chats=await loadChats();
+    activeId=chats[0]?.id || createChat();
+    applySettings();
+    render();
+    renderCompletion();
+    showPage("chat");
+  })();
 
 })();
 </script>
