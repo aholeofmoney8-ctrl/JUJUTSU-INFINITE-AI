@@ -1,48 +1,106 @@
 JUJUTSU INFINITE — CRAFTING AND RECIPES
-Reviewed: 2026-12-15
+Reviewed: 2026-12-18
 
-OVERVIEW
-Crafting uses materials collected from the open world, quests, investigations, and boss rewards. Public references describe ingredient materials as inputs for concoctions and equipment-related crafting. Boss-specific materials are tied to the encounter that drops them.
+SCOPE
+This file records the complete recipe list supplied for the JJI AI crafting knowledge update. Recipe ingredients and quantities below are transcribed from the supplied recipe data. Where the supplied data did not state a quantity or effect, none is invented.
 
-KNOWN INGREDIENTS
-• Paper Talisman — found in the open world; currently described as an EXP-granting pickup rather than a crafting ingredient.
-• Cursebloom — associated with the Swamp, away from Zen Forest; described as an ingredient for concoctions.
-• Spring Puff — associated with Zen Forest; used in recipes related to agility or nature.
-• Frost Petal — associated with the Tundra; described as an ingredient for frost-related crafting and sometimes a Daily Quest objective.
+CONSUMABLES
+Damage Gourd
+• Ingredients: 2 Spring Puffs + 1 Cursebloom.
+• Effect: 1.5× damage for 2 minutes.
 
-BOSS-LINKED MATERIALS
-• Cursed Fragment — Finger Bearer reward material.
-• Cursed Tentacle — Ocean Curse reward material.
-• Transfigured Human — Soul Curse reward material.
-• Volcanic Ash — Volcano Curse reward material.
-• Heavenly Chains — Sorcerer Killer reward material.
-• Demon Blob — Heian Imaginary Demon reward material; also has a stated Frost Sorcerer questline use.
+Focus Gourd
+• Ingredients: 3 Curseblooms.
+• Effect: 1.5× Focus gain for 2 minutes.
 
-INVESTIGATION KEYS
-The Items reference lists these keys as investigation chest rewards:
-• Cursed School Key
-• Yasohachi Bridge Key
-• Tokyo Subway Key
-• Eerie Farm Key
-• Detention Center Key
+Rage Gourd
+• Ingredients: 1 Damage Gourd + 1 Eerie Powder.
+• Effect: +40% damage for 5 minutes; restores health and Focus on mob kills; -40% defense.
 
-The keys unlock their corresponding boss stages and are also associated with crafting access for content tied to those stages.
+CURSED SCHOOL INVESTIGATION
+• Dragon Bone — 200 Cursed School Keys. Special Grade kinetic-energy weapon.
+• Electric Staff — 200 Cursed School Keys. Lightning cursed-energy weapon.
+• Overtime Trousers — 200 Cursed School Keys. Overtime Vow: +40% mob damage for 30 seconds after a kill.
+• Rot Cleanser — 100 Cursed School Keys. Boss Resistant: +35% defense against bosses.
+• Vest of Ruin — 100 Cursed School Keys. Resistant: -20% damage taken from standard mobs.
+• Powerful Ring — 100 Cursed School Keys. +59.6 Strength.
+• Magma Jacket — 100 Cursed School Keys. Berserker: +50% mob damage at low health.
 
-BOSS-MATERIAL EXCHANGE
-A public crafting reference describes collecting 100 units of a corresponding boss material as a guaranteed/pity-style crafting exchange for a boss-linked item. The exact output depends on the material and associated encounter. Treat the 100-material exchange as a documented pattern, not a universal rule for every recipe.
+FINGER BEARER
+• Rotten Chains — 100 Cursed Fragments. +100% mob damage and +30% player damage below 5% HP.
+• Hard Boiled Prisoner Shirt — 50 Cursed Fragments. Exorcist: +25% damage against all curses.
+• Hard Boiled Prisoner Pants — 50 Cursed Fragments. Boss Hunter: +35% damage against bosses.
 
-CRAFTING WORKFLOW
-1. Identify the activity, region, or encounter associated with the needed material.
-2. Collect the required ingredient or boss-linked material.
-3. Check the matching crafting interface or stage-specific access requirement.
-4. Confirm the exact recipe and quantity in-game before spending rare materials.
-5. Keep quest/progression materials separate from ordinary crafting ingredients; some materials unlock access or progression rather than being freely interchangeable.
+YASOHACHI BRIDGE
+• Blood Sword — 200 Yasohachi Bridge Keys. Special Grade bleed weapon.
+• Rotten Ring — 200 Yasohachi Bridge Keys. Rot Curse: applies poison/rot damage over time on hit.
+• Blessed Scarf — 100 Yasohachi Bridge Keys. Kokusen: +20% Black Flash mob damage.
+• Resonating Eyepatch — 100 Yasohachi Bridge Keys. Kokusen: +20% Black Flash mob damage.
+• Soul Ring — 100 Yasohachi Bridge Keys. Soul Resonance: boosts damage when cursed-energy techniques hit.
 
-RECIPE-COVERAGE NOTE
-The public pages reviewed provide ingredient locations, material-to-encounter associations, and a general boss-material exchange rule, but they do not expose a complete, stable text-only table of every current recipe. This file records the system information that could be verified and explicitly avoids inventing missing recipe rows. Recipe outputs and quantities should be checked in the live crafting interface.
+OCEAN CURSE
+• Ocean Blue Sailor’s Vest — 100 Cursed Tentacles. Abyssal Curse: boosts cursed-energy and technique damage with water-pressure effects.
+• Deep Black Sailor’s Vest — 100 Cursed Tentacles. Abyssal Curse: same general effect with higher Health tuning.
+• Ocean Jacket — 50 Cursed Tentacles. Abyssal Curse.
 
-SOURCES
-https://jujutsuinfinite.fandom.com/wiki/Crafting_and_Boss_drops
-https://jujutsuinfinite.fandom.com/wiki/Ingredients_-_Material
-https://jujutsuinfinite.fandom.com/wiki/Boss_Items
-https://jujutsuinfinite.fandom.com/wiki/Items
+SOUL CURSE
+• Split Soul — 100 Transfigured Humans. Special Grade sword that ignores standard physical defenses.
+• Soul Robe — 100 Transfigured Humans. Soul Resonance amplifies cursed-technique damage.
+• Soul Stitched Pants — 50 Transfigured Humans. Berserker: +50% mob damage at low health.
+• Soul Face Stitches — 50 Transfigured Humans. Kokusen: +20% Black Flash mob damage.
+
+TOKYO SUBWAY
+• Viscera Scythe — 200 Tokyo Subway Keys. Special Grade polearm with wide-arc blood/viscera slashes.
+• Overtime Suit — 200 Tokyo Subway Keys. Overtime Vow: +40% mob damage for 30 seconds after a kill.
+• Ring of Thorns — 200 Tokyo Subway Keys. Thorn Curse: reflects melee damage.
+• Hazard Techsuit — 100 Tokyo Subway Keys. Boss Resistant: +35% defense against bosses.
+• Headphones — 100 Tokyo Subway Keys. Exorcist: +25% damage against curses.
+
+EERIE FARM
+• Eyes of Willpower — 200 Eerie Farm Keys. True Sight boosts technique damage and cursed-energy precision.
+• Eyes of Bloodthirst — 200 Eerie Farm Keys. +15% damage dealt and +20% damage taken.
+• Wise Man’s Kimono — 100 Eerie Farm Keys. Resistant: -20% damage taken from mobs.
+• Wise Man’s Hakama — 100 Eerie Farm Keys. Resistant: -20% damage taken from mobs.
+• Bloodthirsty Kimono — 100 Eerie Farm Keys. Berserker: +50% mob damage at low health.
+• Bloodthirsty Hakama — 100 Eerie Farm Keys. Berserker: +50% mob damage at low health.
+
+VOLCANO CURSE
+• Cloak of Inferno — 100 Volcanic Ash. Inferno Aura burns nearby enemies.
+• Volcano Pants — 50 Volcanic Ash. Berserker: +50% mob damage at low health.
+• Molten Ring — 50 Volcanic Ash. Rot Curse: applies burn/rot damage over time.
+
+SORCERER KILLER
+• Playful Cloud — 100 Heavenly Chains. Special Grade three-section staff that scales with Strength.
+• Heavenly Black Shirt — 50 Heavenly Chains. Explosive Rush: AoE shockwave; 1% damage per dash/rush.
+• Sorcerer Killer Pants — 50 Heavenly Chains. Explosive Rush: AoE shockwave; 1% damage per dash/rush.
+
+DETENTION CENTER
+• The Impossible Dream — 200 Detention Center Keys. Special Grade long-range cursed-energy projectile weapon.
+• Eyes of Insight — 200 Detention Center Keys. Pact of Insight trades defense/restrictions for technique damage.
+• Perception Blocking Mask — 100 Detention Center Keys. +30% damage against all mobs; mobs do not aggro on sight.
+• A Sinner’s Suit — 100 Detention Center Keys. Exorcist: +25% damage against curses.
+• A Sinner’s Trousers — 100 Detention Center Keys. Exorcist: +25% damage against curses.
+• A Sinner’s Cloak — 100 Detention Center Keys. Ninja: movement agility/stealth.
+
+HEIAN IMAGINARY DEMON
+• Demonic Robe — 100 Demon Blobs. Boss Hunter: +35% boss damage; Kokusen: +20% Black Flash mob damage.
+• Demonic Tobi — 100 Demon Blobs. Boss Hunter: +35% boss damage; Kokusen: +20% Black Flash mob damage.
+• Demonic Robe and Demonic Tobi do not stack their passives when worn together.
+• Demon Face — 50 Demon Blobs. Focused: increases Focus bar generation.
+
+SIX-EYED CALAMITY RAID
+• Phantasis — 1 Fragment of Lapse + 1 Fragment of Reversal. Hollow Core protects against self-damage from Imaginary Aether; Hollow Parry creates a parry explosion/burn.
+• Aetherion — 1 Helkytis + 1 Dynesis. Calamity-tier spatial damage against Six-Eyed Calamity.
+• The Imaginary King — 1 Crown of Azure + 1 Crown of Crimson. +15% boss damage, with an additional +15% when the boss has a negative status effect.
+• Impera — 1 Celestia + 1 Ragna. Void Sanction: -20% damage taken from Six-Eyed Calamity.
+
+MATERIAL AND ACCESS NOTES
+• Investigation keys correspond to their named investigation stages.
+• Cursed Fragments are associated with Finger Bearer.
+• Cursed Tentacles are associated with Ocean Curse.
+• Transfigured Humans are associated with Soul Curse.
+• Volcanic Ash is associated with Volcano Curse.
+• Heavenly Chains are associated with Sorcerer Killer.
+• Demon Blobs are associated with Heian Imaginary Demon.
+• The recipe list above takes precedence over the older incomplete note that public references did not expose a complete recipe table.
+
