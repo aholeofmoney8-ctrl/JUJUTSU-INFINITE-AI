@@ -1566,6 +1566,40 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
     };
   });
 
+  // Prevent iOS Safari from zooming the interface with double taps or pinch gestures.
+  // Keep normal single-finger scrolling and standard control clicks available.
+  let lastZoomTap = null;
+  const isInteractiveTarget = target => !!target.closest(
+    'a,button,input,textarea,select,option,label,[role="button"],[contenteditable="true"]'
+  );
+
+  document.addEventListener("touchstart", event => {
+    if(event.touches.length > 1) event.preventDefault();
+  }, {passive:false});
+
+  document.addEventListener("touchend", event => {
+    if(event.changedTouches.length !== 1) return;
+    const touch = event.changedTouches[0];
+    const now = Date.now();
+    const target = event.target instanceof Element ? event.target : event.target.parentElement;
+    if(!target || isInteractiveTarget(target)){
+      lastZoomTap = null;
+      return;
+    }
+    if(lastZoomTap && now-lastZoomTap.time < 320 &&
+       Math.hypot(touch.clientX-lastZoomTap.x,touch.clientY-lastZoomTap.y) < 28){
+      event.preventDefault();
+      lastZoomTap = null;
+      return;
+    }
+    lastZoomTap = {time:now,x:touch.clientX,y:touch.clientY};
+  }, {passive:false});
+
+  // Safari's gesture events cover pinch gestures on versions that support them.
+  ["gesturestart","gesturechange","gestureend"].forEach(type => {
+    document.addEventListener(type, event => event.preventDefault(), {passive:false});
+  });
+
   // Close the mobile navigation with Escape and keep its state accessible.
   document.addEventListener("keydown",event=>{
     if(event.key==="Escape")$("sidebar").classList.remove("open");
