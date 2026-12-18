@@ -773,9 +773,9 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
     <div class="chat-list" id="chatList"></div>
 
     <div class="sidebar-bottom">
-      <button class="nav-btn" id="settingsBtn">â <span>Settings</span></button>
-      <button class="nav-btn" id="completionBtn">â¤ <span>Completion Rate</span></button>
-      <button class="nav-btn" id="aboutBtn">â <span>About JJI AI</span></button>
+      <button class="nav-btn" id="settingsBtn">⚙ <span>Settings</span></button>
+      <button class="nav-btn" id="completionBtn">▤ <span>Completion Rate</span></button>
+      <button class="nav-btn" id="aboutBtn">ⓘ <span>About JJI AI</span></button>
     </div>
   </aside>
 
@@ -783,7 +783,7 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
 
     <header class="topbar">
       <div class="top-left">
-        <button class="icon-btn mobile-menu" id="menuBtn" aria-label="Open menu">â°</button>
+        <button class="icon-btn mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
         <div>
           <div class="model-label">
             JJI AI <span style="color:#718096;font-weight:400">/</span> Assistant
@@ -792,7 +792,7 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
       </div>
 
       <div class="top-actions">
-        <button class="icon-btn" id="clearBtn" title="Clear current chat" aria-label="Clear current chat">â«</button>
+        <button class="icon-btn" id="clearBtn" title="Clear current chat" aria-label="Clear current chat">⌫</button>
       </div>
     </header>
 
@@ -822,7 +822,7 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
         <textarea id="prompt" rows="1" placeholder="Message JJI AI..." aria-label="Message JJI AI"></textarea>
         <div class="composer-foot">
           <span class="hint">Enter to send Â· Shift + Enter for a new line</span>
-          <button class="send" id="sendBtn" aria-label="Send message" disabled>â</button>
+          <button class="send" id="sendBtn" aria-label="Send message" disabled>↑</button>
         </div>
       </div>
       <div class="disclaimer">JJI AI can make mistakes. Verify important values and game information.</div>
@@ -833,7 +833,7 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
     <section class="page-view" id="completionPage" aria-label="Completion rate">
       <div class="page-inner">
 
-        <button class="page-back" data-back-chat>â Back to chat</button>
+        <button class="page-back" data-back-chat>← Back to chat</button>
 
         <h1 class="page-heading">Completion Rate</h1>
 
@@ -854,7 +854,7 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
     <!-- SETTINGS PAGE -->
     <section class="page-view" id="settingsPage" aria-label="Settings">
       <div class="page-inner">
-        <button class="page-back" data-back-chat>â Back to chat</button>
+        <button class="page-back" data-back-chat>← Back to chat</button>
         <h1 class="page-heading">Settings</h1>
         <p class="page-intro">Personalize the appearance and behaviour of JJI AI. Your preferences are saved on this device.</p>
         <div class="settings-grid">
@@ -906,7 +906,7 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
     <section class="page-view" id="aboutPage" aria-label="About JJI AI">
       <div class="page-inner">
 
-        <button class="page-back" data-back-chat>â Back to chat</button>
+        <button class="page-back" data-back-chat>← Back to chat</button>
 
         <h1 class="page-heading">About JJI AI</h1>
 
@@ -948,7 +948,7 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
           <article class="page-card">
             <h2>Accuracy and limitations</h2>
             <p>
-              JJI AI is an AI assistant, so it can misunderstand a question, miss context, or produce an incorrect answer. Game updates can also make previously correct information outdated. For important decisionsâespecially trades, rare drops, and progression requirementsâcheck current in-game information and trusted community sources rather than treating an AI response as guaranteed.
+              JJI AI is an AI assistant, so it can misunderstand a question, miss context, or produce an incorrect answer. Game updates can also make previously correct information outdated. For important decisions—especially trades, rare drops, and progression requirements—check current in-game information and trusted community sources rather than treating an AI response as guaranteed.
             </p>
             <p>
               Completion percentages describe the project's documentation progress, not a guarantee that every individual AI response is perfect. Trading values remain documented in one existing file. Five non-trading game-information categories now have dedicated reference files. Community-maintained sources can be outdated or incomplete, so the files identify source conflicts and flag details that need in-game verification rather than inventing missing facts. The goal is to be transparent, correct mistakes when they are found, and avoid presenting guesses as confirmed facts. JJI AI's planned date for reaching 100% overall project completion is January 3rd, 2027.
@@ -1158,7 +1158,7 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
 
   function setBusy(v){
     busy=v;
-    $("sendBtn").textContent=v?"â¦":"â";
+    $("sendBtn").textContent=v?"…":"↑";
     syncSendButton();
   }
 
@@ -1189,7 +1189,7 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
     setBusy(true);
     updateTitle(c);
 
-    const pending=appendMessage("assistant","Thinkingâ¦");
+    const pending=appendMessage("assistant","Thinking…");
 
     try{
 
