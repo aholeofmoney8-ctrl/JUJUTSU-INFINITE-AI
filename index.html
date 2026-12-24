@@ -774,6 +774,68 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
     animation-duration:.01ms!important;
   }
 }
+
+
+/* JJI AI 2026 visual refresh + reliable saved-chat navigation */
+:root{
+  --accent-main:#b99ae8;
+  --accent-soft:#30253f;
+  --accent-glow:rgba(185,154,232,.2);
+}
+body{background:#08080c;letter-spacing:.005em}
+.app{background:radial-gradient(ellipse at 78% 0%,rgba(111,76,151,.13),transparent 38%),#09090d}
+.sidebar{background:linear-gradient(180deg,#111016 0%,#0d0c11 100%);border-right:1px solid rgba(185,154,232,.13);padding:20px 14px}
+.brand{padding:7px 8px 22px;gap:12px}
+.logo{width:39px;height:39px;border-radius:13px;background:linear-gradient(145deg,#d9c4ff,#8b68bd);box-shadow:0 7px 24px rgba(145,105,194,.25);font-size:20px}
+.brand-name{font-size:15px;letter-spacing:.04em;color:#f4eefc}
+.brand-sub{color:#8f879b;font-size:11px}
+.new-chat{border:1px solid rgba(185,154,232,.32);background:linear-gradient(110deg,rgba(117,81,158,.28),rgba(40,31,53,.8));color:#f3eaff;border-radius:13px;padding:13px 14px;box-shadow:inset 0 1px rgba(255,255,255,.04);transition:.18s ease}
+.new-chat:hover{border-color:#b99ae8;background:linear-gradient(110deg,rgba(139,101,186,.38),rgba(49,37,64,.9));transform:translateY(-1px)}
+.section-label{font-size:9px;letter-spacing:1.6px;color:#877c93;padding:18px 9px 10px}
+.chat-list{display:flex;flex-direction:column;gap:5px;overflow-y:auto;min-height:0;padding:0 1px 12px}
+.chat-row{position:relative;display:flex;align-items:stretch;gap:3px;border:1px solid transparent;border-radius:11px;transition:background .16s,border-color .16s}
+.chat-row:hover{background:rgba(255,255,255,.035);border-color:rgba(185,154,232,.12)}
+.chat-row.active{background:rgba(185,154,232,.11);border-color:rgba(185,154,232,.22)}
+.chat-item{display:flex;flex:1;min-width:0;flex-direction:column;gap:4px;padding:10px 9px;background:transparent;color:#d9d1e2;white-space:normal}
+.chat-item:hover,.chat-row.active .chat-item{background:transparent;color:#fff}
+.chat-item-title{font-size:12px;font-weight:650;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chat-item-preview{font-size:10px;color:#81798a;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+.chat-delete{width:29px;flex:0 0 29px;margin:5px 5px 5px 0;border:0;border-radius:8px;background:transparent;color:#84798d;font-size:19px;opacity:0;transition:.15s}
+.chat-row:hover .chat-delete,.chat-row.active .chat-delete,.chat-delete:focus-visible{opacity:1}
+.chat-delete:hover{background:rgba(231,104,126,.13);color:#ff9eae}
+.chat-empty{display:flex;flex-direction:column;align-items:flex-start;gap:7px;padding:15px 10px;color:#a49aac;font-size:11px;line-height:1.5}
+.chat-empty strong{color:#ded4e9;font-size:12px}
+.chat-empty-icon{color:#b99ae8;font-size:18px}
+.sidebar-bottom{border-top:1px solid rgba(185,154,232,.13);padding-top:12px;gap:4px}
+.nav-btn{border-radius:10px;padding:11px;color:#aaa1b5;transition:.16s}
+.nav-btn:hover{background:rgba(185,154,232,.1);color:#f1e8ff}
+.topbar{background:rgba(11,10,15,.78);border-color:rgba(185,154,232,.12);backdrop-filter:blur(18px)}
+.model-label{color:#f0e9f8;font-weight:700;letter-spacing:.01em}
+.main{background:radial-gradient(ellipse at 50% -18%,rgba(118,81,156,.16),transparent 44%),#0a090e}
+.welcome-mark{background:linear-gradient(145deg,#d9c4ff,#8662b4);box-shadow:0 12px 40px rgba(145,105,194,.24)}
+.welcome h1{letter-spacing:-1.3px}
+.suggestion{background:rgba(25,21,32,.78);border:1px solid rgba(185,154,232,.16);border-radius:14px;transition:.18s ease}
+.suggestion:hover{background:rgba(47,36,60,.85);border-color:rgba(185,154,232,.45);transform:translateY(-2px)}
+.composer{background:rgba(21,18,27,.96);border:1px solid rgba(185,154,232,.24);border-radius:19px;box-shadow:0 16px 55px rgba(0,0,0,.32),0 0 0 1px rgba(185,154,232,.035)}
+.composer:focus-within{border-color:rgba(185,154,232,.7);box-shadow:0 16px 55px rgba(0,0,0,.34),0 0 0 3px rgba(185,154,232,.1)}
+.send{background:linear-gradient(145deg,#d8c0ff,#a987d7);color:#21172d;border-radius:12px;box-shadow:0 5px 17px rgba(158,119,204,.2)}
+.message.assistant .avatar{background:#241c30;color:#d7baff;border:1px solid rgba(185,154,232,.18)}
+.message.user .avatar{background:#393044;color:#f2e7ff}
+.message.user .bubble{background:linear-gradient(145deg,#292133,#211b2a);border:1px solid rgba(185,154,232,.18);border-radius:15px 15px 5px 15px}
+.bubble{line-height:1.72}
+.page-card,.settings-card,.completion-item{border-color:rgba(185,154,232,.14);background:linear-gradient(145deg,#17131e,#100e15)}
+.progress-fill{background:linear-gradient(90deg,#9c78c9,#d4b8ff)}
+button:focus-visible{outline:2px solid #c8a9f3;outline-offset:3px}
+::-webkit-scrollbar{width:7px;height:7px}
+::-webkit-scrollbar-thumb{background:rgba(185,154,232,.23);border-radius:99px}
+@media(max-width:720px){
+  .sidebar{background:linear-gradient(180deg,#15111b,#0d0c11);border-right:1px solid rgba(185,154,232,.2)}
+  .topbar{background:rgba(11,10,15,.92)}
+  .messages{padding-top:22px;padding-bottom:24px}
+  .composer{border-radius:17px}
+  .chat-delete{opacity:1}
+}
+
 </style>
 </head>
 
@@ -793,7 +855,7 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
       <span aria-hidden="true">+</span> New chat
     </button>
 
-    <div class="section-label">YOUR CHATS</div>
+    <div class="section-label">SAVED CONVERSATIONS</div>
     <div class="chat-list" id="chatList"></div>
 
     <div class="sidebar-bottom">
@@ -995,7 +1057,7 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
   const STORAGE_KEY = "jji-ai-conversations-v1";
   const MAX_HISTORY = 100;
   const SETTINGS_KEY = "jji-ai-settings-v1";
-  const DEFAULT_SETTINGS = {theme:"dark",accent:"blue",enterToSend:true,compact:false};
+  const DEFAULT_SETTINGS = {theme:"dark",accent:"violet",enterToSend:true,compact:false};
 
   const $ = id => document.getElementById(id);
 
@@ -1048,29 +1110,54 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
     });
   }
 
+  let persistQueue = Promise.resolve();
+
   async function loadChats(){
     let local=[];
     try{
       local=normalizeChats(JSON.parse(window.localStorage.getItem(STORAGE_KEY)||"[]"));
     }catch(error){}
     const indexed=await readIndexedChats();
-    if(!local.length)return indexed;
-    if(!indexed.length)return local;
-    return (indexed[0].updated>local[0].updated)?indexed:local;
+    // Merge by conversation ID instead of choosing one entire storage copy.
+    // This prevents a stale IndexedDB snapshot from replacing newer local chats.
+    const merged=new Map();
+    indexed.forEach(chat=>merged.set(chat.id,chat));
+    local.forEach(chat=>{
+      const previous=merged.get(chat.id);
+      if(!previous || chat.updated>=previous.updated) merged.set(chat.id,chat);
+    });
+    return Array.from(merged.values()).sort((a,b)=>b.updated-a.updated);
   }
 
   function persist(){
     const snapshot=chats.map(c=>({
-      id:c.id,title:c.title,messages:c.messages,updated:c.updated
+      id:c.id,
+      title:c.title,
+      messages:c.messages,
+      updated:c.updated
     }));
-    try{window.localStorage.setItem(STORAGE_KEY,JSON.stringify(snapshot))}catch(error){}
-    openChatDB().then(db=>{
+    // localStorage is written immediately so a reload cannot race an async DB write.
+    try{
+      window.localStorage.setItem(STORAGE_KEY,JSON.stringify(snapshot));
+    }catch(error){
+      console.warn("JJI AI localStorage save failed:",error);
+    }
+    // Serialize IndexedDB writes; rapid sends/renames cannot finish out of order.
+    persistQueue=persistQueue.then(async()=>{
+      const db=await openChatDB();
       if(!db)return;
-      try{
-        const tx=db.transaction("app","readwrite");
-        tx.objectStore("app").put(snapshot,"conversations");
-      }catch(error){}
-    });
+      await new Promise(resolve=>{
+        let tx;
+        try{
+          tx=db.transaction("app","readwrite");
+          tx.objectStore("app").put(snapshot,"conversations");
+          tx.oncomplete=()=>resolve();
+          tx.onerror=()=>resolve();
+          tx.onabort=()=>resolve();
+        }catch(error){resolve()}
+      });
+    }).catch(error=>console.warn("JJI AI IndexedDB save failed:",error));
+    return persistQueue;
   }
 
   function loadSettings(){
@@ -1098,7 +1185,7 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
       violet:["#b79ae8","#34264f","rgba(183,154,232,.17)"],
       teal:["#80cfc4","#1f3e3b","rgba(128,207,196,.16)"]
     };
-    const chosen=accents[settings.accent]||accents.blue;
+    const chosen=accents[settings.accent]||accents.violet;
     document.documentElement.style.setProperty("--accent-main",chosen[0]);
     document.documentElement.style.setProperty("--accent-soft",chosen[1]);
     document.documentElement.style.setProperty("--accent-glow",chosen[2]);
@@ -1145,25 +1232,61 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
     renderChatList();
   }
 
+  function deleteChat(id){
+    const chat=chats.find(c=>c.id===id);
+    if(!chat)return;
+    const label=chat.title||"this conversation";
+    if(!window.confirm("Delete \""+label.replace(/"/g,"'")+"\"? This cannot be undone."))return;
+    chats=chats.filter(c=>c.id!==id);
+    if(activeId===id) activeId=chats[0]?.id || createChat();
+    persist();
+    render();
+  }
+
   function renderChatList(){
     const list=$("chatList");
     list.replaceChildren();
-
-    chats.forEach(c=>{
-      const b=document.createElement("button");
-
-      b.className="chat-item"+(c.id===activeId?" active":"");
-      b.textContent=c.title||"New chat";
-      b.title=c.title||"New chat";
-
-      b.onclick=()=>{
+    const saved=chats.filter(c=>Array.isArray(c.messages)&&c.messages.length>0);
+    if(!saved.length){
+      const empty=document.createElement("div");
+      empty.className="chat-empty";
+      empty.innerHTML='<span class="chat-empty-icon">✦</span><strong>No saved chats yet</strong><span>Your conversations will appear here after your first message.</span>';
+      list.appendChild(empty);
+      return;
+    }
+    saved.forEach(c=>{
+      const row=document.createElement("div");
+      row.className="chat-row"+(c.id===activeId?" active":"");
+      const open=document.createElement("button");
+      open.type="button";
+      open.className="chat-item";
+      open.setAttribute("aria-label","Open "+(c.title||"conversation"));
+      const title=document.createElement("span");
+      title.className="chat-item-title";
+      title.textContent=c.title||"Untitled conversation";
+      const preview=document.createElement("span");
+      preview.className="chat-item-preview";
+      const last=c.messages[c.messages.length-1];
+      preview.textContent=last?.content ? last.content.slice(0,58) : "Conversation";
+      open.append(title,preview);
+      open.onclick=()=>{
         activeId=c.id;
         render();
         showPage("chat");
         $("sidebar").classList.remove("open");
       };
-
-      list.appendChild(b);
+      const remove=document.createElement("button");
+      remove.type="button";
+      remove.className="chat-delete";
+      remove.textContent="×";
+      remove.setAttribute("aria-label","Delete "+(c.title||"conversation"));
+      remove.title="Delete conversation";
+      remove.onclick=event=>{
+        event.stopPropagation();
+        deleteChat(c.id);
+      };
+      row.append(open,remove);
+      list.appendChild(row);
     });
   }
 
