@@ -828,6 +828,10 @@ body{background:#08080c;letter-spacing:.005em}
 button:focus-visible{outline:2px solid #c8a9f3;outline-offset:3px}
 ::-webkit-scrollbar{width:7px;height:7px}
 ::-webkit-scrollbar-thumb{background:rgba(185,154,232,.23);border-radius:99px}
+.setting-action{border:1px solid #55436c;background:#211a2b;color:#e8dcf7;border-radius:10px;padding:9px 12px;font-size:12px;font-weight:700;white-space:nowrap}
+html[data-text-size="small"] .bubble{font-size:13px}html[data-text-size="normal"] .bubble{font-size:15px}html[data-text-size="large"] .bubble{font-size:17px}
+.top-actions{display:flex;align-items:center;gap:6px}.top-actions .icon-btn{width:34px;height:34px}
+@media(max-width:720px){.top-actions{gap:3px}.top-actions .icon-btn{width:32px;height:32px}}
 @media(max-width:720px){
   .sidebar{background:linear-gradient(180deg,#15111b,#0d0c11);border-right:1px solid rgba(185,154,232,.2)}
   .topbar{background:rgba(11,10,15,.92)}
@@ -878,6 +882,8 @@ button:focus-visible{outline:2px solid #c8a9f3;outline-offset:3px}
       </div>
 
       <div class="top-actions">
+        <button class="icon-btn" id="copyReplyBtn" title="Copy latest reply" aria-label="Copy latest reply">⧉</button>
+        <button class="icon-btn" id="exportChatBtn" title="Export this chat" aria-label="Export this chat">⇩</button>
         <button class="icon-btn" id="clearBtn" title="Clear current chat" aria-label="Clear current chat">⌫</button>
       </div>
     </header>
@@ -965,6 +971,7 @@ button:focus-visible{outline:2px solid #c8a9f3;outline-offset:3px}
           <section class="settings-card">
             <h2>Chat preferences</h2>
             <p class="setting-description">Adjust how messages are composed and displayed.</p>
+            <div class="setting-row"><div class="setting-copy"><div class="setting-name">Text size</div><div class="setting-help">Make chat messages easier to read.</div></div><div class="segmented" role="group" aria-label="Text size"><button type="button" data-text-size="small">Small</button><button type="button" data-text-size="normal">Normal</button><button type="button" data-text-size="large">Large</button></div></div>
             <div class="setting-row">
               <div class="setting-copy"><div class="setting-name">Enter to send</div><div class="setting-help">Press Enter to send. Turn this off to use the send button only.</div></div>
               <label class="switch"><input id="enterToSendToggle" type="checkbox" aria-label="Enter to send"><span class="switch-track"></span></label>
@@ -973,6 +980,15 @@ button:focus-visible{outline:2px solid #c8a9f3;outline-offset:3px}
               <div class="setting-copy"><div class="setting-name">Compact messages</div><div class="setting-help">Reduce the space between messages.</div></div>
               <label class="switch"><input id="compactToggle" type="checkbox" aria-label="Compact messages"><span class="switch-track"></span></label>
             </div>
+          <div class="setting-row"><div class="setting-copy"><div class="setting-name">Confirm before deleting</div><div class="setting-help">Prevent accidental conversation deletion.</div></div><label class="switch"><input id="confirmDeleteToggle" type="checkbox" aria-label="Confirm before deleting"><span class="switch-track"></span></label></div>
+          </section>
+          <section class="settings-card">
+            <h2>Backups & data</h2>
+            <p class="setting-description">Keep a backup or move conversations to another browser.</p>
+            <div class="setting-row"><div class="setting-copy"><div class="setting-name">Export all conversations</div><div class="setting-help">Download every saved chat as a JSON file.</div></div><button class="setting-action" id="exportAllChats" type="button">Export</button></div>
+            <div class="setting-row"><div class="setting-copy"><div class="setting-name">Import conversations</div><div class="setting-help">Restore chats from a JJI AI backup file.</div></div><button class="setting-action" id="importChatsBtn" type="button">Import</button></div>
+            <input id="importChatsFile" type="file" accept="application/json,.json" hidden>
+            <p class="settings-footnote" id="backupStatus" aria-live="polite">Backups are stored wherever you choose to save the downloaded file.</p>
           </section>
           <section class="settings-card">
             <h2>Chat data</h2>
@@ -1057,7 +1073,7 @@ button:focus-visible{outline:2px solid #c8a9f3;outline-offset:3px}
   const STORAGE_KEY = "jji-ai-conversations-v1";
   const MAX_HISTORY = 100;
   const SETTINGS_KEY = "jji-ai-settings-v1";
-  const DEFAULT_SETTINGS = {theme:"dark",accent:"violet",enterToSend:true,compact:false};
+  const DEFAULT_SETTINGS = {theme:"dark",accent:"violet",enterToSend:true,compact:false,textSize:"normal",confirmDelete:true};
 
   const $ = id => document.getElementById(id);
 
@@ -1180,6 +1196,7 @@ button:focus-visible{outline:2px solid #c8a9f3;outline-offset:3px}
     const resolvedTheme=theme==="system"?(prefersDark?"dark":"light"):theme;
     document.body.dataset.theme=resolvedTheme;
     document.body.classList.toggle("compact",!!settings.compact);
+    document.documentElement.dataset.textSize=["small","normal","large"].includes(settings.textSize)?settings.textSize:"normal";
     const accents={
       blue:["#9bb8e8","#25364f","rgba(155,184,232,.16)"],
       violet:["#b79ae8","#34264f","rgba(183,154,232,.17)"],
@@ -1201,6 +1218,8 @@ button:focus-visible{outline:2px solid #c8a9f3;outline-offset:3px}
     });
     $("enterToSendToggle").checked=!!settings.enterToSend;
     $("compactToggle").checked=!!settings.compact;
+    $("confirmDeleteToggle").checked=settings.confirmDelete!==false;
+    document.querySelectorAll("[data-text-size]").forEach(button=>{const active=button.dataset.textSize===(settings.textSize||"normal");button.classList.toggle("active",active);button.setAttribute("aria-pressed",String(active))});
   }
 
   function makeId(){
@@ -1236,7 +1255,7 @@ button:focus-visible{outline:2px solid #c8a9f3;outline-offset:3px}
     const chat=chats.find(c=>c.id===id);
     if(!chat)return;
     const label=chat.title||"this conversation";
-    if(!window.confirm("Delete \""+label.replace(/"/g,"'")+"\"? This cannot be undone."))return;
+    if(settings.confirmDelete!==false&&!window.confirm("Delete \""+label.replace(/"/g,"'")+"\"? This cannot be undone."))return;
     chats=chats.filter(c=>c.id!==id);
     if(activeId===id) activeId=chats[0]?.id || createChat();
     persist();
@@ -1712,9 +1731,37 @@ button:focus-visible{outline:2px solid #c8a9f3;outline-offset:3px}
     settings.compact=event.target.checked;
     saveSettings();
   };
+  $("confirmDeleteToggle").onchange=event=>{settings.confirmDelete=event.target.checked;saveSettings()};
+  document.querySelectorAll("[data-text-size]").forEach(button=>button.onclick=()=>{settings.textSize=button.dataset.textSize;saveSettings()});
+  function downloadJSON(filename,data){
+    const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});
+    const url=URL.createObjectURL(blob),a=document.createElement("a");
+    a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),1000);
+  }
+  $("exportChatBtn").onclick=()=>{const c=current();if(c&&c.messages.length)downloadJSON("jji-ai-chat.json",{format:"jji-ai-chat",version:1,conversations:[c]})};
+  $("copyReplyBtn").onclick=async()=>{
+    const c=current(),last=c?.messages.slice().reverse().find(m=>m.role==="assistant"&&!m.error);
+    if(!last)return;
+    try{await navigator.clipboard.writeText(last.content);$("copyReplyBtn").title="Copied latest reply"}catch(error){$("copyReplyBtn").title="Copy unavailable"}
+  };
+  $("exportAllChats").onclick=()=>downloadJSON("jji-ai-backup.json",{format:"jji-ai-backup",version:1,conversations:chats});
+  $("importChatsBtn").onclick=()=>$("importChatsFile").click();
+  $("importChatsFile").onchange=async event=>{
+    const file=event.target.files?.[0];if(!file)return;
+    try{
+      const data=JSON.parse(await file.text()),incoming=normalizeChats(Array.isArray(data)?data:data.conversations);
+      if(!incoming.length)throw new Error("No valid conversations found.");
+      const merged=new Map(chats.map(c=>[c.id,c]));
+      incoming.forEach(c=>merged.set(merged.has(c.id)?makeId():c.id,c));
+      chats=Array.from(merged.values()).sort((a,b)=>b.updated-a.updated);
+      await persist();render();$("backupStatus").textContent="Imported "+incoming.length+" conversation(s).";
+    }catch(error){$("backupStatus").textContent="Import failed: "+error.message}
+    event.target.value="";
+  };
 
   $("clearAllChats").onclick=()=>{
-    if(!window.confirm("Delete all saved JJI AI conversations on this device? This cannot be undone."))return;
+    if(settings.confirmDelete!==false&&!window.confirm("Delete all saved JJI AI conversations on this device? This cannot be undone."))return;
     chats=[];
     activeId=createChat();
     render();
