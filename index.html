@@ -830,6 +830,10 @@ button:focus-visible{outline:2px solid #c8a9f3;outline-offset:3px}
 ::-webkit-scrollbar-thumb{background:rgba(185,154,232,.23);border-radius:99px}
 .setting-action{border:1px solid #55436c;background:#211a2b;color:#e8dcf7;border-radius:10px;padding:9px 12px;font-size:12px;font-weight:700;white-space:nowrap}
 html[data-text-size="small"] .bubble{font-size:13px}html[data-text-size="normal"] .bubble{font-size:15px}html[data-text-size="large"] .bubble{font-size:17px}
+.message-time{display:block;margin:4px 0 0 44px;color:#7f8491;font-size:10px;font-variant-numeric:tabular-nums}
+body.hide-avatars .avatar{display:none}
+body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+.suggestions[hidden]{display:none!important}
 .top-actions{display:flex;align-items:center;gap:6px}.top-actions .icon-btn{width:34px;height:34px}
 @media(max-width:720px){.top-actions{gap:3px}.top-actions .icon-btn{width:32px;height:32px}}
 @media(max-width:720px){
@@ -980,6 +984,11 @@ html[data-text-size="small"] .bubble{font-size:13px}html[data-text-size="normal"
               <div class="setting-copy"><div class="setting-name">Compact messages</div><div class="setting-help">Reduce the space between messages.</div></div>
               <label class="switch"><input id="compactToggle" type="checkbox" aria-label="Compact messages"><span class="switch-track"></span></label>
             </div>
+            <div class="setting-row"><div class="setting-copy"><div class="setting-name">Show message timestamps</div><div class="setting-help">Display the time each message was sent.</div></div><label class="switch"><input id="timestampsToggle" type="checkbox"><span class="switch-track"></span></label></div>
+            <div class="setting-row"><div class="setting-copy"><div class="setting-name">Show message avatars</div><div class="setting-help">Show or hide the YOU and J icons.</div></div><label class="switch"><input id="avatarsToggle" type="checkbox"><span class="switch-track"></span></label></div>
+            <div class="setting-row"><div class="setting-copy"><div class="setting-name">Auto-scroll to latest</div><div class="setting-help">Keep the newest message in view automatically.</div></div><label class="switch"><input id="autoScrollToggle" type="checkbox"><span class="switch-track"></span></label></div>
+            <div class="setting-row"><div class="setting-copy"><div class="setting-name">Reduce animations</div><div class="setting-help">Use fewer interface transitions and effects.</div></div><label class="switch"><input id="reducedMotionToggle" type="checkbox"><span class="switch-track"></span></label></div>
+            <div class="setting-row"><div class="setting-copy"><div class="setting-name">Show quick prompts</div><div class="setting-help">Show or hide the suggested prompts on a new chat.</div></div><label class="switch"><input id="suggestionsToggle" type="checkbox"><span class="switch-track"></span></label></div>
           <div class="setting-row"><div class="setting-copy"><div class="setting-name">Confirm before deleting</div><div class="setting-help">Prevent accidental conversation deletion.</div></div><label class="switch"><input id="confirmDeleteToggle" type="checkbox" aria-label="Confirm before deleting"><span class="switch-track"></span></label></div>
           </section>
           <section class="settings-card">
@@ -1073,7 +1082,7 @@ html[data-text-size="small"] .bubble{font-size:13px}html[data-text-size="normal"
   const STORAGE_KEY = "jji-ai-conversations-v1";
   const MAX_HISTORY = 100;
   const SETTINGS_KEY = "jji-ai-settings-v1";
-  const DEFAULT_SETTINGS = {theme:"dark",accent:"violet",enterToSend:true,compact:false,textSize:"normal",confirmDelete:true};
+  const DEFAULT_SETTINGS = {theme:"dark",accent:"violet",enterToSend:true,compact:false,textSize:"normal",confirmDelete:true,showTimestamps:false,showAvatars:true,autoScroll:true,reducedMotion:false,showSuggestions:true};
 
   const $ = id => document.getElementById(id);
 
@@ -1196,6 +1205,9 @@ html[data-text-size="small"] .bubble{font-size:13px}html[data-text-size="normal"
     const resolvedTheme=theme==="system"?(prefersDark?"dark":"light"):theme;
     document.body.dataset.theme=resolvedTheme;
     document.body.classList.toggle("compact",!!settings.compact);
+    document.body.classList.toggle("hide-avatars",settings.showAvatars===false);
+    document.body.classList.toggle("reduced-motion",!!settings.reducedMotion);
+    const suggestions=document.querySelector(".suggestions");if(suggestions)suggestions.hidden=settings.showSuggestions===false;
     document.documentElement.dataset.textSize=["small","normal","large"].includes(settings.textSize)?settings.textSize:"normal";
     const accents={
       blue:["#9bb8e8","#25364f","rgba(155,184,232,.16)"],
@@ -1219,6 +1231,11 @@ html[data-text-size="small"] .bubble{font-size:13px}html[data-text-size="normal"
     $("enterToSendToggle").checked=!!settings.enterToSend;
     $("compactToggle").checked=!!settings.compact;
     $("confirmDeleteToggle").checked=settings.confirmDelete!==false;
+    $("timestampsToggle").checked=!!settings.showTimestamps;
+    $("avatarsToggle").checked=settings.showAvatars!==false;
+    $("autoScrollToggle").checked=settings.autoScroll!==false;
+    $("reducedMotionToggle").checked=!!settings.reducedMotion;
+    $("suggestionsToggle").checked=settings.showSuggestions!==false;
     document.querySelectorAll("[data-text-size]").forEach(button=>{const active=button.dataset.textSize===(settings.textSize||"normal");button.classList.toggle("active",active);button.setAttribute("aria-pressed",String(active))});
   }
 
@@ -1321,10 +1338,10 @@ html[data-text-size="small"] .bubble{font-size:13px}html[data-text-size="normal"
     $("welcome").classList.toggle("empty-hidden",!!c.messages.length);
 
     c.messages.forEach(m=>{
-      appendMessage(m.role,m.content,m.error);
+      appendMessage(m.role,m.content,m.error,m.createdAt);
     });
 
-    area.scrollTop=area.scrollHeight;
+    if(settings.autoScroll!==false)area.scrollTop=area.scrollHeight;
   }
 
   function renderAssistantMarkdown(element,content){
@@ -1360,7 +1377,7 @@ html[data-text-size="small"] .bubble{font-size:13px}html[data-text-size="normal"
     }
   }
 
-  function appendMessage(role,content,error=false){
+  function appendMessage(role,content,error=false,createdAt=null){
     $("welcome").classList.add("empty-hidden");
 
     const wrap=document.createElement("div");
@@ -1376,9 +1393,14 @@ html[data-text-size="small"] .bubble{font-size:13px}html[data-text-size="normal"
     else bubble.textContent=content;
 
     wrap.append(avatar,bubble);
+    if(settings.showTimestamps&&createdAt){
+      const stamp=document.createElement("time");stamp.className="message-time";
+      stamp.dateTime=new Date(createdAt).toISOString();
+      stamp.textContent=new Date(createdAt).toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"});
+      wrap.appendChild(stamp);
+    }
     $("messages").appendChild(wrap);
-
-    $("messages").scrollTop=$("messages").scrollHeight;
+    if(settings.autoScroll!==false)$("messages").scrollTop=$("messages").scrollHeight;
 
     return bubble;
   }
@@ -1415,17 +1437,19 @@ html[data-text-size="small"] .bubble{font-size:13px}html[data-text-size="normal"
 
     const c=current();
 
-    c.messages.push({role:"user",content:text});
     c.messages=c.messages.slice(-MAX_HISTORY);
 
-    appendMessage("user",text);
+    const userMessage={role:"user",content:text,createdAt:Date.now()};
+    c.messages.push(userMessage);
+    appendMessage("user",text,false,userMessage.createdAt);
 
     $("prompt").value="";
     resize();
     setBusy(true);
     updateTitle(c);
 
-    const pending=appendMessage("assistant","Thinking…");
+    const assistantCreatedAt=Date.now();
+    const pending=appendMessage("assistant","Thinking…",false,assistantCreatedAt);
 
     try{
 
@@ -1468,7 +1492,8 @@ html[data-text-size="small"] .bubble{font-size:13px}html[data-text-size="normal"
 
       c.messages.push({
         role:"assistant",
-        content:answer
+        content:answer,
+        createdAt:assistantCreatedAt
       });
 
       c.messages=c.messages.slice(-MAX_HISTORY);
@@ -1484,7 +1509,8 @@ html[data-text-size="small"] .bubble{font-size:13px}html[data-text-size="normal"
       c.messages.push({
         role:"assistant",
         content:pending.textContent,
-        error:true
+        error:true,
+        createdAt:assistantCreatedAt
       });
 
       c.messages=c.messages.slice(-MAX_HISTORY);
@@ -1732,6 +1758,11 @@ html[data-text-size="small"] .bubble{font-size:13px}html[data-text-size="normal"
     saveSettings();
   };
   $("confirmDeleteToggle").onchange=event=>{settings.confirmDelete=event.target.checked;saveSettings()};
+  $("timestampsToggle").onchange=event=>{settings.showTimestamps=event.target.checked;saveSettings();render()};
+  $("avatarsToggle").onchange=event=>{settings.showAvatars=event.target.checked;saveSettings()};
+  $("autoScrollToggle").onchange=event=>{settings.autoScroll=event.target.checked;saveSettings()};
+  $("reducedMotionToggle").onchange=event=>{settings.reducedMotion=event.target.checked;saveSettings()};
+  $("suggestionsToggle").onchange=event=>{settings.showSuggestions=event.target.checked;saveSettings()};
   document.querySelectorAll("[data-text-size]").forEach(button=>button.onclick=()=>{settings.textSize=button.dataset.textSize;saveSettings()});
   function downloadJSON(filename,data){
     const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});
