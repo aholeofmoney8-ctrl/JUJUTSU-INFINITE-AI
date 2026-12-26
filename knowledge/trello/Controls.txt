@@ -1,0 +1,22 @@
+Source: Jujutsu Infinite Trello — Controls card
+Source URL: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+Keyboard and mouse controls
+- Left Mouse Button: Punch.
+- Right Mouse Button: Trigger Black Flash or chanting; unlock these in their respective skill trees.
+- Spacebar: Jump. Press twice to double jump.
+- Q: Dash. Press Q again after dashing for a shorter dash. Press Q again without a directional key to cancel the dash.
+- R: Heavy punch.
+- E: Rush. Hold to prepare and release to perform. Without a target in sight, rush moves in the direction the camera faces. With a target in sight, an audio cue plays before the dash toward the target.
+- F: Block.
+- H: Vent when prompted to escape combos.
+- J: Travel back to spawn or teleport to the current quest.
+- B: Emote wheel.
+- Shift + P: Freecam.
+- Ctrl + P: Hide UI.
+- Left Ctrl: Toggle sprint.
+- Left Shift: Shift lock.
+
+Notes
+- These are the controls listed on the Trello card. Platform-specific/mobile controls may differ.
+- Trello content can become outdated; verify against current in-game settings when needed.
