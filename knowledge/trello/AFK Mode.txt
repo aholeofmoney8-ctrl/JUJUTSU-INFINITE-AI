@@ -1,0 +1,10 @@
+Source: Jujutsu Infinite Trello — AFK Mode card
+Source URL: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+AFK Mode
+- AFK Mode is a separate realm where players can remain inactive and accumulate spins.
+- The Trello card says players can also earn chests that can be redeemed after returning to the main game.
+- Access it through the wooden door at the spawn area.
+- The card also says players who remain inactive in the main world for an extended period may be moved to AFK Mode automatically.
+
+The original card mentions third-party automation tools; this reference intentionally does not repeat that recommendation. Availability and rewards may change.
