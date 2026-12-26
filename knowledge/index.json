@@ -2,93 +2,20 @@
   "version": 1,
   "description": "JJI AI knowledge manifest. Trello is the primary broad reference; newer Realm Two update notes override older Trello entries where they conflict. Trading Values remains in its original single file.",
   "knowledge": [
-    {
-      "id": "items-database",
-      "name": "Items Database",
-      "completion": 100,
-      "file": "knowledge/Items Database.txt",
-      "format": "text",
-      "description": "Non-trading items, consumables, progression items, materials, and story items."
-    },
-    {
-      "id": "progression",
-      "name": "Progression",
-      "completion": 100,
-      "file": "knowledge/Progression Guide.txt",
-      "format": "text",
-      "description": "Missions, Sorcerer Grades, mastery, and progression unlocks, including Realm Two's level cap of 620."
-    },
-    {
-      "id": "domains",
-      "name": "Domains",
-      "completion": 100,
-      "file": "knowledge/Domains Reference.txt",
-      "format": "text",
-      "description": "Domain requirements, activation rules, clashes, and documented Domain list."
-    },
-    {
-      "id": "skill-trees",
-      "name": "Skill Trees and Abilities",
-      "completion": 100,
-      "file": "knowledge/Skill Trees and Abilities.txt",
-      "format": "text",
-      "description": "Skill-tree branches, Focus, Boost Tree, and general ability unlock mechanics."
-    },
-    {
-      "id": "health",
-      "name": "Health",
-      "completion": 100,
-      "file": "knowledge/Health.txt",
-      "format": "text",
-      "description": "Health Skill Tree, parries, healing passives, and Reverse Cursed Technique."
-    },
-    {
-      "id": "techniques",
-      "name": "Techniques",
-      "completion": 100,
-      "file": "knowledge/Techniques.txt",
-      "format": "text",
-      "description": "Innate Technique index, Technique Skill Tree, chanting, and technique utility skills."
-    },
-    {
-      "id": "trello-general",
-      "name": "Trello General Reference",
-      "completion": 100,
-      "file": "knowledge/Trello General Reference.txt",
-      "format": "text",
-      "description": "General gameplay systems, missions, investigations, raids, crafting, events, Domains, Black Flash, and PvP overview from Trello."
-    },
-    {
-      "id": "crafting",
-      "name": "Crafting and Recipes",
-      "completion": 100,
-      "file": "knowledge/Crafting and Recipes.txt",
-      "format": "text",
-      "description": "Supplied consumable, investigation, boss, equipment, and Six-Eyed Calamity raid recipes."
-    },
-    {
-      "id": "realm-two",
-      "name": "Realm Two",
-      "completion": 100,
-      "file": "knowledge/Realm Two Guide.txt",
-      "format": "text",
-      "description": "Realm Two progression, regions, quests, bosses, loot, world-boss rifts, lives, inventory UI, and patch notes."
-    },
-    {
-      "id": "codes",
-      "name": "Codes",
-      "completion": 100,
-      "file": "knowledge/Codes.txt",
-      "format": "text",
-      "description": "Known Jujutsu Infinite redeem codes, rewards, redemption steps, and source-confidence notes."
-    },
-    {
-      "id": "trading-values",
-      "name": "Trading Values",
-      "completion": 100,
-      "file": "Jujutsu Infinite Values.txt",
-      "format": "text",
-      "description": "The existing single-file trading values database; unchanged."
-    }
+    {"id":"items-database","name":"Items Database","completion":100,"file":"knowledge/Items Database.txt","format":"text","description":"Non-trading items, consumables, progression items, materials, and story items."},
+    {"id":"progression","name":"Progression","completion":100,"file":"knowledge/Progression Guide.txt","format":"text","description":"Missions, Sorcerer Grades, mastery, and progression unlocks, including Realm Two's level cap of 620."},
+    {"id":"domains","name":"Domains","completion":100,"file":"knowledge/Domains Reference.txt","format":"text","description":"Domain requirements, activation rules, clashes, and documented Domain list."},
+    {"id":"skill-trees","name":"Skill Trees and Abilities","completion":100,"file":"knowledge/Skill Trees and Abilities.txt","format":"text","description":"Skill-tree branches, Focus, Boost Tree, and general ability unlock mechanics."},
+    {"id":"health","name":"Health","completion":100,"file":"knowledge/Health.txt","format":"text","description":"Health Skill Tree, parries, healing passives, and Reverse Cursed Technique."},
+    {"id":"techniques","name":"Techniques","completion":100,"file":"knowledge/Techniques.txt","format":"text","description":"Innate Technique index, Technique Skill Tree, chanting, and technique utility skills."},
+    {"id":"trello-general","name":"Trello General Reference","completion":100,"file":"knowledge/Trello General Reference.txt","format":"text","description":"General gameplay systems, missions, investigations, raids, crafting, events, Domains, Black Flash, and PvP overview from Trello."},
+    {"id":"controls-settings","name":"Controls and Settings","completion":100,"file":"knowledge/Controls and Settings.txt","format":"text","description":"Keyboard controls, menu layout, gameplay, graphics, mobile, social, audio, and debug settings."},
+    {"id":"titles-events-commands","name":"Titles Events and Commands","completion":100,"file":"knowledge/Titles Events and Commands.txt","format":"text","description":"Chat commands, title categories, historical event titles, ranked titles, and mastery titles."},
+    {"id":"worlds-npcs-modes","name":"Worlds NPCs and Modes","completion":100,"file":"knowledge/Worlds NPCs and Modes.txt","format":"text","description":"Realm locations, NPC index, party rules, AFK mode, customization, and PVP game modes."},
+    {"id":"progression-activities","name":"Progression Activities and Systems","completion":100,"file":"knowledge/Progression Activities and Systems.txt","format":"text","description":"Story entry, missions, investigations, boss raids, crafting systems, Domains, Black Flash, Chanting, and trading rules."},
+    {"id":"crafting","name":"Crafting and Recipes","completion":100,"file":"knowledge/Crafting and Recipes.txt","format":"text","description":"Supplied consumable, investigation, boss, equipment, and Six-Eyed Calamity raid recipes."},
+    {"id":"realm-two","name":"Realm Two","completion":100,"file":"knowledge/Realm Two Guide.txt","format":"text","description":"Realm Two progression, regions, quests, bosses, loot, world-boss rifts, lives, inventory UI, and patch notes."},
+    {"id":"codes","name":"Codes","completion":100,"file":"knowledge/Codes.txt","format":"text","description":"Known Jujutsu Infinite redeem codes, rewards, redemption steps, and source-confidence notes."},
+    {"id":"trading-values","name":"Trading Values","completion":100,"file":"Jujutsu Infinite Values.txt","format":"text","description":"The existing single-file trading values database; unchanged."}
   ]
 }
