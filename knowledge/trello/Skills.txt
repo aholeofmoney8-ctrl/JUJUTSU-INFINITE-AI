@@ -1,0 +1,8 @@
+Source: Jujutsu Infinite Trello — Skills card
+Source URL: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+Skills menu
+- The Skills menu is used to equip skills unlocked through the skill tree.
+- The Trello card provides no further mechanics or complete skill list in this section.
+
+For unlock requirements and individual skill details, consult the separate skill-tree and ability reference files when available.
