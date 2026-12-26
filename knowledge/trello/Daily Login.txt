@@ -1,0 +1,8 @@
+Source: Jujutsu Infinite Trello — Daily Login card
+Source URL: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+Daily login rewards
+- Rewards are claimed by opening Jujutsu Infinite and collecting the reward shown for the current login day.
+- The Trello card says players do not need to log in every single day to preserve progress; skipped days do not necessarily reset the reward sequence.
+
+The card references an in-game reward schedule image. Individual reward contents are not transcribed here because they are not present in the parsed text.
