@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "description": "JJI AI knowledge manifest. Each completed category points to its own content file. Trading Values remains in its original single file.",
+  "description": "JJI AI knowledge manifest. Trello is the primary broad reference; newer Realm Two update notes override older Trello entries where they conflict. Trading Values remains in its original single file.",
   "knowledge": [
     {
       "id": "items-database",
@@ -32,7 +32,31 @@
       "completion": 100,
       "file": "knowledge/Skill Trees and Abilities.txt",
       "format": "text",
-      "description": "Skill-tree branches, Focus, Boost Tree, utility abilities, and Innate unlock mechanics."
+      "description": "Skill-tree branches, Focus, Boost Tree, and general ability unlock mechanics."
+    },
+    {
+      "id": "health",
+      "name": "Health",
+      "completion": 100,
+      "file": "knowledge/Health.txt",
+      "format": "text",
+      "description": "Health Skill Tree, parries, healing passives, and Reverse Cursed Technique."
+    },
+    {
+      "id": "techniques",
+      "name": "Techniques",
+      "completion": 100,
+      "file": "knowledge/Techniques.txt",
+      "format": "text",
+      "description": "Innate Technique index, Technique Skill Tree, chanting, and technique utility skills."
+    },
+    {
+      "id": "trello-general",
+      "name": "Trello General Reference",
+      "completion": 100,
+      "file": "knowledge/Trello General Reference.txt",
+      "format": "text",
+      "description": "General gameplay systems, missions, investigations, raids, crafting, events, Domains, Black Flash, and PvP overview from Trello."
     },
     {
       "id": "crafting",
@@ -40,7 +64,7 @@
       "completion": 100,
       "file": "knowledge/Crafting and Recipes.txt",
       "format": "text",
-      "description": "Complete supplied consumable, investigation, boss, equipment, and Six-Eyed Calamity raid recipe list, including ingredients, quantities, and documented effects."
+      "description": "Supplied consumable, investigation, boss, equipment, and Six-Eyed Calamity raid recipes."
     },
     {
       "id": "realm-two",
