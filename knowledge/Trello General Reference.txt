@@ -1,0 +1,59 @@
+JUJUTSU INFINITE — TRELLO GENERAL REFERENCE
+Primary source: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+Reviewed: 2026-12-26
+Status: Historical baseline; some cards may be outdated. The Trello board itself says its Realm Two update may be delayed.
+
+BOARD SECTIONS IDENTIFIED
+The public Trello information index contains sections covering:
+• General gameplay and controls
+• Progression and story
+• Missions and investigations
+• Boss raids
+• Crafting
+• Events
+• Domain Expansion
+• Black Flash and Chanting
+• PVP modes
+• Skill trees
+• Innate Techniques and mastery cards
+• Cursed tools and equipment cards
+• Armor and accessories
+• Skill scrolls and miscellaneous items
+• Codes and update information where available
+
+CORE GAMEPLAY
+• Missions provide EXP, money, mastery progress, chests, and grade-up materials.
+• The Trello lists mission types including Exorcise, Capture, Kill Curse User, Kill a Band, and Exorcise Unregistered Spirit.
+• Investigations are cooperative activities with map-specific rewards and keys used as pity/crafting materials.
+• Realm Two investigations listed on the board are Clan Massacre and Sky Stadium.
+• Boss raids provide boss-specific drops and crafting materials.
+• Crafting is used for equipment and other items, with materials sourced from investigations and boss raids.
+
+PARTIES
+The Trello describes parties of up to four players. Party members receive a portion of EXP from enemies defeated by other party members.
+
+DOMAIN EXPANSION
+• Not every Innate Technique has a Domain Expansion.
+• The Trello lists technique-specific eligibility and says full Domain unlocks require a Domain Shard plus purchasing/equipping the corresponding skill.
+• Most Domains use a meter that fills through dealing or taking damage; Idle Death Gamble is described as an exception.
+• Domain clashes occur when players expand in close proximity and use a timing minigame.
+
+BLACK FLASH AND CHANTING
+• Black Flash is unlocked through Focus Awaken.
+• Black Flash tokens are earned by successful Black Flashes; the Trello says they are used for certain Maximum Techniques, not required to perform Black Flash.
+• Chanting is unlocked through the Technique tree and amplifies compatible Innate abilities.
+• Some techniques can be chained together while in a Maximum Technique mode.
+
+EVENTS
+The Trello contains event cards for Winter 2025, Lunar New Year 2025, Halloween 2025, Winter 2026, Lunar New Year 2026, and Halloween 2026. Event dates, availability, and rewards are historical; check current game announcements before treating an event as active.
+
+REALM TWO NOTES ALREADY DOCUMENTED
+See Realm Two Guide.txt for level cap 620, eight storyline quests, Tokyo Colony One, Sendai Colony, investigations, world-boss rifts, lives system, inventory changes, and the four named Boost Tree categories.
+
+DATA QUALITY POLICY FOR THIS KNOWLEDGE BASE
+• Trello is the primary source for broad coverage.
+• Keep old-but-useful entries and mark them as Trello baseline / potentially outdated.
+• Prefer newer official update notes when they directly conflict with older Trello cards.
+• Never invent missing percentages, costs, unlock requirements, or item effects.
+• Preserve category separation so the chatbot can retrieve the correct reference file.
+• Weapon catalogue content is intentionally not duplicated in this file.
