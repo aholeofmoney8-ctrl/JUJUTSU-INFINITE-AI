@@ -1,0 +1,39 @@
+Source: Jujutsu Infinite Trello — Gamepasses card
+Source URL: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+General
+- Gamepasses can be purchased from the game's Store page or in-game shop.
+- The in-game shop can gift gamepasses to other players.
+- The Trello card says eligible gamepasses can be converted into tradeable items through the shop's gift interface.
+
+Innate Slots 3 and 4
+- Each slot gamepass is listed at 399 Robux.
+- Both together are listed at 798 Robux.
+- They allow two additional innate slots, for four total.
+
+Heavenly Restriction
+- Listed at 1,699 Robux.
+- The card describes it as an alternate moveset that disables innate techniques while active.
+- The card says it can be toggled by speaking to the Mysterious Phantom NPC, found in starter areas.
+- The Trello card links to a separate moveset reference; this file does not reproduce detailed combat instructions.
+
+Extra Emote Slots
+- Listed at 149 Robux.
+- Expands the emote wheel from four slots to eight.
+- The emote wheel is opened with B on keyboard.
+
+Item Notifier
+- Listed at 2,699 Robux.
+- Notifies the player when an item spawns and indicates the relevant area if the player is elsewhere.
+
+Innate Bag
+- Listed at 799 Robux.
+- Allows the player to equip previously spun innate techniques.
+- Techniques spun before purchase become accessible after purchase.
+
+Skip Spins
+- Listed at 149 Robux.
+- Skips the innate spinning animation.
+- The card also describes an auto-spin option that can stop on a selected rarity threshold.
+
+Prices and features are copied as the Trello card's stated information and may be outdated. Verify current prices in the Roblox experience before relying on them.
