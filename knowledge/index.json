@@ -33,6 +33,10 @@
     {"id":"trello-investigations","name":"Trello — Investigations","completion":100,"file":"knowledge/trello/Investigations.txt","format":"text","description":"Separate Trello card reference for investigation system and Realm Two investigation names."},
     {"id":"trello-boss-raids","name":"Trello — Boss Raids","completion":100,"file":"knowledge/trello/Boss Raids.txt","format":"text","description":"Separate Trello card reference for raid lobbies, group size, rewards, and difficulty."},
     {"id":"trello-domain-expansion","name":"Trello — Domain Expansion Guide","completion":100,"file":"knowledge/trello/Domain Expansion Guide.txt","format":"text","description":"Separate Trello card reference for Domain eligibility, unlocking, and clashes."},
-    {"id":"trello-black-flash-chanting","name":"Trello — Black Flash and Chanting","completion":100,"file":"knowledge/trello/Black Flash and Chanting.txt","format":"text","description":"Separate Trello card reference for Black Flash and Chanting system overviews."}
+    {"id":"trello-black-flash-chanting","name":"Trello — Black Flash and Chanting","completion":100,"file":"knowledge/trello/Black Flash and Chanting.txt","format":"text","description":"Separate Trello card reference for Black Flash and Chanting system overviews."},
+    {"id":"trello-afk-mode","name":"Trello — AFK Mode","completion":100,"file":"knowledge/trello/AFK Mode.txt","format":"text","description":"Separate Trello card reference for AFK Mode access and rewards."},
+    {"id":"trello-realms-npcs","name":"Trello — Realms and NPC Index","completion":100,"file":"knowledge/trello/Realms and NPC Index.txt","format":"text","description":"Separate Trello card reference for realm locations, NPCs, progression hubs, and world-boss locations."},
+    {"id":"trello-pvp-modes","name":"Trello — PVP Modes","completion":100,"file":"knowledge/trello/PVP Modes.txt","format":"text","description":"Separate Trello card reference for casual, ranked, and event game-mode names."},
+    {"id":"trello-trading-rules","name":"Trello — Trading and Trade Hub Rules","completion":100,"file":"knowledge/trello/Trading and Trade Hub Rules.txt","format":"text","description":"Separate Trello card reference for general trade limits and Trade Hub rules."}
   ]
 }
