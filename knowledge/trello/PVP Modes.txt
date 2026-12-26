@@ -1,0 +1,26 @@
+Source: Jujutsu Infinite Trello — PVP Modes card
+Source URL: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+PVP overview
+- PVP modes provide competitive matches with other players.
+- The Trello card says accessories and titles can be earned through these modes.
+
+Casual PVP
+- The /duel [PlayerName] chat command can initiate a private duel from the main world.
+
+Ranked PVP
+- The card lists 1v1 and 2v2 matchmaking.
+- Winning matches awards casino chips, which the card describes as progression currency for ranked rewards.
+- Players increase their rank by winning matches.
+- The ranked "Casino" option is described as the battlepass track; the card says casino chips are spent to progress through it.
+
+Exchange Event modes named on the card
+- Showdown
+- Exorcism
+- Deathmatch
+- Capture
+- Hardpoint
+
+The card also mentions daily and weekly quests, a battlepass with free and premium tracks, and progression quests for Awakening V2.
+
+This file provides only a high-level game-mode index. It does not include match tactics or instructions for violent activity. Event and ranked systems may be revised.
