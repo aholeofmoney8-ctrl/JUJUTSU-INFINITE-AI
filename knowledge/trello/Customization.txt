@@ -1,0 +1,24 @@
+Source: Jujutsu Infinite Trello — Customization card
+Source URL: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+Customization overview
+The customization menu lets players spin for and equip innate techniques, access previously spun techniques through the Innate Bag feature when eligible, and change cursed-energy color.
+
+Innates
+- The Innates menu is used to spin for innate techniques.
+- Using Spin rolls the selected innate slot and grants a random innate technique.
+- The odds for each innate technique are displayed in the game UI.
+- Special Grade pity: after 749 spins without obtaining a Special Grade, the 750th spin is guaranteed to produce one.
+- Obtaining a Special Grade before or on the pity spin resets the meter.
+
+Innate Bag
+- Allows players to equip innate techniques they previously spun.
+- Requires the Innate Bag gamepass.
+- Techniques spun before purchasing the gamepass become accessible after purchase.
+- Mastery progress is retained across techniques, allowing progress on different techniques without losing prior mastery.
+
+Cosmetics
+- The Trello card states that changing cursed-energy color costs 49 Robux.
+- It lists 14 different cursed-energy colors at the time the card was written.
+
+Trello details can become outdated; check the current in-game UI for current prices, odds, and options.
