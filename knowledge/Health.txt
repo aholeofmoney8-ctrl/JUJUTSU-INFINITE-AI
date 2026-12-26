@@ -1,0 +1,44 @@
+JUJUTSU INFINITE — HEALTH REFERENCE
+Primary source: Official Jujutsu Infinite Trello board
+Source URL: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+Reviewed: 2026-12-26
+Freshness: Trello content may lag Realm Two; treat numerical values as historical reference until confirmed in-game.
+
+HEALTH SKILL TREE
+The Health Skill Tree focuses on survivability. The Trello describes it as the route to Reverse Cursed Technique (RCT), with a substantial stat-point cost. Some nodes require up to three upgrade levels before progressing.
+
+UNLOCK
+• Health Awaken — unlocks the Health tree and allows perfectly timed blocks to parry.
+
+HEALTH INCREASE NODES
+• Health Increase 1 — HP +1 / +2 / +3.
+• Health Increase 2 — HP +1 / +2 / +3.
+• Health Increase 3 — HP +1 / +2 / +3.
+• Health Increase 4 — HP +1 / +2 / +3.
+
+PARRY NODES
+• Parry Focus 1 — each parry grants 5% / 10% / 15% of a Focus bar.
+• Parry Focus 2 — each parry grants 20% / 25% / 30% of a Focus bar.
+• Vampiric Parry 1 — each parry heals approximately 0.6% / 1.2% / 2% HP.
+• Vampiric Parry 2 — each parry heals approximately 2.6% / 3.2% / 4% HP.
+
+PASSIVE ABILITIES
+• Status Resistance — reduces duration of status effects inflicted by others by 10% / 20% / 30%.
+• Death's Door — below 25% HP, healing moves are buffed by 50%.
+• Heal Support — allows RCT to be used on nearby party allies.
+• Perfect Benediction — while focusing RCT, landing a Perfect grants you and healed allies +10% damage and defense for 25 seconds. Requires Advanced Focus Trainer training.
+• RCT Wave — a successful RCT focus emits a healing wave that restores nearby allies. Requires Advanced Focus Trainer training.
+
+EQUIPPABLE SKILLS
+• Slow Reverse Cursed Technique — heal yourself using the Focus meter. Dealing damage speeds healing. The Trello lists minimum healing efficiency of 8% and maximum of 14%.
+• Binding Vow: Arm Sacrifice — when about to die, sacrifices an arm for a small amount of HP and moves the user away from the opponent. RCT restores the arm; the skill cannot be used again until the user dies.
+• Brain Heal — exchange 10% HP for 10% Domain Expansion meter.
+• Burst Reverse Cursed Technique — quickly heals 15% HP at the cost of one Focus bar; replaces Slow RCT.
+
+RELATED SYSTEM NOTES
+• Health is one of the stat dimensions used by equipment stats.
+• Realm Two adds a separate Boost Tree category called Health Boost. The Realm Two guide video names it but does not clearly state its exact numerical effect. Do not invent a value.
+• Realm Two equipment may have different stats and effects from Realm One equipment. Check current in-game descriptions before relying on old values.
+
+SOURCE NOTES
+The Health Skill Tree details above are transcribed from the official Trello board's Health Skill Tree card. Some Trello information may be outdated, and the board itself notes the Realm Two Trello update may be delayed. Treat this file as a useful baseline, not a guarantee of current live values.
