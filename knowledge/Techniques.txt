@@ -1,0 +1,91 @@
+JUJUTSU INFINITE — TECHNIQUES REFERENCE
+Primary source: Official Jujutsu Infinite Trello board
+Source URL: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+Reviewed: 2026-12-26
+Freshness: The Trello board may not yet include all Realm Two revisions. Verify current in-game descriptions where values may have changed.
+
+INNATE TECHNIQUES INDEX
+The Trello's Innate Technique title list identifies these techniques:
+• Blazing Courage
+• Volcano
+• Soul Manipulation
+• Tool Manipulation
+• Boogie Woogie
+• Demon Vessel
+• Cloning Technique
+• Hydrokinesis
+• Curse Queen
+• Construction
+• Cursed Speech
+• Judgeman
+• Ratio Technique
+• Infinity
+• Gambler Fever
+• Cryokinesis
+• Blood Manipulation
+• Straw Doll
+• Star Rage
+• Heavenly Restriction
+• Puppet
+• Ancient Construction
+• Thunder God
+• Projection
+• Plant Manipulation
+• Soul King
+
+Note: This is a list of techniques named by the Trello's mastery-title section, not a guaranteed complete or current Realm Two roster. Rarity, spins, move lists, and mastery unlocks may change.
+
+GENERAL UNLOCK / MASTERY NOTES
+• Innate Techniques are obtained through the Innates customization menu.
+• The Innate Bag allows equipping previously spun techniques; the Trello describes it as a gamepass feature.
+• Mastery progress is saved for individual techniques according to the Trello's Innate Bag description.
+• Innate-specific skills are unlocked through their corresponding technique progression.
+• Domain Expansions and Maximum skills have separate unlock requirements; see Domains Reference.txt.
+
+TECHNIQUE SKILL TREE
+The Trello describes the Technique tree as unlocking cursed techniques and improving Innate ability damage. Some upgrades have up to three levels.
+
+UNLOCK
+• Technique Awaken — unlocks the Technique tree and Cursed Tendril. Heavenly Restriction users receive Chain Grab as their variant.
+
+TECHNIQUE DAMAGE
+• Technique Increase 1 — technique damage +1 / +2 / +3.
+• Technique Increase 2 — technique damage +1 / +2 / +3.
+• Technique Increase 3 — technique damage +1 / +2 / +3.
+• Technique Increase 4 — technique damage +1 / +2 / +3.
+
+CHANTING
+• Chanting — unlocks chanting for compatible cursed techniques.
+• Chant Proficiency — chanted move damage +2% / +4% / +6%.
+• Condensed Chant — focus needle moves faster, but chants refund 25% Focus on use. Requires Advanced Focus Trainer training.
+• Cursed Clarity — increases the Perfect window. Requires Advanced Focus Trainer training.
+
+PASSIVE ABILITIES
+• Curse Vision — reveals nearby cursed energy; a spark appears on users able to use Domain Expansion.
+• Chorus of Sparks — a Perfect chant grants a Black Flash token. Requires Advanced Focus Trainer training.
+• Barrier Mastery — Domain Expansions last 30 seconds longer and can be cast while stunned, with an additional one-second creation time when cast while stunned.
+
+EQUIPPABLE TECHNIQUE SKILLS
+• Cursed Tendril — grabs an opponent with cursed energy and pulls them closer.
+• Cursed Reinforcement — grants 8% increased defense for 40 seconds.
+• Veil — barrier that prevents players from running away once cast; lasts 60 seconds and cannot be cast near another Veil.
+• Divergent Fist — grants 10% increased M1 damage for 30 seconds.
+• Divergent Fist: Second Impact — a delayed second impact follows the punch.
+• Simple Domain — counters Domain Expansions; Domain status effects are temporarily removed inside its circle.
+• Hollow Wicker Basket — advanced anti-Domain technique; while active, the user cannot use Innate Techniques but is immune to Domain effects.
+
+OTHER CORE COMBAT SYSTEMS
+• Black Flash requires Focus Awaken in the Focus Skill Tree. The Trello describes filling a Focus bar by dealing damage, then using the Black Flash input sequence or a compatible move.
+• Chanting requires the Chanting node in the Technique Skill Tree and a filled Focus bar. Compatible moves are indicated in the moveset.
+• Some Innate techniques have Domain Expansion or Maximum modes. Requirements vary by technique; consult Domains Reference.txt and the individual in-game technique card.
+
+REALM TWO BOOST TREE
+The Realm Two guide video explicitly names four Boost categories:
+• Strength Boost — increases Strength damage.
+• Focus Boost — improves Focus speed/gain.
+• Technique Boost — improves technique-oriented performance.
+• Health Boost — explicitly named as the fourth category; exact numerical effect was not clearly stated.
+Exact point costs, percentages, prerequisites, and complete branches remain unverified.
+
+SOURCE / STALENESS NOTES
+The official Trello board is the primary reference, but some cards may be old. The board's own notice says its Realm Two update may be delayed. This file preserves useful information and labels the uncertainty instead of silently presenting old values as guaranteed current facts.
