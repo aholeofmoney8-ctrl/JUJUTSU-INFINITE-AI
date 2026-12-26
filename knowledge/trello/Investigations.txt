@@ -1,0 +1,22 @@
+Source: Jujutsu Infinite Trello — Investigations card
+Source URL: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+Investigation basics
+- Investigations are repeatable mission activities on different maps.
+- The Trello card says investigations can be played with up to four players.
+- Start by entering the yellow portal at Jujutsu High.
+- Each investigation has its own chest rewards, viewable in the preparation screen.
+- Higher difficulty increases the listed drop rates.
+- Completing investigation tasks grants map-specific keys. The card describes these keys as pity materials that can be used to craft investigation-specific drops.
+
+Realm One structure
+The card describes a sequence of objectives, with rewards such as investigation chests and map-specific keys. The objective sequence and final encounter vary.
+
+Realm Two investigations named by the card
+- Clan Massacre
+- Sky Stadium
+
+The Realm Two section says each investigation has its own keys and chests with potentially unique rewards. Specific mission objectives are intentionally not reproduced here.
+
+Accuracy note
+This file records the investigation system and names only. Check current in-game preparation screens for the latest objectives and rewards.
