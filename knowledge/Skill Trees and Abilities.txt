@@ -1,8 +1,8 @@
 JUJUTSU INFINITE — SKILL TREES AND ABILITIES
-Reviewed: 2026-12-15
+Reviewed: 2026-12-26
 
 OVERVIEW
-The Skill Tree / Ability Tree lets players spend stat points earned through leveling to customize their character. Public references describe branches for health, Focus, technique output, physical attributes, Innate Techniques, and Heavenly Restriction-related abilities.
+The Skill Tree / Ability Tree lets players spend stat points earned through leveling to customize their character. Public references describe branches for health, Focus, technique output, physical attributes, Innate Techniques, and Heavenly Restriction-related abilities. Realm Two adds a separate Boost Tree for specializing character-stat performance.
 
 BRANCHES IDENTIFIED IN THE DECEMBER 2026 GUIDE INDEX
 • Health — health and survivability upgrades.
@@ -13,6 +13,15 @@ BRANCHES IDENTIFIED IN THE DECEMBER 2026 GUIDE INDEX
 • Heavenly Restriction — a distinct branch/system for characters using Heavenly Restriction.
 
 The December 2026 guide index lists these six branch labels. An older detailed Fandom page describes five main branches and warns that some information is outdated. Use the six-branch index as the category map, but verify exact point costs and effects in-game.
+
+REALM TWO — BOOST TREE
+• Realm Two adds a new skill tree called the Boost Tree.
+• The first Realm Two guide video describes it as a way to strengthen selected attributes.
+• Strength Boost — increases Strength damage.
+• Focus Boost — improves Focus speed/gain.
+• Technique Boost — improves technique-oriented performance.
+• The video also describes the tree as a way to choose which stats to boost.
+• Exact point costs, percentages, prerequisites, and the complete list of Boost Tree branches were not clearly documented in the available video transcript. Do not invent numerical values; check the live tree.
 
 FOCUS BRANCH
 The older Skill Tree reference describes Focus as the system that enables Focus and Black Flash:
@@ -47,9 +56,10 @@ HOW TO READ THE TREE
 • A Domain or Maximum unlock has its own progression-item requirement; it is not simply an ordinary stat-point purchase.
 
 SOURCE QUALITY NOTE
-The Fandom Skill Tree page explicitly warns that some information is outdated. The December 2026 guide index lists six branches, while the older detailed page provides examples and mechanics. Exact costs, percentages, unlock requirements, and branch completeness should be confirmed in the live game after updates.
+The Fandom Skill Tree page explicitly warns that some information is outdated. The December 2026 guide index lists six branches, while the older detailed page provides examples and mechanics. Realm Two Boost Tree details above are limited to what was visible/described in the December 25 guide video. Exact costs, percentages, unlock requirements, and branch completeness should be confirmed in the live game.
 
 SOURCES
 https://jujutsuinfinite.fandom.com/wiki/Skill_Tree
 https://jujutsucalc.com/wiki
 https://jujutsuinfinite.fandom.com/wiki/Mastery
+https://youtu.be/tPA_wNuguiE
