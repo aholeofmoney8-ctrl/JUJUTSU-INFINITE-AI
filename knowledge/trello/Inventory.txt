@@ -1,0 +1,11 @@
+Source: Jujutsu Infinite Trello — Inventory card
+Source URL: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+Inventory overview
+- The inventory displays equipment and items obtained during gameplay.
+- Players can equip armor and other equipment.
+- Boss and event drop items can be viewed in the inventory.
+- The Trello card states that selecting an item provides an option to sell it for in-game currency.
+
+Scope
+This is the general inventory-system description only. Individual item catalogues are documented separately where available. Restricted weapon/tool cataloguing is intentionally not included.
