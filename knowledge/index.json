@@ -361,6 +361,22 @@
       "file": "knowledge/trello/cards/Events.txt",
       "format": "text",
       "description": "Seasonal event structure and historical event names."
+    },
+    {
+      "id": "trello-card-infinity",
+      "name": "Trello Card — Infinity",
+      "completion": 100,
+      "file": "knowledge/trello/cards/Infinity.txt",
+      "format": "text",
+      "description": "High-level Infinity technique mechanics from the Trello card."
+    },
+    {
+      "id": "trello-card-soul-manipulation",
+      "name": "Trello Card — Soul Manipulation",
+      "completion": 100,
+      "file": "knowledge/trello/cards/Soul Manipulation.txt",
+      "format": "text",
+      "description": "High-level Soul Manipulation technique mechanics from the Trello card."
     }
   ]
 }
