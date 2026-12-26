@@ -835,6 +835,7 @@ body.hide-avatars .avatar{display:none}
 body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 .suggestions[hidden]{display:none!important}
 .top-actions{display:flex;align-items:center;gap:6px}.top-actions .icon-btn{width:34px;height:34px}
+.action-toast{position:fixed;left:50%;bottom:calc(88px + env(safe-area-inset-bottom));transform:translate(-50%,12px);z-index:20;max-width:min(90vw,440px);padding:11px 15px;border:1px solid #46536a;border-radius:12px;background:#171e29;color:#f2f5fa;font-size:12px;font-weight:650;box-shadow:0 12px 35px #0008;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;text-align:center}.action-toast.visible{opacity:1;transform:translate(-50%,0)}.action-toast[data-type="error"]{border-color:#874b55;color:#ffc1c7}
 @media(max-width:720px){.top-actions{gap:3px}.top-actions .icon-btn{width:32px;height:32px}}
 @media(max-width:720px){
   .sidebar{background:linear-gradient(180deg,#15111b,#0d0c11);border-right:1px solid rgba(185,154,232,.2)}
@@ -874,6 +875,7 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
   </aside>
 
   <main class="main">
+    <div id="actionToast" class="action-toast" role="status" aria-live="polite"></div>
 
     <header class="topbar">
       <div class="top-left">
@@ -1085,6 +1087,16 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
   const DEFAULT_SETTINGS = {theme:"dark",accent:"violet",enterToSend:true,compact:false,textSize:"normal",confirmDelete:true,showTimestamps:false,showAvatars:true,autoScroll:true,reducedMotion:false,showSuggestions:true};
 
   const $ = id => document.getElementById(id);
+  let actionToastTimer=null;
+  function showToast(message,type="success"){
+    const toast=$("actionToast");
+    if(!toast)return;
+    toast.textContent=message;
+    toast.dataset.type=type;
+    toast.classList.add("visible");
+    clearTimeout(actionToastTimer);
+    actionToastTimer=setTimeout(()=>toast.classList.remove("visible"),2600);
+  }
 
   // Storage is best-effort: Safari privacy settings, quota limits, or
   // corrupted old data must never prevent the chat UI from starting.
@@ -1277,6 +1289,7 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
     if(activeId===id) activeId=chats[0]?.id || createChat();
     persist();
     render();
+    showToast("Conversation deleted.");
   }
 
   function renderChatList(){
@@ -1721,14 +1734,13 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
 
   $("clearBtn").onclick=()=>{
     const c=current();
-
     if(!c)return;
-
+    if(c.messages.length&&settings.confirmDelete!==false&&!window.confirm("Clear this conversation? This cannot be undone."))return;
     c.messages=[];
     c.title="New chat";
-
     save();
     render();
+    showToast("Current conversation cleared.");
   };
 
   $("settingsBtn").onclick=()=>showPage("settings");
@@ -1765,18 +1777,42 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
   $("suggestionsToggle").onchange=event=>{settings.showSuggestions=event.target.checked;saveSettings()};
   document.querySelectorAll("[data-text-size]").forEach(button=>button.onclick=()=>{settings.textSize=button.dataset.textSize;saveSettings()});
   function downloadJSON(filename,data){
-    const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});
-    const url=URL.createObjectURL(blob),a=document.createElement("a");
-    a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();
-    setTimeout(()=>URL.revokeObjectURL(url),1000);
+    try{
+      const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});
+      const url=URL.createObjectURL(blob),a=document.createElement("a");
+      a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();
+      setTimeout(()=>URL.revokeObjectURL(url),1500);
+      return true;
+    }catch(error){showToast("Could not create the backup file.","error");return false;}
   }
-  $("exportChatBtn").onclick=()=>{const c=current();if(c&&c.messages.length)downloadJSON("jji-ai-chat.json",{format:"jji-ai-chat",version:1,conversations:[c]})};
+  async function copyText(text){
+    if(navigator.clipboard&&window.isSecureContext){
+      try{await navigator.clipboard.writeText(text);return true;}catch(error){}
+    }
+    const field=document.createElement("textarea");
+    field.value=text;field.setAttribute("readonly","");
+    field.style.position="fixed";field.style.opacity="0";field.style.pointerEvents="none";
+    document.body.appendChild(field);field.select();field.setSelectionRange(0,field.value.length);
+    let copied=false;
+    try{copied=document.execCommand("copy");}catch(error){}
+    field.remove();
+    if(!copied)throw new Error("Clipboard access is unavailable in this browser.");
+    return true;
+  }
+  $("exportChatBtn").onclick=()=>{
+    const c=current();
+    if(!c){showToast("There is no conversation to export.","error");return;}
+    if(downloadJSON("jji-ai-chat.json",{format:"jji-ai-chat",version:1,conversations:[c]}))showToast("Current conversation exported.");
+  };
   $("copyReplyBtn").onclick=async()=>{
     const c=current(),last=c?.messages.slice().reverse().find(m=>m.role==="assistant"&&!m.error);
-    if(!last)return;
-    try{await navigator.clipboard.writeText(last.content);$("copyReplyBtn").title="Copied latest reply"}catch(error){$("copyReplyBtn").title="Copy unavailable"}
+    if(!last){showToast("There is no JJI AI reply to copy yet.","error");return;}
+    try{await copyText(last.content);$("copyReplyBtn").title="Copied latest reply";showToast("Latest JJI AI reply copied.");}
+    catch(error){$("copyReplyBtn").title="Copy unavailable";showToast(error.message||"Copy failed.","error");}
   };
-  $("exportAllChats").onclick=()=>downloadJSON("jji-ai-backup.json",{format:"jji-ai-backup",version:1,conversations:chats});
+  $("exportAllChats").onclick=()=>{
+    if(downloadJSON("jji-ai-backup.json",{format:"jji-ai-backup",version:1,conversations:chats}))showToast("Backup exported ("+chats.length+" conversation(s)).");
+  };
   $("importChatsBtn").onclick=()=>$("importChatsFile").click();
   $("importChatsFile").onchange=async event=>{
     const file=event.target.files?.[0];if(!file)return;
@@ -1786,8 +1822,8 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
       const merged=new Map(chats.map(c=>[c.id,c]));
       incoming.forEach(c=>merged.set(merged.has(c.id)?makeId():c.id,c));
       chats=Array.from(merged.values()).sort((a,b)=>b.updated-a.updated);
-      await persist();render();$("backupStatus").textContent="Imported "+incoming.length+" conversation(s).";
-    }catch(error){$("backupStatus").textContent="Import failed: "+error.message}
+      await persist();render();$("backupStatus").textContent="Imported "+incoming.length+" conversation(s).";showToast("Imported "+incoming.length+" conversation(s).");
+    }catch(error){$("backupStatus").textContent="Import failed: "+error.message;showToast("Import failed: "+error.message,"error")}
     event.target.value="";
   };
 
@@ -1797,6 +1833,7 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
     activeId=createChat();
     render();
     showPage("chat");
+    showToast("All saved conversations cleared.");
   };
 
   $("completionBtn").onclick=()=>{
