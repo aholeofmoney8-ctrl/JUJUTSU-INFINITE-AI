@@ -1,0 +1,71 @@
+JUJUTSU INFINITE — CONTROLS AND SETTINGS
+Source: official/community Trello reference board supplied by the user.
+Freshness: Trello can lag behind game updates. Verify current in-game behavior when uncertain.
+
+KEYBOARD AND MOUSE
+- Left Mouse Button (LMB): basic attack.
+- Right Mouse Button (RMB): trigger Black Flash or Chanting after unlocking the relevant skill.
+- Spacebar: jump; press twice to double jump.
+- Q: dash. Press Q again after dashing for a shorter dash. Press Q again without a movement direction to cancel the dash.
+- R: heavy attack.
+- E: rush. Hold to prepare and release to execute. Without a target, it moves in the direction the camera faces; with a target, it can rush toward that target.
+- F: block.
+- H: vent when prompted to escape combos.
+- J: return to spawn or teleport to the quest.
+- B: emote wheel.
+- Shift + P: free camera.
+- Ctrl + P: hide UI.
+- Left Ctrl: toggle sprint.
+- Left Shift: shift lock.
+
+MENU OVERVIEW
+- Shop: gamepasses, developer products, in-game cash/XP/mastery boosts, and code redemption.
+- Settings: audio, debug, gameplay, graphics, miscellaneous, and social options.
+- Inventory: equip available gear, inspect boss/event drops, and sell items.
+- Skills: equip abilities unlocked through skill trees.
+- Stats: access skill trees and passive-stat upgrades.
+- Customization: spin for innate techniques, manage the Innate Bag if owned, and change cursed-energy color.
+
+SETTINGS — AUDIO
+- Music Enabled: toggles in-game music.
+
+SETTINGS — DEBUG
+- Debug Hitbox: displays hitboxes for debugging.
+- Debug UI: shows attack-specific debug information and sandbox-only testing functions. The Trello describes features such as cooldown controls and restoring HP; it says Debug UI functions only in Sandbox.
+
+SETTINGS — GAMEPLAY
+- Auto Buff: automatically applies consumable buff items.
+- Instant Teleport: skips the skydiving sequence when teleporting to a selected mission.
+- Manual Focus: listed by Trello, but its exact behavior is undocumented there.
+- Manual Vent: toggles manual use of the vent mechanic.
+- PVP Enabled: toggles PVP where the mode allows it; unavailable in dedicated PVP modes.
+- Show Max Item Warning: toggles the warning shown when opening a chest while already at the maximum quantity of an item.
+- Skip Calamity Intro: skips the Six-Eyed Calamity raid intro.
+- Skip Chest Animation: toggles the chest-opening reveal animation.
+
+SETTINGS — GRAPHICS
+- Awakening Cosmetics: toggles awakening cosmetics on the avatar.
+- Camera Shake Enabled: toggles camera shake.
+- Disable Color Flashes: disables color flashes.
+- Disable Damage Effects: disables damage effects.
+- Innate Cosmetics: toggles innate cosmetics on the avatar.
+- Low GFX: enables lower graphics settings for performance.
+- Show Controls: toggles the on-screen controls display.
+- UI Movement: toggles UI movement while the player moves.
+- Vignette Enabled: toggles the screen-edge vignette.
+
+SETTINGS — MISCELLANEOUS
+- Manual Focus Mobile: listed by Trello, exact behavior undocumented there.
+- Manual Vent Mobile: toggles manual vent use on mobile.
+- Mobile Controls: toggles mobile controls.
+- Quest Invites Enabled: toggles quest invitations.
+
+SETTINGS — SOCIAL
+- Duel Invites Enabled: toggles duel requests.
+- Party Invites Enabled: toggles party invitations.
+- Trade Invites Enabled: toggles trade requests.
+
+NOTES
+- Settings names and descriptions are copied/paraphrased from the Trello reference.
+- Two settings (Manual Focus and Manual Focus Mobile) are explicitly marked unknown by the source; do not invent their function.
+- Mobile controls differ from keyboard/mouse controls.
