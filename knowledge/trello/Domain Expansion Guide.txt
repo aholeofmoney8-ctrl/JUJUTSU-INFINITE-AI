@@ -1,0 +1,18 @@
+Source: Jujutsu Infinite Trello — Domain Expansion Guide card
+Source URL: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+Domain Expansion overview
+- Not every Innate Technique supports a Domain Expansion.
+- The Trello card lists these techniques as having Domain Expansion access: Infinity, Demon Vessel, Gambler Fever, Soul Manipulation, Ancient Construction, Star Rage, Curse Queen, Thunder God, Soul King, Volcano, Hydrokinesis, Judgeman, Plant Manipulation, and Projection.
+- Story progression eventually unlocks an incomplete Domain Expansion. The card says incomplete domains provide basic damage and defense buffs without a special gimmick.
+- A Domain Shard is required to unlock a full Domain Expansion.
+- Domain abilities must also be purchased in the Skill Shop in the Skills menu and equipped to a keybind.
+- Most domains use a meter that reaches 100% before activation. The card says the meter fills through dealing or receiving damage.
+- Idle Death Gamble is noted as an exception to the usual meter rule.
+
+Domain clashes
+- A clash can occur when two players activate domains near one another at the same time.
+- The card describes a timing minigame in which M1 presses align a red marker with a light-blue section.
+- More precise timing produces a stronger clash result.
+
+The technique list and requirements are copied from the Trello card and may be outdated.
