@@ -1,0 +1,8 @@
+Source: Jujutsu Infinite Trello — Stats card
+Source URL: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+Stats menu
+- The Stats menu displays a skill tree.
+- Players can purchase different skill types and passive abilities to customize a build.
+
+The Trello card's overview does not enumerate every node or stat effect. Do not infer missing values.
