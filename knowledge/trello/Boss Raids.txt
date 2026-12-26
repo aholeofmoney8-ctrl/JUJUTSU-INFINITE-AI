@@ -1,0 +1,17 @@
+Source: Jujutsu Infinite Trello — Boss Raids card
+Source URL: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+Boss raid overview
+- Boss Raids are repeatable activities that award special rewards.
+- The Trello card says raids can be completed solo or with a group of up to five players.
+- Each boss has specialized rewards associated with its raid.
+- Higher raid difficulty increases the listed drop rates.
+
+Starting a raid
+- Step onto the raid teleporter.
+- Select the desired boss and difficulty.
+- Create a lobby or start solo.
+- The card says successful completion awards boss chests and a large amount of mission Essence.
+- Boss rewards are viewable in the boss raid menu and on the corresponding boss reference card.
+
+This is a general system reference, not a boss combat guide. Specific bosses and reward tables may change.
