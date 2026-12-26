@@ -16,12 +16,13 @@ The December 2026 guide index lists these six branch labels. An older detailed F
 
 REALM TWO — BOOST TREE
 • Realm Two adds a new skill tree called the Boost Tree.
-• The first Realm Two guide video describes it as a way to strengthen selected attributes.
-• Strength Boost — increases Strength damage.
-• Focus Boost — improves Focus speed/gain.
-• Technique Boost — improves technique-oriented performance.
-• The video also describes the tree as a way to choose which stats to boost.
-• Exact point costs, percentages, prerequisites, and the complete list of Boost Tree branches were not clearly documented in the available video transcript. Do not invent numerical values; check the live tree.
+• The first Realm Two guide video explicitly names four Boost categories:
+  - Strength Boost — increases Strength damage.
+  - Focus Boost — improves Focus speed/gain.
+  - Technique Boost — improves technique-oriented performance.
+  - Health Boost — explicitly named by the creator as the fourth category. The transcript does not clearly state its exact numerical effect, so do not invent one.
+• The creator describes the Boost Tree as a way to specialize in selected stats, or to boost pretty much every stat.
+• Exact point costs, percentages, prerequisites, and complete branch details were not clearly documented in the available video transcript. Check the live in-game tree for those specifics.
 
 FOCUS BRANCH
 The older Skill Tree reference describes Focus as the system that enables Focus and Black Flash:
@@ -56,7 +57,7 @@ HOW TO READ THE TREE
 • A Domain or Maximum unlock has its own progression-item requirement; it is not simply an ordinary stat-point purchase.
 
 SOURCE QUALITY NOTE
-The Fandom Skill Tree page explicitly warns that some information is outdated. The December 2026 guide index lists six branches, while the older detailed page provides examples and mechanics. Realm Two Boost Tree details above are limited to what was visible/described in the December 25 guide video. Exact costs, percentages, unlock requirements, and branch completeness should be confirmed in the live game.
+The Fandom Skill Tree page explicitly warns that some information is outdated. The December 2026 guide index lists six branches, while the older detailed page provides examples and mechanics. Realm Two Boost Tree details above are limited to what was visible/described in the December 25 guide video. The transcript explicitly names Health Boost but does not clearly specify its exact numerical effect. Exact costs, percentages, unlock requirements, and branch completeness should be confirmed in the live game.
 
 SOURCES
 https://jujutsuinfinite.fandom.com/wiki/Skill_Tree
