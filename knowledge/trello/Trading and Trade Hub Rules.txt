@@ -1,0 +1,17 @@
+Source: Jujutsu Infinite Trello — Trading & Trade Hub card
+Source URL: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+Trade Hub basics
+- Trading takes place in the Trade Hub map.
+- The Trello card says a trade can be initiated with /trade [USERNAME] or through the menu.
+- The other player must accept the request before the trade can proceed.
+- The card describes trading as an exchange of eligible inventory items between players.
+
+Restrictions listed by the Trello card
+- Maximum of 20 trades per day.
+- Five-minute trading cooldown.
+- Level 300 or higher is required to trade unobtainable, unique, and Special Grade items.
+- Trading is limited to the Trade Hub.
+
+Important
+This file records general trading rules only. It does not catalogue restricted weapon/tool items or provide item-specific acquisition guidance. Rules may have changed since the Trello card was written.
