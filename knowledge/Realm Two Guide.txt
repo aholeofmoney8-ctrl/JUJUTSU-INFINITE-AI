@@ -31,11 +31,13 @@ WORLD BOSS REWORK
 
 NEW SKILL TREE — BOOST TREE
 • Realm Two adds a Boost Tree.
-• The first video describes boosts for different character attributes.
-• Strength Boost increases Strength damage.
-• Focus Boost improves Focus speed/gain.
-• Technique Boost improves technique-oriented performance.
-• The video describes the tree as a way to specialize in selected stats. Exact point costs, percentages, and full branch effects were not shown clearly; confirm those in-game rather than guessing.
+• The first video describes boosts for different character attributes and explicitly mentions four Boost categories:
+  - Strength Boost — increases Strength damage.
+  - Focus Boost — improves Focus speed/gain.
+  - Technique Boost — improves technique-oriented performance.
+  - Health Boost — the creator explicitly names this fourth category; the transcript does not clearly explain its exact numerical effect.
+• The creator describes the tree as a way to specialize in selected stats, or to boost pretty much every stat.
+• Exact point costs, percentages, prerequisites, and full branch effects were not shown clearly; confirm those in-game rather than guessing.
 
 REALM TWO LOOT AND EQUIPMENT
 
