@@ -1,0 +1,159 @@
+JUJUTSU INFINITE — REALM TWO UPDATE GUIDE
+Reviewed: 2026-12-26
+
+OVERVIEW
+Realm Two is a major progression and story expansion. The supplied update log states that the level cap increased from 500 to 620 and that Realm Two adds eight cinematic storyline quests.
+
+LEVEL CAP AND STORY
+• Previous level cap: 500.
+• Realm Two level cap: 620.
+• Eight new cinematic storyline quests.
+• The first video shows the Culling Games storyline, including a Zenin clan massacre sequence, a Higuruma/Judicial Prodigy storyline segment, and a Sendai Colony segment involving Yuta, Rika, Ryu, and Uro.
+• The update log lists two investigations: Clan Massacre and Sky Stadium.
+• A new Jujutsu High hub map is available only in Realm Two.
+
+MAP REGIONS
+• Tokyo Colony One.
+• Sendai Colony.
+
+BOSSES AND WORLD BOSSES
+The supplied update log lists:
+• World bosses: Roach Curse and Contract Sorcerer.
+• Other bosses: Judicial Prodigy and Cursed Blaster.
+• The first video transcript independently confirms the level cap, Boost Tree, Tokyo Colony One, Sendai Colony, the Zenin clan massacre investigation, and Higuruma/Ryu-related story encounters. Auto-generated captions can misspell character and boss names, so use the update-log names above as the canonical labels unless an in-game name differs.
+
+WORLD BOSS REWORK
+• World bosses no longer spawn directly in the overworld.
+• Rifts spawn every hour at the locations where world bosses previously appeared.
+• Entering a rift takes players to a world-boss queue where they can team up.
+• World bosses are substantially stronger and are intended to require multiple players.
+
+NEW SKILL TREE — BOOST TREE
+• Realm Two adds a Boost Tree.
+• The first video describes boosts for different character attributes.
+• Strength Boost increases Strength damage.
+• Focus Boost improves Focus speed/gain.
+• Technique Boost improves technique-oriented performance.
+• The video describes the tree as a way to specialize in selected stats. Exact point costs, percentages, and full branch effects were not shown clearly; confirm those in-game rather than guessing.
+
+REALM TWO LOOT AND EQUIPMENT
+
+SCROLL OF CONTRACT ROULETTE
+Grants access to Contract Roulette, which randomly applies a buff or debuff when used:
+• Hotel Stay — +10 seconds of health regeneration.
+• Gym Membership — +8% damage for 15 seconds.
+• Marathon Pass — +25% speed for 30 seconds and a dash buff.
+• Outdoor Retreat — +10% defense for 20 seconds.
+• Buffet Ticket — -15% slowness and -5% defense for 15 seconds.
+
+CONTRACT ROBE
+• Increases money gained from missions, investigations, and boss fights by 10%.
+• Increases the potency of Contract Roulette buffs.
+• Decreases the potency of Contract Roulette debuffs.
+
+FESTERING LIFE SWORD
+• Infests opponents with its abilities.
+• Grants the user life steal and a burst of damage.
+• Works with Scroll of Cockroach Swarm.
+
+SCROLL OF COCKROACH SWARM
+• Launches a wave of cockroaches that infests targets in its path.
+• Infestation grants the user life steal.
+• Infestation can be detonated with Festering Life Sword.
+
+SKY TANKTOP / SKY PANTS
+• Reflects damage while the user is in Hyper Armor.
+
+VOW OF SKYLINE SHIFT
+• Distorts the space in front of the user.
+• Repositions whoever is caught inside.
+
+JUDICIAL GAVEL
+• A gavel weapon.
+• Gets upgraded when used alongside the Judgeman Innate.
+
+JUDICIAL SUIT / JUDICIAL TROUSERS
+• Increases RCT efficacy by 10%.
+
+JUDGE MASK
+• Deals 10% less damage to enemies without negative status effects.
+• Deals 20% more damage to enemies with negative status effects.
+
+GLORIOUS WIG
+• Deals 20% more damage while both the user and target are below 50% health.
+
+BLASTER JACKET / BLASTER JEANS
+• Chanted moves deal 20% more damage.
+• When the user is below 40% HP, this bonus becomes 40%.
+• Empowered chanted moves have 15% longer cooldowns.
+
+VOW OF FINAL COURSE
+• Landing a chanted move marks the target for 10 seconds.
+• The user's next landed non-Black-Flash M2 on that target consumes the mark.
+• The hit deals triple damage and applies triple knockback downward.
+
+VOW OF GRANITE DISC
+• Allows the user to teleport to a targeted enemy.
+• Summons a spinning energy disc that guardbreaks.
+
+SPLIT SOUL AND DRAGON BONE
+• A dual-wield setup using Split Soul and Dragon Bone.
+• Its moves empower the rest of the kit.
+
+VOW OF INVENTORY PRECISION
+• A binding vow for Heavenly Restriction users.
+• Allows switching to specific Inventory Curse weapons at the cost of a longer cooldown.
+
+LIVES SYSTEM
+• Respawn cards have been replaced by lives.
+• Players can now respawn even when playing solo.
+
+INVENTORY UI
+• New streamlined inventory interface.
+• More filters for items and armor.
+• Auto-sell mode.
+
+BUG FIXES, QUALITY OF LIFE, AND BALANCING
+• Added update counters to every region.
+• Fixed an issue for Heavenly Restriction users that allowed stacking multiple Confiscated visual effects.
+• Mission Board UI now collapses when refreshed.
+• Fixed Warp Calamity clipping players through floors.
+• Fixed Frame Flicker clipping players through walls.
+• Reduced collectible quest EXP rewards.
+• Reduced the number of mobs spawned during Capture missions.
+• Changed speed recalculation; stuns should now slow players.
+• Fixed the Fuga questline.
+• Adjusted the crafting menu to accommodate more tabs.
+• Renamed the World Boss crafting tab to Fortune Set.
+• EXP gain is reduced when doing content outside the player's level range.
+• Jackpot cutscene no longer plays if the player is already in a cutscene.
+• Scattering Sparks no longer plays a cutscene when used by a non-player.
+• Changed the Return to Zen Forest prompt.
+• Console and mobile lock-on now automatically disables when the target is dead.
+• Changed how Sparks of Black rush variant handles move cancelling.
+• Realm One armors that increased PVE damage do not apply in Realm Two.
+• Increased Judgeman: Objection knockback to prevent combo extension.
+• Mobile players now always sprint.
+• Fixed Warp Calamity clipping players into floors on use.
+• Fixed Frame Flicker clipping through walls.
+• Boogie Woogie swap no longer works on bosses.
+• Capture missions now grant more progress for killing curses.
+• Added a leash for bosses.
+• Added a leash for Mission Board mobs.
+• Reduced Ghastly Fist total base damage from 24 to 16.
+• Damage Gourd, Rage Gourd, and Damage Vial now only use the highest damage buff; multiple damage buffs no longer stack.
+• /buff priority: Rage Gourd, then Damage Gourd, then Damage Vial.
+• Auto Buff priority: Rage Gourd, then Damage Gourd, then Damage Vial.
+• Gavel Smash no longer applies 30 seconds of Fragile.
+• Burn Scars V2 maximum damage buff reduced from 25% to 15%.
+• Using Switch now makes M1 attacks cut and apply Bleed.
+• Switch damage buff reduced from 25% to 15%.
+• Fixed Oberon and Mars not working.
+• Daily Quest UI now teleports the player to the required NPC.
+
+SOURCE NOTES
+Primary supplied update log: user-provided Realm Two update notes in the ChatGPT conversation.
+Video 1 — JustKenshi, "JUJUTSU INFINITE OFFICIAL REALM 2 GUIDE + EVERYTHING NEW...." (published 2026-12-25):
+https://youtu.be/tPA_wNuguiE
+Transcript checkpoints: eight quests (0:37); Tokyo Colony One (3:59–4:22); Zenin clan massacre investigation (5:42–5:51); level cap 620 and Boost Tree (10:29–11:09); Higuruma storyline (10:16 onward); Sendai Colony (16:24); Ryu/Uro-related segment (16:48–20:40); recap of the two regions and world bosses (20:48–21:25).
+Note: transcript is auto-generated. Prefer the supplied update-log spelling for official item and boss names.
