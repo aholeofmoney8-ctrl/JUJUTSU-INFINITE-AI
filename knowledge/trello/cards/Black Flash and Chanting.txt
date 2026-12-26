@@ -1,0 +1,10 @@
+Source: Jujutsu Infinite Trello — Black Flash and Chanting Guide card
+Source board: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+Black Flash:
+The Trello describes Black Flash as a game mechanic that boosts the effect of compatible abilities and can activate skill-tree bonuses. The Focus Awaken node is required to unlock it. The mechanic uses a focus meter, and successful activations award tokens. The card says tokens are used for certain Maximum Techniques and are not required to activate Black Flash.
+
+Chanting:
+The Trello describes Chanting as a mechanic that amplifies compatible Innate Technique abilities. The Chanting node in the Technique skill tree is required. Compatible abilities are identified in the in-game moveset interface. Some combinations require a Maximum Technique mode.
+
+Note: This file intentionally summarizes the systems at a high level. Exact compatibility and effects can change.
