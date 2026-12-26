@@ -20,6 +20,7 @@ BOSSES AND WORLD BOSSES
 The supplied update log lists:
 • World bosses: Roach Curse and Contract Sorcerer.
 • Other bosses: Judicial Prodigy and Cursed Blaster.
+• The update also adds new cursed tools; this guide focuses on progression, armor, and other non-weapon mechanics.
 • The first video transcript independently confirms the level cap, Boost Tree, Tokyo Colony One, Sendai Colony, the Zenin clan massacre investigation, and Higuruma/Ryu-related story encounters. Auto-generated captions can misspell character and boss names, so use the update-log names above as the canonical labels unless an in-game name differs.
 
 WORLD BOSS REWORK
@@ -51,26 +52,12 @@ CONTRACT ROBE
 • Increases the potency of Contract Roulette buffs.
 • Decreases the potency of Contract Roulette debuffs.
 
-FESTERING LIFE SWORD
-• Infests opponents with its abilities.
-• Grants the user life steal and a burst of damage.
-• Works with Scroll of Cockroach Swarm.
-
-SCROLL OF COCKROACH SWARM
-• Launches a wave of cockroaches that infests targets in its path.
-• Infestation grants the user life steal.
-• Infestation can be detonated with Festering Life Sword.
-
 SKY TANKTOP / SKY PANTS
 • Reflects damage while the user is in Hyper Armor.
 
 VOW OF SKYLINE SHIFT
 • Distorts the space in front of the user.
 • Repositions whoever is caught inside.
-
-JUDICIAL GAVEL
-• A gavel weapon.
-• Gets upgraded when used alongside the Judgeman Innate.
 
 JUDICIAL SUIT / JUDICIAL TROUSERS
 • Increases RCT efficacy by 10%.
@@ -96,13 +83,9 @@ VOW OF GRANITE DISC
 • Allows the user to teleport to a targeted enemy.
 • Summons a spinning energy disc that guardbreaks.
 
-SPLIT SOUL AND DRAGON BONE
-• A dual-wield setup using Split Soul and Dragon Bone.
-• Its moves empower the rest of the kit.
-
 VOW OF INVENTORY PRECISION
 • A binding vow for Heavenly Restriction users.
-• Allows switching to specific Inventory Curse weapons at the cost of a longer cooldown.
+• Allows switching to selected Inventory Curse equipment at the cost of a longer cooldown.
 
 LIVES SYSTEM
 • Respawn cards have been replaced by lives.
