@@ -1,0 +1,56 @@
+JUJUTSU INFINITE — WORLDS, NPCS, AND GAME MODES
+Source: Trello board supplied by the user.
+Freshness: Realm Two updates and later patches may supersede this older board structure.
+
+PARTIES
+- Parties share XP progression.
+- A party member receives 20% of the XP earned by another party member's kill, according to Trello.
+- Maximum party size listed: 4 players.
+
+CUSTOMIZATION
+- Innate slots let players equip innate techniques.
+- The Trello lists a Special Grade pity system: after 749 spins without a Special Grade, the 750th spin is guaranteed Special Grade; obtaining one earlier resets the meter.
+- Innate Bag allows equipping previously spun techniques; the source says mastery progress is retained when switching techniques.
+- Cursed-energy color customization is listed as a paid cosmetic option in the source; current pricing and options may change.
+
+GAME MODES
+Casual PVP:
+- Use /duel [PlayerName] in the main world to request a private duel.
+
+Ranked PVP:
+- Includes 1v1 and 2v2.
+- Wins award casino chips.
+- Casino chips can be spent in the ranked battlepass/Casino progression.
+
+Exchange Event:
+- Team-based event mode with multiple match types.
+- The Trello describes daily and weekly quests, event chests, a battlepass, and questlines connected to Awakening V2.
+- Showdown: teams support their selected boss characters; the first team to defeat the opposing boss wins.
+- Exorcism: teams race to defeat a boss; dealing damage contributes to invasion progress, and a player can enter the opened portal to disrupt the opposing team.
+- Deathmatch: teams compete for the highest score through player eliminations.
+- Capture: teams capture three map points; each controlled point grants 2 score per second.
+- Hardpoint: one point moves around the map; holding it grants team score.
+
+AFK MODE
+- AFK Mode is a separate realm where players can accumulate spins and chests.
+- The Trello says chests can be redeemed after returning to the main game.
+- Entry is through a wooden door at spawn; the source also says players may be moved there after remaining AFK in the main world.
+
+REALM ONE — ZEN FOREST AND PROGRESSION LOCATIONS
+The Trello associates Jujutsu High with Crafting, Exchange Event, The Calamity, Trade Hub, AFK Mode, Investigations, Bosses, PVP Modes, and access to Realm Two.
+It lists NPCs around Jujutsu High including Merger, Sorcerer Killer, Cash Market, Curse Market, Black Market, Awakening Storage, Sandbox, Funny Guy, Retry Max/Domain, and Advanced Focus Trainer.
+Other named Realm One locations include Shijo Town, Umi Village, Numa Temple, Kura Camp, and Yuki Fortress. The board associates Clan Head, Missions, Daily Quests, and One Time Quests with several of these locations. Yuki Fortress also lists the Fuga V2 quest and Frost Sorcerer.
+Realm One world-boss location entries in the Trello include Shijo Town, Umi Village, and Numa Temple.
+
+REALM TWO
+- Star Chamber: NPC entries include Star, Cash Market, and Curse Market.
+- Tomb of the Stars: NPC entries include Sorcerer Killer, Funny Guy, Awakening Storage, and Sandbox.
+- Tomb of the Stars progression links include Trade Hub, Exchange Event, Crafting, AFK Mode, Bosses, Investigations, PVP Modes, and Realm One.
+- Tokyo Colony One: Missions, Daily Quests, and One Time Quests.
+- Sendai Colony: Missions, Daily Quests, One Time Quests, and Merger.
+- Realm Two world-boss entries listed by the board: Contract Sorcerer in Tokyo Colony One and Roach Curse in Sendai Colony.
+
+SOURCE CAUTIONS
+- This is a location/NPC index, not a complete quest walkthrough.
+- The separate Realm Two update guide contains newer details about the Realm Two hub, storyline, and world-boss rift system. Where the old Trello layout conflicts with newer Realm Two information, prefer the newer update guide.
+- NPC placement can change after updates.
