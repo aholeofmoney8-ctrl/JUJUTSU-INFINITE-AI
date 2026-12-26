@@ -1,0 +1,45 @@
+Source: Jujutsu Infinite Trello — Realms and Progression Locations sections
+Source URL: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+Realm One — Zen Forest
+Jujutsu High NPCs listed:
+- Merger
+- Sorcerer Killer
+- Cash Market
+- Curse Market
+- Black Market
+- Awakening Storage
+- Sandbox
+- Funny Guy
+- Retry Max/Domain
+- Advanced Focus Trainer
+
+Other Realm One NPC locations listed:
+- Yuki Fortress: Frost Sorcerer
+- Calamity Rift: Milestones / The Calamity
+
+Realm One progression locations listed
+- Jujutsu High: Crafting, Exchange Event, The Calamity, Trade Hub, AFK Mode, Investigations, Bosses, PVP Modes, Realm 2.
+- Shijo Town, Umi Village, Numa Temple, Kura Camp, and Yuki Fortress: Clan Head, Missions, Daily Quests, and One Time Quests.
+- Yuki Fortress also lists the Fuga V2 Quest.
+
+Realm One world-boss locations listed
+- Shijo Town: Mantis Curse
+- Umi Village: Monk of the Lake
+- Numa Temple: Egg Jaw
+
+Realm Two
+NPCs listed:
+- Star Chamber: Star, Cash Market, Curse Market.
+- Tomb of the Stars: Sorcerer Killer, Funny Guy, Awakening Storage, Sandbox.
+
+Realm Two progression locations listed
+- Tomb of the Stars: Trade Hub, Exchange Event, Crafting, AFK Mode, Bosses, Investigations, PVP Modes, Realm One.
+- Tokyo Colony One: Missions, Daily Quests, One Time Quests.
+- Sendai Colony: Missions, Daily Quests, One Time Quests, Merger.
+
+Realm Two world-boss locations listed
+- Tokyo Colony One: Contract Sorcerer
+- Sendai Colony: Roach Curse
+
+This is a location/NPC index, not a guide to combat encounters. Trello locations and NPC placement can change.
