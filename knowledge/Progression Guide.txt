@@ -1,14 +1,17 @@
 JUJUTSU INFINITE — PROGRESSION GUIDE
-Reviewed: 2026-12-15
+Reviewed: 2026-12-26
 
 PROGRESSION LOOP
 A new character begins as a Non-sorcerer. Progress is built through missions, exploration, experience, Sorcerer Grade promotions, mastery, and unlocking advanced technique systems.
 
 LEVELING AND MISSIONS
+• Realm One's previous level cap was 500.
+• Realm Two increases the level cap to 620.
 • The Mission Board is listed in Zen Forest.
 • Missions provide EXP and rewards scaled to the character's level.
 • Public examples include Exorcise Enemies, Capture Point, Kill Curse User, Kill a Band of Curse Users, and Kill an Unregistered Cursed Spirit.
 • Open-world talisman pickups are also described as useful for early EXP.
+• Realm Two reduces EXP gain when doing content outside the player's level range.
 • An older guide describes group rooms with a maximum of 10 players; treat room limits and available activities as update-sensitive.
 
 SORCERER GRADES
@@ -39,13 +42,22 @@ ADVANCED UNLOCKS
 • Dimensional Finger — grants access to story-unlocked Dimensional Rifts.
 • Dimensional Maximum Scroll — unlocks an eligible Maximum and is listed as a level-360+ storyline reward after the second Volcano Curse fight.
 
+REALM TWO PROGRESSION
+• Realm Two raises the level cap to 620.
+• The Realm Two storyline contains eight cinematic quests.
+• Realm Two includes Tokyo Colony One and Sendai Colony.
+• Realm Two introduces the Boost Tree; see Skill Trees and Abilities and Realm Two Guide for the documented boosts.
+• EXP is reduced when doing content outside the player's level range.
+• Realm Two world bosses are accessed through hourly rifts rather than their former overworld spawns. The rift queue is designed for groups because the bosses are significantly stronger.
+
 PRACTICAL CHECKLIST
 1. Use the Mission Board and level-appropriate missions to gain EXP.
 2. Collect open-world talismans while exploring, especially early on.
 3. Visit the Clan Head in Zen Forest when promotion requirements are met.
 4. Use the relevant Innate during activities to build its mastery.
 5. Keep progression items for the system they unlock; a Domain Shard and Maximum Scroll have different purposes.
-6. Confirm current requirements in-game because level bands, costs, and item conditions are patch-sensitive.
+6. In Realm Two, use content appropriate to your level to avoid the reduced off-range EXP rate.
+7. Confirm current requirements in-game because level bands, costs, and item conditions are patch-sensitive.
 
 SOURCES
 https://jujutsuinfinite.fandom.com/wiki/Progression
@@ -53,3 +65,4 @@ https://jujutsuinfinite.fandom.com/wiki/Mastery
 https://jujutsuinfinite.fandom.com/wiki/Progression_Items
 https://jujutsuinfinite.fandom.com/wiki/Story_Items
 https://jujutsuinfinite.fandom.com/wiki/Domain_Shards
+https://youtu.be/tPA_wNuguiE
