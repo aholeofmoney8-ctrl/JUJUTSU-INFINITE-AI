@@ -1,0 +1,14 @@
+Source: Jujutsu Infinite Trello — Chat Commands card
+Source board: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+The board documents these chat commands:
+- /tutorial — replay the tutorial.
+- /duel [Username] — send a duel request.
+- /trade [Username] — send a trade request.
+- /buff — automatically apply applicable buffs from gourds and vials.
+- /sandbox — teleport to the sandbox server.
+- /invite [Username] — invite a player in ranked 2v2.
+- /luck — automatically consume applicable luck items once.
+- /yaki — automatically consume Takoyaki and Dorayaki.
+
+Note: Trello content can become outdated; verify current behavior in-game.
