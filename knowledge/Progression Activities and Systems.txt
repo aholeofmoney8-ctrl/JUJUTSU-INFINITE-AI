@@ -1,0 +1,81 @@
+JUJUTSU INFINITE — PROGRESSION ACTIVITIES AND SYSTEMS
+Source: Trello board supplied by the user.
+Freshness: Treat Realm Two update notes as newer than older Trello material when they conflict.
+
+STORY
+- The Trello describes a main storyline involving the player, the Merger, and the ability to wield multiple Innate Techniques.
+- The board says the story begins by speaking to the Clan Head NPC in the dojo at Jujutsu High.
+- The Trello intentionally does not detail the full storyline.
+
+MISSIONS
+- Missions are a main source of technique mastery, money, EXP, and item drops.
+- Start a mission by entering the green aura in front of a mission board.
+- Missions have grade requirements from Non-Sorcerer through Special Grade.
+- The source says players must complete all quests in their current level range before increasing grade through the Clan Head.
+- Completing missions can award chests, money, EXP, and mission essence; essence is used to increase sorcerer grade.
+- Mission types listed: Exorcise, Capture, Kill Curse User, Kill A Band, and Exorcise Unregistered Spirit.
+- Cancelling, failing, or completing an active mission removes it from the mission board and causes that mission attempt to end.
+
+INVESTIGATIONS
+- Investigations are map-based activities available through the yellow portal at Jujutsu High.
+- The Trello says they support up to four players.
+- Each investigation has specialized chest rewards visible in the preparation screen.
+- Higher difficulty increases drop rates according to the source.
+- Completing investigation tasks grants keys corresponding to the map; keys can be used to craft investigation-specific drops.
+- Realm One task flow described by the board: an initial collection/elimination task, a miniboss task, a rescue-civilians or eliminate-curse-users task, and a final encounter.
+- The final Realm One outcome varies by difficulty: two unregistered-spirit minibosses on Medium and lower, or Finger Bearer on higher difficulties.
+- Realm Two investigations named by the board: Clan Massacre and Sky Stadium. Clan Massacre rewards its own keys and investigation chests; Sky Stadium rewards its own keys and investigation chests.
+
+BOSS RAIDS
+- Boss Raids provide special rewards and mission essence.
+- The Trello says bosses can be tackled solo or with up to four other players.
+- Select a boss and difficulty at the raid teleporter, then create a lobby or start solo.
+- Higher difficulty increases the drop rate for available rewards.
+- The raid menu shows each boss's rewards.
+
+CRAFTING
+- Crafting creates equipment and other items from materials earned in activities.
+- The crafting station is located at spawn according to the Trello.
+- Crafting tabs correspond to different mission modes.
+- Investigation-specific crafting requires the corresponding investigation keys.
+- Boss-raid crafting requires the relevant boss items.
+- The board says craftable rewards may also drop directly from the related activity; crafting is an alternate route when drops are unlucky.
+
+DOMAIN EXPANSION
+- The Trello lists these Innate Techniques as having Domain Expansion access: Infinity, Demon Vessel, Gambler Fever, Soul Manipulation, Ancient Construction, Star Rage, Curse Queen, Thunder God, Soul King, Volcano, Hydrokinesis, Judgeman, Plant Manipulation, and Projection.
+- Story progression unlocks an incomplete Domain first; the source says incomplete Domains provide basic damage and defense buffs without a special gimmick.
+- A Domain Shard is required to unlock a full Domain ability.
+- The ability must also be purchased in the Skill Shop and equipped to a keybind.
+- Most Domains use a meter that reaches 100% before activation, filled by dealing or receiving damage.
+- Idle Death Gamble is noted as an exception to the usual meter rule.
+
+DOMAIN CLASHING
+- A clash can occur when two players activate Domains close to each other.
+- The Trello describes a timing challenge: press M1 so the moving red bar aligns with the light-blue section; better precision produces a stronger clash result.
+
+BLACK FLASH
+- Unlock Focus Awaken in the Focus skill tree to access Black Flash.
+- Fill a Focus bar by dealing damage to players or NPCs.
+- Once a bar is full, use the Black Flash input sequence described by the Trello; compatible moves are marked red in the moveset.
+- Successful Black Flashes grant tokens.
+- The source says tokens are used for certain Maximum Techniques and are not required to perform Black Flash itself.
+- Further Focus skill-tree upgrades provide additional Black Flash effects.
+
+CHANTING
+- Unlock the Chanting node in the Technique skill tree.
+- Fill a Focus bar, then use the Chant input with a compatible technique.
+- Chant-compatible moves are marked purple in the moveset.
+- Chanting amplifies the move and may add effects.
+- Some combined chants require a Maximum Technique mode such as Six Eyes or Heian Awakening.
+
+TRADING SYSTEM RULES (NOT ITEM VALUES)
+- Trading takes place in the Trade Hub.
+- The Trello lists a maximum of 20 trades per day and a 5-minute trading cooldown.
+- The board says level 300+ is required to trade unobtainable, unique, and Special Grade items.
+- The board says trading is restricted to the Trade Hub.
+- The user's separate Trading Values file remains authoritative for DF values; this reference does not change item prices.
+
+SOURCE CAUTIONS
+- This file documents activity systems and unlock concepts, not drop-rate tables or a complete quest walkthrough.
+- Old Trello values and requirements may be superseded by later patches.
+- Do not fill missing exact drop rates, costs, or unlock prerequisites with guesses.
