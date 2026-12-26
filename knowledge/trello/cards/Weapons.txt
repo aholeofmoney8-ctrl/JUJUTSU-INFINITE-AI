@@ -1,0 +1,258 @@
+Cursed Tools
+1. Rusty Katana
+https://trello.com/c/g8wEAE9b/31-rusty-katana
+
+How to obtain: Common chest drop.
+Moves
+One-Two — Strength scaling. Quickly slash your opponent twice.
+Blade Spin — Strength scaling; Hyperarmor. Spin rapidly, slashing your opponent.
+2. Purifying Dagger
+https://trello.com/c/XyYevMB7/306-purifying-dagger
+
+How to obtain: Uncommon chest drop.
+Move
+Dagger Throw — Strength scaling. Throw a piercing dagger at your opponent.
+3. Iron Blade
+https://trello.com/c/D5aBAwFm/305-iron-blade
+
+How to obtain: Uncommon chest drop.
+Move
+Lunge — Strength scaling. Lunge forward and stab your opponent.
+4. Slaughter Demon
+https://trello.com/c/oQdJI2fW/35-slaughter-demon
+
+How to obtain: Reach Grade 3 by speaking to the Clan Head NPC.
+Moves
+Slide Slice — Strength scaling. Slide toward your opponent, damaging them in the process. Use shiftlock.
+Demon Chop — Strength scaling. Raise your blade, lifting your enemy into the air.
+5. Dragon Bone
+https://trello.com/c/BJBWdfSw/34-dragon-bone
+
+How to obtain: Special Grade drop from Cursed School Investigation chests, or craft with 200 Cursed School Keys.
+Moves
+Ambush — Strength scaling; Guard Break; Hyperarmor. Rapidly dash forward and slam the ground.
+Energy Dispell — Strength scaling; Guard Break; Hyperarmor. Charge energy and release a large shockwave. Guardbreaks only when fully charged.
+Picture credit: Neppico.
+6. Feather Spear
+https://trello.com/c/SDxAmmxQ/320-feather-spear
+
+How to obtain: Special Grade chest drop from Shijo Town Set or Sendai Colony Set missions.
+Moves
+Quilled Javelin — Strength scaling; Guard Break. Throw your spear to pierce your opponent. Aimed with cursor.
+Piercing Plumage — Strength scaling; Guard Break; Black Flash. Thrust your spear into your opponent, slice upward, and launch them away.
+7. Viscera Scythe
+https://trello.com/c/IpWZshTg/36-viscera-scythe
+
+How to obtain: Special Grade drop from Tokyo Subway Investigation chests, or craft with 200 Tokyo Subway Keys.
+Moves
+Visceral Frenzy — Strength scaling; Hyperarmor. Furiously swipe the air around you using both ends of the scythe.
+Rending Sawblade — Strength scaling. Throw your scythe at the opponent, dragging them away and pulling them back. Hits once on impact and once on the return.
+Sweeping Maim — Strength scaling; Guard Break; Hyperarmor. After a windup, slice your opponent and knock them into the air.
+8. Inverted Spear of Heaven
+https://trello.com/c/vwbteELO/33-inverted-spear-of-heaven
+
+How to obtain: Can spawn randomly around the map; the Item Notifier gamepass reveals its location if it spawns. It may also be available through the Curse Market.
+Moves
+Spear — Strength scaling; Guard Break; Hyperarmor. Dash forward and slice your opponent.
+Sever — Strength scaling. Slice in front of yourself twice, causing bleed. Bypasses iframe moves.
+Throat Gouge — Strength scaling; Hyperarmor. Backstab your opponent, gouging their throat and stabbing their leg.
+9. Split Soul
+https://trello.com/c/HTOSitih/32-split-soul
+
+How to obtain: Special Grade drop from the Soul Curse Boss Raid, or craft with 100 Transfigured Humans.
+Moves
+Soul Slice — Strength scaling; Guard Break. Dash forward, cutting into your opponent.
+Soul Stream — Strength scaling. Slice your opponent, then follow up with another slice that sends them into the air. Hits twice.
+Picture credit: Icetteee.
+10. Vengeance
+https://trello.com/c/pzOeieNM/30-vengeance
+
+How to obtain: Special Grade drop from Yuki Fortress Set mission chests. The Item Notifier gamepass can locate it. Originally obtained after a 14-day daily login streak.
+Moves
+Unforgiving Snow — Strength scaling. Summon a bloodied shadow to quickly slice your opponent. Causes bleed damage.
+Wilting Snow — Strength scaling. Kick your opponent back and summon a bloodied shadow clone for a quick strike combo. Causes bleed damage.
+Rising Snow — Strength scaling; Black Flash. Slice upward, drag your opponent into the air, and cut them down with a flurry of slashes. Causes bleed damage.
+11. Playful Cloud
+https://trello.com/c/3L2BfeU2/234-playful-cloud
+
+How to obtain: Special Grade drop from the Sorcerer Killer Boss Raid, or craft with 100 Heavenly Chains.
+Moves
+Playful Strike — Strength scaling; Guard Break. Swing Playful Cloud three times, sending your opponent flying backward. The third hit guardbreaks.
+Chained Dropkick — Strength scaling. Wrap Playful Cloud around your opponent and dropkick them backward.
+12. Jet Black
+https://trello.com/c/dYKFNR2Y/319-jet-black
+
+How to obtain: Special Grade drop from Umi Village Set mission chests. The Item Notifier gamepass can locate it.
+Moves
+Shadow Strike — Strength scaling; Guard Break. Flashstep forward and cut down your opponent. Can also be used with Black Flash for increased damage.
+Shadow Barrage — Strength scaling; Hyperarmor. Quickly barrage your opponent with slashes.
+13. Blood Sword
+https://trello.com/c/V8eWejTx/390-blood-sword
+
+How to obtain: Special Grade drop from Yasohachi Bridge Investigation chests, or craft with 200 Yasohachi Bridge Keys.
+Moves
+Demon Slashes — Strength scaling; Hyperarmor. Dash forward rapidly, slicing twice at the end. Builds blood orbs; Blood Pact can detonate them for additional damage.
+Blood Pact — Strength scaling; Guard Break. Drive your blade into the ground and slowly raise it in a multi-hit AoE attack.
+14. Electric Staff
+https://trello.com/c/G6MHx8nq/185-electric-staff
+
+How to obtain: Special Grade drop from Cursed School Investigation chests, or craft with 200 Cursed School Keys.
+Moves
+Electric Sweep — Technique scaling. Sweep with your staff, sending electricity into your opponent.
+Electric Bolt — Technique scaling. Conjure electricity and send it through the end of the staff to pierce your opponent.
+15. Inventory Curse
+https://trello.com/c/qTESK86q/235-inventory-curse
+
+How to obtain: Obtain Heavenly Restriction.
+This tool lets you cycle between Playful Cloud, Split Soul, Inverted Spear of Heaven, and Dragon Bone. You must already own those weapons; they are not included with the Inventory Curse.
+Switch Weapons: Use the keybind to equip the next weapon in this order: Playful Cloud, Split Soul, Inverted Spear of Heaven, Dragon Bone. There is a 15-second cooldown between swaps.
+16. Ravenous Axe
+https://trello.com/c/apIxwJ1p/392-ravenous-axe
+
+How to obtain: Special Grade drop from Numa Temple Set, Kura Camp Set, or Tokyo Colony One Set mission chests.
+Moves
+Ravenous Flock — Strength scaling. Send out crows that damage opponents and mark them with black feathers.
+Crow Strike — Strength scaling. Summon a large crow to impale your opponent with feathers. Ravenous Flock-marked opponents take increased damage.
+Flock of Many — Evasive; Hyperarmor. Disappear into a flock of crows and maneuver quickly.
+17. The Impossible Dream
+https://trello.com/c/3Ed95eTh/397-the-impossible-dream
+
+How to obtain: Special Grade drop from Detention Center Investigation chests, or craft with 200 Detention Center Keys.
+Moves
+Le Sangre De Sancho — Strength scaling; Guard Break. Impale your opponent, raise them into the sky, and cause heavy bleed. Lifesteal.
+Thrust — Strength scaling; Guard Break. Dash forward and impale anything in your way. Causes bleed damage.
+18. Executioner Sword
+https://trello.com/c/Ngx7QeKB/37-executioner-sword
+
+How to obtain: Win the “Rock, Paper, Scissors” game against your opponent in Judgeman’s Domain Expansion.
+Moves
+Death Sentence — Technique scaling. Point your blade at your opponent and fire a piercing light into them.
+Judgement — Technique scaling; Hyperarmor. Cut the air three times, severing your opponent’s body.
+19. Infinity Piercer
+https://trello.com/c/01lMQUPm/516-infinity-piercer
+
+How to obtain: Special Grade drop from the Six Eyed Calamity boss, or purchase from its Raid shop for 2,000 Energy.
+Moves
+Warping Ambush — Strength scaling. Warp to your opponent and slash down their back. Hover the mouse over the target to use.
+Warping Calamity — Technique scaling; Guard Break; Hyperarmor. Accelerate rapidly, impale opponents, then finish with a slam. Guardbreaks on the slam; hold the keybind to extend the move.
+Rift Onslaught — Strength scaling. Enter a rift and rapidly slash your target. Hover the mouse over the target to use.
+20. Sword of Lapse Blue
+https://trello.com/c/gEtXuhp4/513-sword-of-lapse-blue
+
+How to obtain: Unique drop from the Six Eyed Calamity boss, or purchase from its Raid shop for 1,150 Nightmare Energy.
+Moves
+Lapsing Pull — Technique scaling. Harness blue energy in the ground to pull nearby targets toward you.
+Remote Blue — Technique scaling. Place a remotely activated blue orb. If away from it, activating it teleports you back; pressing the attack keybind again detonates it.
+21. Sword of Reversal Red
+https://trello.com/c/7HYGR7a8/514-sword-of-reversal-red
+
+How to obtain: Unique drop from the Six Eyed Calamity boss, or purchase from its Raid shop for 1,150 Nightmare Energy.
+Moves
+Reversal Wave — Technique scaling. Quickly slash forward twice, dragging your opponent along.
+Red Reflection — Technique scaling; Hyperarmor. Use red’s power to counter your opponent and throw them away.
+22. Hollow Sword
+https://trello.com/c/xZblex4B/515-hollow-sword
+
+How to obtain: Craft by combining Sword of Lapse Blue and Sword of Reversal Red.
+Moves
+Lapsing Pull — Technique scaling. Harness blue energy in the ground to pull nearby targets toward you.
+Reverse Wave — Technique scaling. Quickly slash forward twice, dragging your opponent along.
+Remote Blue Activation — Technique scaling. Place a remotely activated blue orb. Activating it from a distance teleports you back to it; pressing the attack keybind again detonates it.
+Red Reflect — Technique scaling; Hyperarmor. Use red’s power to counter your opponent and throw them away.
+Hollow Slash — Technique scaling. Combine red and blue into a razor-sharp, wide-range slash.
+23. Twin Kusarigama
+https://trello.com/c/ZOb8FZSt/535-twin-kusarigama
+
+How to obtain: Tier 130 of the Exchange Event Battlepass.
+Moves
+Disarming Whirlwind — Strength scaling; Guard Break; Hyperarmor. Spin one sickle, then whip both blades around. If held fully, the final hit guardbreaks and pulls your opponent in. Hyperarmor on startup.
+Claw and Talon — Technique scaling; Guard Break; Hyperarmor. Sling a sickle at your opponent, dragging them toward you if it hits.
+Bloodletting Coil (Close ver.) — Technique scaling; Hyperarmor. Uppercut your opponent with a sickle, attach a chain, pull yourself toward them, and slash rapidly. Hyperarmor on startup.
+Bloodletting Coil (Far ver.) — Technique scaling; Hyperarmor. Traverse the ground with your sickles, dragging targets along before flinging them away. Hyperarmor on startup.
+24. Spiked Gauntlets
+https://trello.com/c/kkVl92Ld/536-spiked-gauntlets
+
+How to obtain: Tier 130 of the Premium track in the Exchange Event Battlepass.
+Moves
+Fractured Beatdown — Strength scaling; Black Flash. Perform a three-hit claw beatdown. Causes bleed damage.
+Dimensional Fury — Technique scaling; Hyperarmor. Roar and enrage, emitting a blood-red aura. Dealing damage while enraged unlocks the third ability.
+Rift of Annihilation — Technique scaling; Guard Break; Hyperarmor. Leap and crash down on your opponent. Requires Dimensional Fury and enough damage dealt with M1 attacks; a visual effect indicates when it is ready.
+25. Split Soul and Dragon Bone
+https://trello.com/c/Cg8PkFRk/646-split-soul-and-dragon-bone
+
+How to obtain: Special Grade drop from Clan Massacre Investigation chests, or craft with 200 Clan Massacre Keys. This is distinct from the individual Split Soul and Dragon Bone weapons.
+Moves
+Seeking Propulsion — Strength scaling. Throw Dragon Bone to seek nearby opponents, slash them once, then return. Does more damage and moves faster when charged with Bone Splitter.
+Bone Splitter — Strength scaling. Slash in an X-pattern with both weapons. A hit empowers the blades, improving the damage and speed of the next weapon skill.
+Soul Dive — Strength scaling. Dash forward, slash in an X-pattern, and rapidly cut your target. Does more damage and moves faster when charged with Bone Splitter.
+Kindred Promise — Strength scaling; Guard Break. Roar and rapidly slash the surrounding area. Does more damage and has a wider area when charged with Bone Splitter.
+26. Judicial Gavel
+https://trello.com/c/Iw3GLOKn/655-judicial-gavel
+
+How to obtain: Special Grade drop from the Judicial Prodigy Boss Raid, or craft with 100 Legal Documents.
+Moves
+Gavel Pummel — Strength scaling; Guard Break. Grab and drag your opponent while slamming the floor, then uppercut and knock them back. Hold the keybind to extend the duration.
+Gavel Combo — Strength scaling. Swipe the gavel four times; the fourth hit throws it forward slightly.
+Gavel Barrage (Judgeman Required) — Strength scaling; Guard Break. Throw gavels rapidly, then throw a much larger gavel that knocks the target back and guardbreaks. Hold the keybind to extend the duration.
+Gavel Hook (Judgeman Required) — Strength scaling. Use the gavel like a hook to drag hit targets toward you.
+27. Festering Life Sword
+https://trello.com/c/lfz2Cr01/659-festering-life-sword
+
+How to obtain: Special Grade drop from the Roach Curse World Boss, or craft with 200 Cursed Insects.
+Moves
+Earthen Insect Trance — Strength scaling. Summon two insects to fly alongside you. Retriggering sends one to infest your target and grants regeneration. Causes tick damage.
+Nourishing Gnaw — Strength scaling; Guard Break. Strike your opponent with the blade, infesting them and granting regeneration. Causes tick damage.
+Ruthless Chop — Strength scaling. Advance rapidly and slice your target. Hitting an infested target detonates infestation stacks for increased damage.
+Events
+28. Winter Bell
+https://trello.com/c/C6T3TfGq/434-winter-bell
+
+How to obtain: Special Grade drop from Winter 2025 event chests after defeating Santa. The event is over and the chest is no longer obtainable. It could also be purchased from the Black Market for 100 Candy Canes.
+Moves
+Freezing Bell — Technique scaling. Drop a giant bell on your opponent, freezing them for two seconds.
+Joyful Ringing — Lowers mob defense by 15%. Ring the bell to apply the defense-lowering status effect to mobs. The card says a new GIF is needed.
+29. Turbo Mask
+https://trello.com/c/JJ9cRvHe/398-turbo-mask
+
+How to obtain: Special Grade drop from Winter 2025 event chests after defeating Santa. The event is over and it is no longer obtainable.
+Moves
+Squat Rush — Strength scaling. Approach your opponent rapidly while squatting; gain a sizeable speed boost afterward.
+Cannonball — Strength scaling; Guard Break. Launch yourself at your opponent and tackle them on contact; gain a sizeable speed boost afterward.
+30. Hallowed Scythe
+https://trello.com/c/dx4ZGfwd/526-hallowed-scythe
+
+How to obtain: Special Grade drop from Halloween 2025 event chests, or purchase from the Black Market for 300 Candy. The event is over and it is no longer obtainable.
+Moves
+Pumpkin Fright — Strength scaling; Guard Break; Hyperarmor. Summon and slam down a large pumpkin, then slice through it after a delay for additional damage.
+Bat Blink — Mobility. Turn into bats and teleport to the location nearest your cursor.
+Unstable Souls — Strength scaling; Guard Break; Hyperarmor. Leap upward and slam down, causing a large AoE attack of souls.
+31. Twin Cryoblasters
+https://trello.com/c/lEAqWerA/612-twin-cryoblasters
+
+How to obtain: Special Grade drop from Winter Chests during the Winter 2026 event, from the Krampus boss fight, or purchase from the Black Market for 300 Frost Essence. The event is over and it is no longer obtainable.
+Moves
+Hail Bullets — Strength scaling; Guard Break. Fire three shots; the third breaks guard and freezes the opponent. Applies extra tick damage while they are frozen.
+Everfreeze — Strength scaling. Charge and fire a long-range icy projectile that freezes on contact. Applies extra tick damage while the opponent is frozen.
+32. Spear of the Impaler
+https://trello.com/c/060o5opZ/628-spear-of-the-impaler
+
+How to obtain: Special Grade drop from Red Envelope Chests in the Nian, the Lunar Curse boss fight during the Lunar New Year 2026 event, or purchase from the Black Market for 300 Horse Talisman. The event is over and it is no longer obtainable.
+Moves
+Flaming Aspects — Strength scaling. Summon two identical clones to strike your opponent twice. Applies burn.
+Spear Slam — Strength scaling; Guard Break. Leap into the air and dive down spear-first. Applies burn.
+33. Hellsplitter
+https://trello.com/c/y4Vrhz3W/629-hellsplitter
+
+How to obtain: Special Grade drop from Monarch Chests from the Undead Monarch boss during the Halloween 2026 event, or purchase from the Black Market for 300 Ghost Bones. The event is over and it is no longer obtainable.
+Moves
+Hell Fissure — Strength scaling; Guard Break. Create a fissure of purple mist; skeletal hands erupt from below and slap at your opponent.
+Ray of Damnation — Strength scaling; Guard Break. Send a large horizontal purple-and-blue ray from the blade, cutting down anything in its path.
+Monarch’s Grasp — Strength scaling. A skeletal hand bursts from below, grabs your opponent, and slams them twice. Each slam deals AoE damage.
+Unobtainable
+34. Heian Gauntlets
+https://trello.com/c/r6iIp29U/84-heian-gauntlets
+
+How to obtain: Previously a Special Grade drop from Cursed School Investigation chests during the game’s pre-release testing period. Now unobtainable.
+Moves
+Calamity — Technique scaling; Guard Break; Hyperarmor. Slam the ground for an AoE attack. If airborne, plummet to the floor and slam it. Guardbreaks if used from a great height.
+Devastation — Strength scaling; Hyperarmor. Unleash a rapid barrage of punches.
