@@ -1,0 +1,76 @@
+JUJUTSU INFINITE — TITLES, EVENTS, AND CHAT COMMANDS
+Source: Trello board supplied by the user.
+Freshness: Historical event information is not proof that an event or reward is currently available.
+
+CHAT COMMANDS
+- /duel [Username]: send a private 1v1 duel request.
+- /trade [Username]: send a trade request.
+- /buff: automatically apply eligible buff consumables.
+- /sandbox: teleport to the Sandbox server.
+- /invite [Username]: invite a player in ranked 2v2.
+- /luck: automatically consume applicable luck items once.
+- /yaki: automatically consume Takoyaki and Dorayaki.
+- /tutorial and /tutorialp2: listed as non-functional/discontinued by the Trello.
+
+TITLES — GENERAL
+Titles appear beside a player's name in chat. Some titles have an aura visible around the avatar.
+Trello groups titles into:
+- Sorcerer grade titles.
+- Unobtainable/tester titles.
+- Event titles.
+- Ranked PVP titles.
+- Innate-technique mastery titles.
+
+GRADE TITLES
+- Grade 4
+- Grade 3
+- Grade 2
+- Grade 1
+- Special Grade
+
+UNOBTAINABLE / LEGACY TITLES
+The Trello lists legacy titles tied to testing, historical item holdings, reincarnation milestones, and public test sessions. Examples include Heian Era Sorcerer, Jujutsu IRS, Jujutsu CIA, lab rat, Finger Collector, El Finger, go outside, please touch grass, The Divine Heian Sorcerer, Nah I’d Win, Stand Proud, The Fraudulent One, Heian Millionaire, Heian Multimillionaire, Heian Centimillionaire, Heian Spirit, Heian Angel, Heian Demon, Domain Master, Lord of Domains, God of Domains, Maximum Master, Maximum Overdrive, Maximum Merchant, The Calamity, The Chains of Calamity, Mugen Piercer, Cataclysmic Rift, Exchange Student, Exchange Champion, Exchange Tester, Original Assimilation, and Merger of Realms.
+These are historical source entries; do not imply they can still be obtained.
+
+EVENT TITLES
+The Trello records event titles from Winter 2025, Lunar New Year 2025, Halloween 2025, Winter 2026, Lunar New Year 2026, Halloween 2026, and Realm Two. Listed examples include Winter 2025, Snow Angel, Lunar New Year 2025, Release Festival, Halloween 2025, Hallowed One, 1st Year Anniversary, King of Souls, Frost Slayer, Winter 2026, Ice Exorcist, Krampus Slayer, Winter’s End, Lunar Flame, Lunar Farewell, The Judge, Lunar Sorcerer, Nian Exorcist, Undead Rising, Halloween 2026, Undead Kingslayer, and Realm 2 Party Hat.
+The Trello's Available subsection says N/A for the event-title list at the time represented by that card. Availability can change; verify in-game.
+
+RANKED PVP TITLES
+The Trello lists available ranked titles with battlepass tiers, including Seasoned Sorcerer, The Black Silence, Farmer Era Sorcerer, The Red Mist, Eternal, Without Limits, Casino Fighter, Monarch, Crowd Favorite, Money Maker, and True King.
+It also lists older/unobtainable ranked titles such as Fighter, Killer, Battleworn, Warrior, Champion, Brawler, Battle Crazy, Martial Demon, Warlord, King of Fighters, Bronze Sorcerer, Silver Sorcerer, Gold Sorcerer, Diamond Sorcerer, and Infinite Sorcerer.
+Tier and season requirements are subject to change.
+
+INNATE TECHNIQUE MASTERY TITLES
+The Trello says these are earned by reaching mastery 500 on the associated technique:
+- Heart of Fire — Blazing Courage
+- Volcano Head — Volcano
+- The Ultimate Being — Soul Manipulation
+- The Witch — Tool Manipulation
+- The Exception — Boogie Woogie
+- King of Curses — Demon Vessel
+- Shadow Ninja — Cloning Technique
+- The Abyss — Hydrokinesis
+- The Queen of Curses — Curse Queen
+- Constructor — Construction
+- Salmon Roe — Cursed Speech
+- Judicial Prodigy — Judgeman
+- 7:3 Sorcerer — Ratio Technique
+- The Strongest — Infinity
+- Restless Gambler — Gambler Fever
+- Ice Chef — Cryokinesis
+- Blood Reaper — Blood Manipulation
+- Voodooist — Straw Doll
+- The Singularity — Star Rage
+- Unchained — Heavenly Restriction
+- Beyond Human — Puppet
+- Cursed Architect — Ancient Construction
+- God of Lightning — Thunder God
+- Fastest Sorcerer — Projection
+- Cursed Rose — Plant Manipulation
+- Prince of Sparks — Soul King
+
+SOURCE CAUTIONS
+- Trello's titles and event records are a snapshot, not a live availability API.
+- Do not infer current availability from historical obtainment methods.
+- If the game has changed since the card was written, prefer newer official update notes.
