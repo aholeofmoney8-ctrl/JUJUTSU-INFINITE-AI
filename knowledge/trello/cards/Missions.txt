@@ -1,0 +1,17 @@
+Source: Jujutsu Infinite Trello — Missions card
+Source board: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+Missions are a primary progression activity. The card says they can reward EXP, money, Innate Technique mastery, chests, item drops, and Essence used for sorcerer-grade progression.
+
+To start a mission, enter the green aura in front of the mission board. Mission grade requirements range from Non-Sorcerer through Special Grade. The Trello notes that grade promotion requires completing the quests for the player's level range and speaking with the Clan Head.
+
+Mission types listed:
+- Exorcise
+- Capture
+- Kill Curse User
+- Kill A Band
+- Exorcise Unregistered Spirit
+
+The card warns that completing, failing, or cancelling an active mission removes it from the mission board and counts as a failure.
+
+Note: Exact rewards and requirements may change with updates.
