@@ -1,0 +1,18 @@
+Source: Jujutsu Infinite Trello — Events card
+Source board: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+The Events card describes limited-time holiday and seasonal activities, typically featuring themed maps, special bosses, event currencies, and temporary rewards.
+
+Events listed in the card include:
+- Winter 2025
+- Lunar New Year 2025
+- Halloween 2025
+- Winter 2026
+- Lunar New Year 2026
+- Halloween 2026
+
+The card describes event currencies being exchanged through the Black Market NPC and notes that event maps receive seasonal decorations. Some events also introduce a special boss encounter.
+
+This file records the event structure and names only; it does not catalogue restricted weapon/tool rewards.
+
+Note: Event dates and availability are historical Trello details and may not reflect current availability.
