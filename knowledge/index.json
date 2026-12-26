@@ -2,41 +2,365 @@
   "version": 1,
   "description": "JJI AI knowledge manifest. Trello is the primary broad reference; newer Realm Two update notes override older Trello entries where they conflict. Trading Values remains in its original single file.",
   "knowledge": [
-    {"id":"items-database","name":"Items Database","completion":100,"file":"knowledge/Items Database.txt","format":"text","description":"Non-trading items, consumables, progression items, materials, and story items."},
-    {"id":"progression","name":"Progression","completion":100,"file":"knowledge/Progression Guide.txt","format":"text","description":"Missions, Sorcerer Grades, mastery, and progression unlocks, including Realm Two's level cap of 620."},
-    {"id":"domains","name":"Domains","completion":100,"file":"knowledge/Domains Reference.txt","format":"text","description":"Domain requirements, activation rules, clashes, and documented Domain list."},
-    {"id":"skill-trees","name":"Skill Trees and Abilities","completion":100,"file":"knowledge/Skill Trees and Abilities.txt","format":"text","description":"Skill-tree branches, Focus, Boost Tree, and general ability unlock mechanics."},
-    {"id":"health","name":"Health","completion":100,"file":"knowledge/Health.txt","format":"text","description":"Health Skill Tree, parries, healing passives, and Reverse Cursed Technique."},
-    {"id":"techniques","name":"Techniques","completion":100,"file":"knowledge/Techniques.txt","format":"text","description":"Innate Technique index, Technique Skill Tree, chanting, and technique utility skills."},
-    {"id":"trello-general","name":"Trello General Reference","completion":100,"file":"knowledge/Trello General Reference.txt","format":"text","description":"General gameplay systems, missions, investigations, raids, crafting, events, Domains, Black Flash, and PvP overview from Trello."},
-    {"id":"controls-settings","name":"Controls and Settings","completion":100,"file":"knowledge/Controls and Settings.txt","format":"text","description":"Keyboard controls, menu layout, gameplay, graphics, mobile, social, audio, and debug settings."},
-    {"id":"titles-events-commands","name":"Titles Events and Commands","completion":100,"file":"knowledge/Titles Events and Commands.txt","format":"text","description":"Chat commands, title categories, historical event titles, ranked titles, and mastery titles."},
-    {"id":"worlds-npcs-modes","name":"Worlds NPCs and Modes","completion":100,"file":"knowledge/Worlds NPCs and Modes.txt","format":"text","description":"Realm locations, NPC index, party rules, AFK mode, customization, and PVP game modes."},
-    {"id":"progression-activities","name":"Progression Activities and Systems","completion":100,"file":"knowledge/Progression Activities and Systems.txt","format":"text","description":"Story entry, missions, investigations, boss raids, crafting systems, Domains, Black Flash, Chanting, and trading rules."},
-    {"id":"crafting","name":"Crafting and Recipes","completion":100,"file":"knowledge/Crafting and Recipes.txt","format":"text","description":"Supplied consumable, investigation, boss, equipment, and Six-Eyed Calamity raid recipes."},
-    {"id":"realm-two","name":"Realm Two","completion":100,"file":"knowledge/Realm Two Guide.txt","format":"text","description":"Realm Two progression, regions, quests, bosses, loot, world-boss rifts, lives, inventory UI, and patch notes."},
-    {"id":"codes","name":"Codes","completion":100,"file":"knowledge/Codes.txt","format":"text","description":"Known Jujutsu Infinite redeem codes, rewards, redemption steps, and source-confidence notes."},
-    {"id":"trading-values","name":"Trading Values","completion":100,"file":"Jujutsu Infinite Values.txt","format":"text","description":"The existing single-file trading values database; unchanged."},
-    {"id":"trello-controls","name":"Trello — Controls","completion":100,"file":"knowledge/trello/Controls.txt","format":"text","description":"Separate Trello card reference for keyboard and mouse controls."},
-    {"id":"trello-menu-settings","name":"Trello — Menu and Settings","completion":100,"file":"knowledge/trello/Menu and Settings.txt","format":"text","description":"Separate Trello card reference for shop, menu, and settings categories."},
-    {"id":"trello-parties","name":"Trello — Parties","completion":100,"file":"knowledge/trello/Parties.txt","format":"text","description":"Separate Trello card reference for party size and shared XP."},
-    {"id":"trello-inventory","name":"Trello — Inventory","completion":100,"file":"knowledge/trello/Inventory.txt","format":"text","description":"Separate Trello card reference for inventory overview and selling items."},
-    {"id":"trello-skills","name":"Trello — Skills","completion":100,"file":"knowledge/trello/Skills.txt","format":"text","description":"Separate Trello card reference for the Skills menu."},
-    {"id":"trello-stats","name":"Trello — Stats","completion":100,"file":"knowledge/trello/Stats.txt","format":"text","description":"Separate Trello card reference for the Stats menu."},
-    {"id":"trello-customization","name":"Trello — Customization","completion":100,"file":"knowledge/trello/Customization.txt","format":"text","description":"Separate Trello card reference for innate spins, pity, Innate Bag, and cosmetics."},
-    {"id":"trello-gamepasses","name":"Trello — Gamepasses","completion":100,"file":"knowledge/trello/Gamepasses.txt","format":"text","description":"Separate Trello card reference for gamepass features and listed prices."},
-    {"id":"trello-daily-login","name":"Trello — Daily Login","completion":100,"file":"knowledge/trello/Daily Login.txt","format":"text","description":"Separate Trello card reference for daily login reward rules."},
-    {"id":"trello-chat-commands","name":"Trello — Chat Commands","completion":100,"file":"knowledge/trello/Chat Commands.txt","format":"text","description":"Separate Trello card reference for chat commands."},
-    {"id":"trello-titles-auras","name":"Trello — Titles and Auras","completion":100,"file":"knowledge/trello/Titles and Auras.txt","format":"text","description":"Separate Trello card reference for title categories and mastery-title mappings."},
-    {"id":"trello-story","name":"Trello — Story","completion":100,"file":"knowledge/trello/Story.txt","format":"text","description":"Separate Trello card reference for story introduction and starting NPC."},
-    {"id":"trello-missions","name":"Trello — Missions","completion":100,"file":"knowledge/trello/Missions.txt","format":"text","description":"Separate Trello card reference for mission types and progression rewards."},
-    {"id":"trello-investigations","name":"Trello — Investigations","completion":100,"file":"knowledge/trello/Investigations.txt","format":"text","description":"Separate Trello card reference for investigation system and Realm Two investigation names."},
-    {"id":"trello-boss-raids","name":"Trello — Boss Raids","completion":100,"file":"knowledge/trello/Boss Raids.txt","format":"text","description":"Separate Trello card reference for raid lobbies, group size, rewards, and difficulty."},
-    {"id":"trello-domain-expansion","name":"Trello — Domain Expansion Guide","completion":100,"file":"knowledge/trello/Domain Expansion Guide.txt","format":"text","description":"Separate Trello card reference for Domain eligibility, unlocking, and clashes."},
-    {"id":"trello-black-flash-chanting","name":"Trello — Black Flash and Chanting","completion":100,"file":"knowledge/trello/Black Flash and Chanting.txt","format":"text","description":"Separate Trello card reference for Black Flash and Chanting system overviews."},
-    {"id":"trello-afk-mode","name":"Trello — AFK Mode","completion":100,"file":"knowledge/trello/AFK Mode.txt","format":"text","description":"Separate Trello card reference for AFK Mode access and rewards."},
-    {"id":"trello-realms-npcs","name":"Trello — Realms and NPC Index","completion":100,"file":"knowledge/trello/Realms and NPC Index.txt","format":"text","description":"Separate Trello card reference for realm locations, NPCs, progression hubs, and world-boss locations."},
-    {"id":"trello-pvp-modes","name":"Trello — PVP Modes","completion":100,"file":"knowledge/trello/PVP Modes.txt","format":"text","description":"Separate Trello card reference for casual, ranked, and event game-mode names."},
-    {"id":"trello-trading-rules","name":"Trello — Trading and Trade Hub Rules","completion":100,"file":"knowledge/trello/Trading and Trade Hub Rules.txt","format":"text","description":"Separate Trello card reference for general trade limits and Trade Hub rules."}
+    {
+      "id": "items-database",
+      "name": "Items Database",
+      "completion": 100,
+      "file": "knowledge/Items Database.txt",
+      "format": "text",
+      "description": "Non-trading items, consumables, progression items, materials, and story items."
+    },
+    {
+      "id": "progression",
+      "name": "Progression",
+      "completion": 100,
+      "file": "knowledge/Progression Guide.txt",
+      "format": "text",
+      "description": "Missions, Sorcerer Grades, mastery, and progression unlocks, including Realm Two's level cap of 620."
+    },
+    {
+      "id": "domains",
+      "name": "Domains",
+      "completion": 100,
+      "file": "knowledge/Domains Reference.txt",
+      "format": "text",
+      "description": "Domain requirements, activation rules, clashes, and documented Domain list."
+    },
+    {
+      "id": "skill-trees",
+      "name": "Skill Trees and Abilities",
+      "completion": 100,
+      "file": "knowledge/Skill Trees and Abilities.txt",
+      "format": "text",
+      "description": "Skill-tree branches, Focus, Boost Tree, and general ability unlock mechanics."
+    },
+    {
+      "id": "health",
+      "name": "Health",
+      "completion": 100,
+      "file": "knowledge/Health.txt",
+      "format": "text",
+      "description": "Health Skill Tree, parries, healing passives, and Reverse Cursed Technique."
+    },
+    {
+      "id": "techniques",
+      "name": "Techniques",
+      "completion": 100,
+      "file": "knowledge/Techniques.txt",
+      "format": "text",
+      "description": "Innate Technique index, Technique Skill Tree, chanting, and technique utility skills."
+    },
+    {
+      "id": "trello-general",
+      "name": "Trello General Reference",
+      "completion": 100,
+      "file": "knowledge/Trello General Reference.txt",
+      "format": "text",
+      "description": "General gameplay systems, missions, investigations, raids, crafting, events, Domains, Black Flash, and PvP overview from Trello."
+    },
+    {
+      "id": "controls-settings",
+      "name": "Controls and Settings",
+      "completion": 100,
+      "file": "knowledge/Controls and Settings.txt",
+      "format": "text",
+      "description": "Keyboard controls, menu layout, gameplay, graphics, mobile, social, audio, and debug settings."
+    },
+    {
+      "id": "titles-events-commands",
+      "name": "Titles Events and Commands",
+      "completion": 100,
+      "file": "knowledge/Titles Events and Commands.txt",
+      "format": "text",
+      "description": "Chat commands, title categories, historical event titles, ranked titles, and mastery titles."
+    },
+    {
+      "id": "worlds-npcs-modes",
+      "name": "Worlds NPCs and Modes",
+      "completion": 100,
+      "file": "knowledge/Worlds NPCs and Modes.txt",
+      "format": "text",
+      "description": "Realm locations, NPC index, party rules, AFK mode, customization, and PVP game modes."
+    },
+    {
+      "id": "progression-activities",
+      "name": "Progression Activities and Systems",
+      "completion": 100,
+      "file": "knowledge/Progression Activities and Systems.txt",
+      "format": "text",
+      "description": "Story entry, missions, investigations, boss raids, crafting systems, Domains, Black Flash, Chanting, and trading rules."
+    },
+    {
+      "id": "crafting",
+      "name": "Crafting and Recipes",
+      "completion": 100,
+      "file": "knowledge/Crafting and Recipes.txt",
+      "format": "text",
+      "description": "Supplied consumable, investigation, boss, equipment, and Six-Eyed Calamity raid recipes."
+    },
+    {
+      "id": "realm-two",
+      "name": "Realm Two",
+      "completion": 100,
+      "file": "knowledge/Realm Two Guide.txt",
+      "format": "text",
+      "description": "Realm Two progression, regions, quests, bosses, loot, world-boss rifts, lives, inventory UI, and patch notes."
+    },
+    {
+      "id": "codes",
+      "name": "Codes",
+      "completion": 100,
+      "file": "knowledge/Codes.txt",
+      "format": "text",
+      "description": "Known Jujutsu Infinite redeem codes, rewards, redemption steps, and source-confidence notes."
+    },
+    {
+      "id": "trading-values",
+      "name": "Trading Values",
+      "completion": 100,
+      "file": "Jujutsu Infinite Values.txt",
+      "format": "text",
+      "description": "The existing single-file trading values database; unchanged."
+    },
+    {
+      "id": "trello-controls",
+      "name": "Trello — Controls",
+      "completion": 100,
+      "file": "knowledge/trello/Controls.txt",
+      "format": "text",
+      "description": "Separate Trello card reference for keyboard and mouse controls."
+    },
+    {
+      "id": "trello-menu-settings",
+      "name": "Trello — Menu and Settings",
+      "completion": 100,
+      "file": "knowledge/trello/Menu and Settings.txt",
+      "format": "text",
+      "description": "Separate Trello card reference for shop, menu, and settings categories."
+    },
+    {
+      "id": "trello-parties",
+      "name": "Trello — Parties",
+      "completion": 100,
+      "file": "knowledge/trello/Parties.txt",
+      "format": "text",
+      "description": "Separate Trello card reference for party size and shared XP."
+    },
+    {
+      "id": "trello-inventory",
+      "name": "Trello — Inventory",
+      "completion": 100,
+      "file": "knowledge/trello/Inventory.txt",
+      "format": "text",
+      "description": "Separate Trello card reference for inventory overview and selling items."
+    },
+    {
+      "id": "trello-skills",
+      "name": "Trello — Skills",
+      "completion": 100,
+      "file": "knowledge/trello/Skills.txt",
+      "format": "text",
+      "description": "Separate Trello card reference for the Skills menu."
+    },
+    {
+      "id": "trello-stats",
+      "name": "Trello — Stats",
+      "completion": 100,
+      "file": "knowledge/trello/Stats.txt",
+      "format": "text",
+      "description": "Separate Trello card reference for the Stats menu."
+    },
+    {
+      "id": "trello-customization",
+      "name": "Trello — Customization",
+      "completion": 100,
+      "file": "knowledge/trello/Customization.txt",
+      "format": "text",
+      "description": "Separate Trello card reference for innate spins, pity, Innate Bag, and cosmetics."
+    },
+    {
+      "id": "trello-gamepasses",
+      "name": "Trello — Gamepasses",
+      "completion": 100,
+      "file": "knowledge/trello/Gamepasses.txt",
+      "format": "text",
+      "description": "Separate Trello card reference for gamepass features and listed prices."
+    },
+    {
+      "id": "trello-daily-login",
+      "name": "Trello — Daily Login",
+      "completion": 100,
+      "file": "knowledge/trello/Daily Login.txt",
+      "format": "text",
+      "description": "Separate Trello card reference for daily login reward rules."
+    },
+    {
+      "id": "trello-chat-commands",
+      "name": "Trello — Chat Commands",
+      "completion": 100,
+      "file": "knowledge/trello/Chat Commands.txt",
+      "format": "text",
+      "description": "Separate Trello card reference for chat commands."
+    },
+    {
+      "id": "trello-titles-auras",
+      "name": "Trello — Titles and Auras",
+      "completion": 100,
+      "file": "knowledge/trello/Titles and Auras.txt",
+      "format": "text",
+      "description": "Separate Trello card reference for title categories and mastery-title mappings."
+    },
+    {
+      "id": "trello-story",
+      "name": "Trello — Story",
+      "completion": 100,
+      "file": "knowledge/trello/Story.txt",
+      "format": "text",
+      "description": "Separate Trello card reference for story introduction and starting NPC."
+    },
+    {
+      "id": "trello-missions",
+      "name": "Trello — Missions",
+      "completion": 100,
+      "file": "knowledge/trello/Missions.txt",
+      "format": "text",
+      "description": "Separate Trello card reference for mission types and progression rewards."
+    },
+    {
+      "id": "trello-investigations",
+      "name": "Trello — Investigations",
+      "completion": 100,
+      "file": "knowledge/trello/Investigations.txt",
+      "format": "text",
+      "description": "Separate Trello card reference for investigation system and Realm Two investigation names."
+    },
+    {
+      "id": "trello-boss-raids",
+      "name": "Trello — Boss Raids",
+      "completion": 100,
+      "file": "knowledge/trello/Boss Raids.txt",
+      "format": "text",
+      "description": "Separate Trello card reference for raid lobbies, group size, rewards, and difficulty."
+    },
+    {
+      "id": "trello-domain-expansion",
+      "name": "Trello — Domain Expansion Guide",
+      "completion": 100,
+      "file": "knowledge/trello/Domain Expansion Guide.txt",
+      "format": "text",
+      "description": "Separate Trello card reference for Domain eligibility, unlocking, and clashes."
+    },
+    {
+      "id": "trello-black-flash-chanting",
+      "name": "Trello — Black Flash and Chanting",
+      "completion": 100,
+      "file": "knowledge/trello/Black Flash and Chanting.txt",
+      "format": "text",
+      "description": "Separate Trello card reference for Black Flash and Chanting system overviews."
+    },
+    {
+      "id": "trello-afk-mode",
+      "name": "Trello — AFK Mode",
+      "completion": 100,
+      "file": "knowledge/trello/AFK Mode.txt",
+      "format": "text",
+      "description": "Separate Trello card reference for AFK Mode access and rewards."
+    },
+    {
+      "id": "trello-realms-npcs",
+      "name": "Trello — Realms and NPC Index",
+      "completion": 100,
+      "file": "knowledge/trello/Realms and NPC Index.txt",
+      "format": "text",
+      "description": "Separate Trello card reference for realm locations, NPCs, progression hubs, and world-boss locations."
+    },
+    {
+      "id": "trello-pvp-modes",
+      "name": "Trello — PVP Modes",
+      "completion": 100,
+      "file": "knowledge/trello/PVP Modes.txt",
+      "format": "text",
+      "description": "Separate Trello card reference for casual, ranked, and event game-mode names."
+    },
+    {
+      "id": "trello-trading-rules",
+      "name": "Trello — Trading and Trade Hub Rules",
+      "completion": 100,
+      "file": "knowledge/trello/Trading and Trade Hub Rules.txt",
+      "format": "text",
+      "description": "Separate Trello card reference for general trade limits and Trade Hub rules."
+    },
+    {
+      "id": "trello-card-chat-commands",
+      "name": "Trello Card — Chat Commands",
+      "completion": 100,
+      "file": "knowledge/trello/cards/Chat Commands.txt",
+      "format": "text",
+      "description": "Chat commands and their documented functions."
+    },
+    {
+      "id": "trello-card-story",
+      "name": "Trello Card — Story",
+      "completion": 100,
+      "file": "knowledge/trello/cards/Story.txt",
+      "format": "text",
+      "description": "Story introduction and starting NPC."
+    },
+    {
+      "id": "trello-card-missions",
+      "name": "Trello Card — Missions",
+      "completion": 100,
+      "file": "knowledge/trello/cards/Missions.txt",
+      "format": "text",
+      "description": "Mission types and progression rewards."
+    },
+    {
+      "id": "trello-card-investigations",
+      "name": "Trello Card — Investigations",
+      "completion": 100,
+      "file": "knowledge/trello/cards/Investigations.txt",
+      "format": "text",
+      "description": "Investigation structure, rewards, and Realm Two names."
+    },
+    {
+      "id": "trello-card-boss-raids",
+      "name": "Trello Card — Boss Raids",
+      "completion": 100,
+      "file": "knowledge/trello/cards/Boss Raids.txt",
+      "format": "text",
+      "description": "Raid setup, group size, rewards, and difficulty."
+    },
+    {
+      "id": "trello-card-domain-expansion",
+      "name": "Trello Card — Domain Expansion Guide",
+      "completion": 100,
+      "file": "knowledge/trello/cards/Domain Expansion Guide.txt",
+      "format": "text",
+      "description": "Domain eligibility and general unlocking systems."
+    },
+    {
+      "id": "trello-card-black-flash-chanting",
+      "name": "Trello Card — Black Flash and Chanting",
+      "completion": 100,
+      "file": "knowledge/trello/cards/Black Flash and Chanting.txt",
+      "format": "text",
+      "description": "High-level Black Flash and Chanting system references."
+    },
+    {
+      "id": "trello-card-pvp-modes",
+      "name": "Trello Card — PVP Modes",
+      "completion": 100,
+      "file": "knowledge/trello/cards/PVP Modes.txt",
+      "format": "text",
+      "description": "Casual, ranked, and event game modes."
+    },
+    {
+      "id": "trello-card-events",
+      "name": "Trello Card — Events",
+      "completion": 100,
+      "file": "knowledge/trello/cards/Events.txt",
+      "format": "text",
+      "description": "Seasonal event structure and historical event names."
+    }
   ]
 }
