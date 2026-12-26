@@ -1,0 +1,18 @@
+Source: Jujutsu Infinite Trello — PVP Modes card
+Source board: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+The Trello describes several player-versus-player modes and says that modes can award accessories and titles.
+
+Casual PVP:
+- Private duels can be initiated with the /duel [PlayerName] chat command in the main world.
+
+Ranked PVP:
+- The board lists 1v1 and 2v2 queues.
+- Wins award Casino Chips.
+- Players use Casino Chips to progress through the ranked reward track.
+
+Exchange Event:
+- A team-based event mode with event quests and a reward track.
+- The Trello lists several broad reward types, including cosmetics and progression rewards.
+
+Note: Seasonal modes, rewards, and queues may change.
