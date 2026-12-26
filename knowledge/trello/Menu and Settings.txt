@@ -1,0 +1,52 @@
+Source: Jujutsu Infinite Trello — Menu card
+Source URL: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+Menu overview
+The in-game menu provides access to features through tabs near the lower-left area of the screen above the health bar.
+
+Shop
+- Used to purchase gamepasses and developer products, including in-game cash, XP boosts, and mastery boosts.
+- The shop is also where players enter codes.
+
+Settings
+
+Audio
+- Music Enabled: enables or disables in-game music.
+
+Debug
+- Debug Hitbox: displays hitboxes for debugging.
+- Debug UI: displays attack-specific debugging information and, in Sandbox only, includes functions such as disabling cooldowns and restoring HP.
+
+Gameplay
+- Auto Buff: automatically applies consumable buff items.
+- Instant Teleport: instantly teleports to a selected mission and skips the skydiving sequence.
+- Manual Focus: Trello description is unknown (shown as ???).
+- Manual Vent: toggles manual use of the vent mechanic for escaping combos.
+- PVP Enabled: toggles PVP where the mode permits it; unavailable in PVP modes.
+- Show Max Item Warning: toggles the warning shown when opening a chest while at the maximum quantity for an item.
+- Skip Calamity Intro: skips the intro cutscene for the Six Eyed Calamity raid boss.
+- Skip Chest Animation: toggles the chest-opening reveal animation.
+
+Graphics
+- Awakening Cosmetics: toggles awakening cosmetics on the avatar.
+- Camera Shake Enabled: toggles camera shake.
+- Disable Color Flashes: disables color flashes.
+- Disable Damage Effects: disables damage effects.
+- Innate Cosmetics: toggles innate cosmetics on the avatar.
+- Low GFX: enables lower graphics settings for lower-end devices.
+- Show Controls: toggles the controls display in the upper-left corner.
+- UI Movement: toggles UI movement while the player moves.
+- Vignette Enabled: toggles the screen-edge vignette.
+
+Miscellaneous
+- Manual Focus Mobile: Trello description is unknown (shown as ???).
+- Manual Vent Mobile: toggles manual vent use.
+- Mobile Controls: toggles mobile controls.
+
+Social
+- Duel Invites Enabled: toggles incoming /duel requests.
+- Party Invites Enabled: toggles party invitations.
+- Trade Invites Enabled: toggles trade requests.
+
+Accuracy note
+Unknown descriptions are deliberately left unknown rather than guessed. Trello settings may change over time.
