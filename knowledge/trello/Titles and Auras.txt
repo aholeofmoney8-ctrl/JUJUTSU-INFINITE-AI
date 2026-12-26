@@ -1,0 +1,53 @@
+Source: Jujutsu Infinite Trello — Titles & Auras card
+Source URL: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+Titles overview
+Titles appear beside a player's name in chat. Some titles have an associated aura that appears around the avatar when equipped.
+
+Title categories
+- Grade titles: Grade 4, Grade 3, Grade 2, Grade 1, Special Grade.
+- Unobtainable titles: historical titles associated with testing, milestones, or past progression conditions.
+- Event titles: titles associated with limited-time events.
+- Ranked PVP titles: titles tied to ranked battlepass tiers or historical ranked achievements.
+- Innate technique mastery titles: titles earned by reaching mastery 500 on the associated technique.
+
+Innate mastery title mapping listed by the Trello card
+- Heart of Fire — Blazing Courage
+- Volcano Head — Volcano
+- The Ultimate Being — Soul Manipulation
+- The Witch — Tool Manipulation
+- The Exception — Boogie Woogie
+- King of Curses — Demon Vessel
+- Shadow Ninja — Cloning Technique
+- The Abyss — Hydrokinesis
+- The Queen of Curses — Curse Queen
+- Constructor — Construction
+- Salmon Roe — Cursed Speech
+- Judicial Prodigy — Judgeman
+- 7:3 Sorcerer — Ratio Technique
+- The Strongest — Infinity
+- Restless Gambler — Gambler Fever
+- Ice Chef — Cryokinesis
+- Blood Reaper — Blood Manipulation
+- Voodooist — Straw Doll
+- The Singularity — Star Rage
+- Unchained — Heavenly Restriction
+- Beyond Human — Puppet
+- Cursed Architect — Ancient Construction
+- God of Lightning — Thunder God
+- Fastest Sorcerer — Projection
+- Cursed Rose — Plant Manipulation
+- Prince of Sparks — Soul King
+
+Event-title examples listed
+- Winter 2025, Snow Angel, Lunar New Year 2025, Release Festival, Halloween 2025, Hallowed One, 1st Year Anniversary, King of Souls, Frost Slayer, Winter 2026, Ice Exorcist, Krampus Slayer, Winter's End, Lunar Flame, Lunar Farewell, The Judge, Lunar Sorcerer, Nian Exorcist, Undead Rising, Halloween 2026, Undead Kingslayer, Realm 2 Party Hat.
+
+Ranked-title examples listed
+- Seasoned Sorcerer, The Black Silence, Farmer Era Sorcerer, The Red Mist, Eternal, Without Limits, Casino Fighter, Monarch, Crowd Favorite, Money Maker, True King.
+- Historical ranked titles include Fighter, Killer, Battleworn, Warrior, Champion, Brawler, Battle Crazy, Martial Demon, Warlord, King of Fighters, and rank-tier titles.
+
+Aura images
+The Trello card credits 7A_NV for compiling aura effects and references three image files. Their visual contents are not represented in the parsed text.
+
+Accuracy note
+The board includes historical and time-limited titles. Availability may have changed; verify in-game.
