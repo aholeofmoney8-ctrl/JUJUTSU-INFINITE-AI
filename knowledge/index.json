@@ -16,7 +16,7 @@
       "completion": 100,
       "file": "knowledge/Progression Guide.txt",
       "format": "text",
-      "description": "Missions, Sorcerer Grades, mastery, and progression unlocks."
+      "description": "Missions, Sorcerer Grades, mastery, and progression unlocks, including Realm Two's level cap of 620."
     },
     {
       "id": "domains",
@@ -32,7 +32,7 @@
       "completion": 100,
       "file": "knowledge/Skill Trees and Abilities.txt",
       "format": "text",
-      "description": "Skill-tree branches, Focus, utility abilities, and Innate unlock mechanics."
+      "description": "Skill-tree branches, Focus, Boost Tree, utility abilities, and Innate unlock mechanics."
     },
     {
       "id": "crafting",
@@ -41,6 +41,22 @@
       "file": "knowledge/Crafting and Recipes.txt",
       "format": "text",
       "description": "Complete supplied consumable, investigation, boss, equipment, and Six-Eyed Calamity raid recipe list, including ingredients, quantities, and documented effects."
+    },
+    {
+      "id": "realm-two",
+      "name": "Realm Two",
+      "completion": 100,
+      "file": "knowledge/Realm Two Guide.txt",
+      "format": "text",
+      "description": "Realm Two progression, regions, quests, bosses, loot, world-boss rifts, lives, inventory UI, and patch notes."
+    },
+    {
+      "id": "codes",
+      "name": "Codes",
+      "completion": 100,
+      "file": "knowledge/Codes.txt",
+      "format": "text",
+      "description": "Known Jujutsu Infinite redeem codes, rewards, redemption steps, and source-confidence notes."
     },
     {
       "id": "trading-values",
