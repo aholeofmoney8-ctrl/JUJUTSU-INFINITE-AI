@@ -1,0 +1,9 @@
+Source: Jujutsu Infinite Trello — Parties card
+Source URL: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+Party system
+- Inviting other players to a party enables shared XP progression.
+- When another party member defeats an enemy, you receive 20% of the XP that member earned.
+- Maximum party size: 4 players.
+
+This file records the party details stated on the Trello card. Party behavior may change in later updates.
