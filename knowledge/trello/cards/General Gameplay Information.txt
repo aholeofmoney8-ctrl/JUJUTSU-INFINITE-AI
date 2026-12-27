@@ -1,0 +1,16 @@
+JUJUTSU INFINITE — GENERAL GAMEPLAY INFORMATION
+Source: Public Jujutsu Infinite Trello board.
+
+The in-game menu provides access to the Shop, Settings, Inventory, Skills, Stats, Quests, and Map.
+
+Settings are grouped into Audio, Debug, Gameplay, Graphics, Miscellaneous, and Social. Options include music, debug displays for Sandbox testing, automatic consumable buffs, instant mission teleport, manual vent control, PVP toggle where permitted, item-capacity warnings, selected animation skips, camera shake, visual effects, low graphics, control hints, mobile controls, and social invitation toggles.
+
+Parties support up to four players. Party members receive shared progression experience when another member defeats an enemy.
+
+The Inventory menu is used to view, equip, filter, and sell eligible items. Sell Mode can be toggled from the Inventory interface.
+
+The Skills menu lets players equip skills unlocked through their skill trees. The Stats menu contains skill trees with upgrades and passive abilities used to shape a character build.
+
+The Quests menu displays acquired quests and provides access to daily quests. The Map menu allows travel between available zones; on keyboard, J opens the map.
+
+Settings and available features may change with game updates. Debug options are intended for Sandbox/testing and should not be treated as normal progression features.
