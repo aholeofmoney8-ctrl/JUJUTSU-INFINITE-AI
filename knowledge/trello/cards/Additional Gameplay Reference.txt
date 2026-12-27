@@ -1,0 +1,256 @@
+JUJUTSU INFINITE — ADDITIONAL TRELLO GAMEPLAY REFERENCE
+Source: public Jujutsu Infinite Trello board, checked 27 December 2026.
+Purpose: consolidated non-weapon gameplay reference for JJI AI. This file supplements the existing cards in knowledge/trello/cards/. It deliberately does not duplicate the separate Weapons.txt file or add cursed-tool/weapon details. Trello values and availability can change; prefer current in-game UI when there is a conflict.
+
+============================================================
+1. INNATE TECHNIQUE AND AWAKENING NOTES
+============================================================
+
+GENERAL
+- Innate techniques have their own mastery progression, movesets, passives, and in some cases Domain Expansions or Maximum Techniques.
+- The Trello board lists Special Grade innate odds as 0.25% in its technique index. The in-game spin interface is the authority for current odds.
+- Some moves can be chanted, have Binding Vow variants, or behave differently inside a Domain Expansion. These properties are technique- and move-specific.
+- A Domain Shard unlocks one Domain Expansion of the player's choosing. A separate shard is needed for each additional Domain Expansion.
+- A Maximum Scroll unlocks one Maximum Technique for an applicable technique. A separate scroll is needed for each additional Maximum Technique.
+- Black Flash tokens are a requirement for certain Maximum Techniques; they are not required to perform an ordinary Black Flash.
+
+TECHNIQUES AND MECHANICS VERIFIED IN THE BOARD
+- Infinity: includes Lapse Blue, Reversal Red, Spatial Pummel, Mugen, Six Eyes mode, and a Domain Expansion. Lapse Blue pulls targets toward its center and briefly stuns; its range increases in the Domain. Mugen grants temporary damage immunity and interacts with other iframe/power-up cooldowns. Six Eyes changes the behavior of Lapse Blue and Reversal Red and enables chanting for them.
+- Gambler Fever: includes a Fever Meter associated with its Domain Expansion, Idle Death Gamble. Dealing damage inside the Domain fills the meter. When the Domain ends with the meter filled, Fever mode grants increased speed, damage, and HP regeneration, plus reduced innate cooldowns. Slot Slam applies a random debuff; the Domain version creates multiple slot machines.
+- Star Rage: has a Mass Meter filled by dealing damage with its moveset. The meter enables a powerful attack. Garuda accompanies the player while Star Rage is equipped.
+- Ancient Construction: its Domain Expansion, Threefold Affliction, improves flight speed, increases the number of Metal Dash uses, changes Metal Rain's number of summons, and increases the available uses of True Sphere. Insect Armor enables flight; double-jump activates it, while certain actions or interruptions end flight.
+- Volcano: its Domain Expansion is Coffin of the Iron Mountain. The Domain changes several moves, increases damage and defense, and applies its domain-specific burn effect. The board notes that Heavenly Restriction users are unaffected by this Domain's burn effect.
+- Puppet: includes a clone mechanic. Form Clones summons two helper NPCs whose damage is not affected by the player's stats; Clone Swap exchanges the player's position with a clone.
+- Projection: has a move called Framebreak Combo with a Domain variant. The Domain variant is described as a 24-FPS themed attack and applies the Fragile status effect.
+- Plant Manipulation: includes area-control moves. Hex Seeds increases the target's move cooldowns; Nature's Embrace creates a destructible branch cage; Field of Tranquility stuns targets in its area; its Domain applies Curse Rose, increasing cooldowns by 50%.
+- Cryokinesis: includes Sub-Zero Gliding for movement and Ice Age as a large-radius ice attack. Its Maximum Technique, Frost Calm, temporarily freezes targets and applies a frostbite damage-over-time effect.
+- Ratio Technique: 7:3 Strike applies a short debuff that reduces defense by 50% against Ratio Technique moves. Unwavering Output deals substantially more damage when used after 7:3 Strike.
+- Blazing Courage / other techniques: the Trello title index identifies technique mastery titles at Mastery 500. Check the individual technique card and in-game menu for current move details rather than assuming every title or move is currently obtainable.
+
+TECHNIQUE MASTERY TITLES LISTED BY TRELLO
+Heart of Fire — Blazing Courage
+Volcano Head — Volcano
+The Ultimate Being — Soul Manipulation
+The Witch — Tool Manipulation
+The Exception — Boogie Woogie
+King of Curses — Demon Vessel
+Shadow Ninja — Cloning Technique
+The Abyss — Hydrokinesis
+The Queen of Curses — Curse Queen
+Constructor — Construction
+Salmon Roe — Cursed Speech
+Judicial Prodigy — Judgeman
+7:3 Sorcerer — Ratio Technique
+The Strongest — Infinity
+Restless Gambler — Gambler Fever
+Ice Chef — Cryokinesis
+Blood Reaper — Blood Manipulation
+Voodooist — Straw Doll
+The Singularity — Star Rage
+Unchained — Heavenly Restriction
+Beyond Human — Puppet
+Cursed Architect — Ancient Construction
+God of Lightning — Thunder God
+Fastest Sorcerer — Projection
+Cursed Rose — Plant Manipulation
+Prince of Sparks — Soul King
+
+============================================================
+2. SKILL TREES, FOCUS, AND SUPPORT MECHANICS
+============================================================
+
+- Skill trees provide stat increases, passive abilities, and equippable skills. The exact available nodes depend on the relevant tree and progression.
+- Black Flash-related nodes can improve Black Flash damage or provide healing on a successful Black Flash.
+- Killer Instincts reduces the focus timing window while increasing Black Flash damage; the Trello entry says it requires Advanced Focus Trainer training.
+- Rush Mastery unlocks a blitz-rush behavior after holding Rush on a target for the required duration.
+- Reverse Cursed Technique support nodes include healing allies, stronger healing when the player's HP is low, a bonus to damage and defense after a successful focus action, and a healing wave for nearby allies. Some advanced nodes require Advanced Focus Trainer training.
+- The Trello lists a passive called Cursed Blessing: after venting, it increases movement speed and reduces incoming damage for a limited duration.
+- Guiding Light increases focus generation for targets healed by the player, including the player.
+- Some skills are unlocked permanently by using their matching scroll. Once unlocked, they can be equipped from the Skills tab.
+- Overwhelming Cursed Energy is an equippable skill unlocked with its scroll. Its field effect debuffs affected players or mobs' speed, damage, and defense; it does not bypass blocking.
+- Cockroach Swarm is an equippable skill unlocked with its scroll. The Trello says it can be obtained from the Roach Curse world boss or crafted using Cursed Insects.
+- Contract Roulette is an equippable skill unlocked with its scroll. The Trello says it can be obtained from the Contract Sorcerer world boss or crafted using Receipts.
+
+AWAKENINGS
+- A player can have only one Awakening active at a time.
+- Using another Purified Cursed Hand rerolls the Awakening; the previous one can be stored with the Awakening Storage NPC.
+- Awakening Storage lets the player equip a stored Awakening for an in-game currency cost.
+- The NPC menu can equip the Awakening's abilities, passives, and cosmetics.
+- The Steel Arms Awakening is listed as a 20% chance from using a Purified Cursed Hand and grants an additional 5% M1 damage increase for Cursed Tools. This is a game statistic, not real-world guidance.
+
+============================================================
+3. NPC DIRECTORY — ADDITIONAL DETAILS
+============================================================
+
+CLAN HEAD
+- Appears at multiple locations in Zen Forest.
+- Guides the main storyline and handles Sorcerer Grade promotions.
+- Grade promotion is unavailable until the required storyline quests are complete.
+- The board lists grade rewards: Grade 4 clothing; Grade 3 reward listed as Slaughter Demon; Grade 2 Heian Era Pants; Grade 1 Heian Era Robe; Special Grade clothing. The Grade 3 reward is a cursed tool and is intentionally not detailed in this file.
+
+MERGER
+- Located in the dojo at Jujutsu High.
+- Used for story progression and is an important lore character.
+
+SORCERER KILLER
+- Allows owners of the Heavenly Restriction gamepass to enable or disable Heavenly Restriction.
+- Located at Jujutsu High in Zen Forest and at Tomb of the Stars in Realm 2.
+
+CURSE MARKET
+- Located at Jujutsu High in Zen Forest.
+- Cycles through eight trade offers.
+- The board says the offer refreshes every three real-life hours.
+
+FUNNY GUY
+- Located at Jujutsu High.
+- Sells emotes for $10,000 each.
+- Hold B to open the emote wheel and select equipped emotes.
+- Also provides a daily joke.
+
+SANDBOX
+- Allows teleportation to Sandbox servers.
+- Sandbox is for testing Innate Techniques and experimenting with builds.
+
+BLACK MARKET
+- Appears during in-game events.
+- Exchanges event crafting materials/currencies for event items.
+- Functions as an alternate route to event rewards when random drops are not obtained.
+
+FROST SORCERER
+- Located near Yuki Fortress in Zen Forest.
+- Starts the questline for unlocking Fuga for Demon Vessel.
+- Demon Vessel must be equipped to accept the questline.
+
+RETRY MAX/DOMAIN
+- Located at Jujutsu High near the back-right side of the crafting area.
+- Allows the player to retry the questline for the Dimensional Maximum Scroll or Incomplete Domain Expansion if the original reward was missed.
+- The Maximum Scroll retry requires level 360+.
+- The Trello says a failed retry can be attempted again after five minutes.
+
+CASH MARKET
+- Sells consumables, spins, and boss chests for in-game currency.
+- The board says its stock refreshes every real-life hour.
+
+AWAKENING STORAGE
+- Stores and equips previously obtained Awakenings.
+- Switching to a stored Awakening costs in-game currency.
+
+ADVANCED FOCUS TRAINER
+- Offers the Advanced Focus training questline.
+- The Trello questline includes bringing 10 Demon Fingers and completing a sparring task involving three Black Flashes.
+- Completing the training unlocks Advanced Focus and its additional skill-tree nodes.
+- The Trello describes an option to revert to the old Black Flash/Chanting system; doing so removes access to the additional nodes until re-enabled.
+
+ONE-TIME QUEST NPCS
+- Found throughout the maps.
+- Uncompleted quest NPCs have a yellow aura; completed ones turn grey.
+- Completing these quests grants EXP, spins, and an Effigy.
+- Effigies permanently increase one stat, but their stat bonuses apply only in PVE.
+
+DAILY QUEST NPCS
+- Found throughout each map.
+- Quest progress and rewards are tracked in the quest menu.
+- The quest menu can teleport the player directly to daily quest NPCs.
+- Rewards include Innate Technique spins and chests.
+
+STAR
+- Located in Star Chamber in Realm 2.
+- Guides the Realm 2 storyline.
+
+============================================================
+4. STORY ITEMS, CONSUMABLES, AND PERMANENT UPGRADES
+============================================================
+
+DIMENSIONAL FINGER
+- Obtained through the Story.
+- Used to enter dimensional rifts unlocked through storyline progression.
+- Only rifts already unlocked through story progression can be entered.
+
+DIMENSIONAL MAXIMUM SCROLL
+- Obtained through the Story after defeating the Volcano Curse for the second time in the level 360+ quest.
+- Unlocks one applicable Maximum Technique.
+- If the reward is missed, use the Retry Max/Domain NPC.
+- The board says this item cannot be traded.
+
+DORAYAKI
+- Common chest drop.
+- Grants +25% EXP for three minutes.
+- Does not stack with normal EXP boosts.
+
+TAKOYAKI
+- Common chest drop.
+- Grants +25% mastery EXP for three minutes.
+- Does not stack with normal mastery EXP boosts.
+
+VIALS
+- Common drops from chests; five types are listed.
+- Damage Vial: +15% damage for two minutes.
+- Focus Vial: +15% focus gain for two minutes.
+- Luck Vial: +0.05x luck for two minutes.
+- Health Vial: restores 8% HP; PVE only; two-minute cooldown.
+- Agility Vial: +30% running speed and jump power for two minutes.
+- Mastery Vial: grants +2 levels to a selected mastery.
+
+GOURDS
+- Four types are listed by the Trello; their buffs can be shared with nearby allies.
+- Using multiple of the same gourd does not further increase that gourd's stat multiplier.
+- Fortune Gourd: Special Grade drop; doubles cash and EXP for the next mission, boss raid, or investigation and adds +1x luck to the next chest. The effect ends after that activity. The board also lists crafting with 25 Luck Vials.
+- Rage Gourd: Rare drop; +50% damage and -40% defense for five minutes. Defeating a mob while active restores 2.5% HP and grants 10% focus. The board lists crafting with three Damage Gourds and two Focus Gourds.
+
+EFFIGIES
+- Obtained from one-time quests.
+- Each Effigy permanently grants +1 to one stat: Focus, Health, Technique, or Strength.
+- Effigy stat increases apply only to PVE, not PVP.
+
+DOMAIN SHARD
+- The board lists it as a Unique chest drop with a 0.1% rate.
+- Can also appear around the map and may sometimes be offered by the Curse Market.
+- Unlocks one Domain Expansion of the player's choice.
+
+MAXIMUM SCROLL
+- The board lists it as a Unique chest drop with a 0.1% rate.
+- Can also appear around the map and may sometimes be offered by the Curse Market.
+- Unlocks one applicable Maximum Technique of the player's choice.
+
+============================================================
+5. BOSS AND EVENT PROGRESSION NOTES
+============================================================
+
+- Boss Raids can be attempted solo or with a group. The board's general guide says higher difficulty improves the chance of obtaining drops.
+- Boss-specific crafting materials are used to craft that boss's associated rewards. The number of materials awarded can increase with difficulty.
+- Investigation missions can include a boss as the final objective on higher difficulties. Completing the investigation's final objective provides additional end-of-run rewards.
+- The Six Eyed Calamity is a story-unlocked siege boss that can be rematched. The board recommends team coordination but says solo attempts are possible.
+- Six Eyed Calamity attempts require Energy, with higher difficulties costing more. The board says each difficulty grants one free attempt every two hours.
+- The Six Eyed Calamity raid shop uses Energy; Nightmare Energy is earned from Nightmare difficulty.
+- Six Eyed Calamity milestones are one-time rewards for clearing different difficulties.
+- Event currencies and materials are tied to their specific events. The Black Market exchanges these materials for event rewards.
+- Event items and availability are time-limited. Historical event rewards may no longer be obtainable unless the player still has the event's relevant chest/token items.
+- World bosses spawn on a server-hour cycle according to the Trello. Their drops include boss-specific materials and rewards.
+- The board lists Mantis Curse at Shijo Town, Monk of the Lake at Umi Village, and Egg Jaw at Numa Temple in Zen Forest.
+- Realm 2 world bosses listed include Contract Sorcerer at Tokyo Colony One and Roach Curse at Sendai Colony.
+- Boss drop tables contain some cursed tools and weapons; those are not reproduced here.
+
+============================================================
+6. EQUIPMENT AND BUILD NOTES
+============================================================
+
+- Armor, shirts, pants, accessories, and rings can provide Health, Strength, Technique, and special effects.
+- Effects include examples such as increased EXP, reduced mob damage, increased damage against curses, increased boss defense, increased focus generation, and luck bonuses.
+- Investigation-specific equipment can drop from Investigation Chests or be crafted with the matching investigation keys.
+- Boss-specific armor can drop from the corresponding Boss Raid or be crafted with its boss material.
+- Some equipment is event-exclusive or battlepass-exclusive. The board's old event availability notes should not be treated as proof that an item is currently obtainable.
+- Binding Vows occupy ring slots. The board says up to two can be equipped simultaneously. Each vow applies stats or an effect, and some vows change how a move behaves.
+- Example: Vow of Impact is listed as a Strength-focused vow that makes guardbreaks deal full damage.
+- Example: Vow of Granite Disc changes the behavior of Cursed Output: Granite Ambush. This is a move modifier; no weapon details are included here.
+
+============================================================
+7. DATA QUALITY NOTES FOR JJI AI
+============================================================
+
+- Treat Trello as a reference snapshot, not a guarantee of current live-game values.
+- When a user asks for current odds, prices, drop rates, event availability, or shop rotations, state that Trello may be outdated and prioritize current in-game information.
+- Do not invent drop rates, mastery requirements, item stats, or crafting recipes when the board does not specify them.
+- Distinguish PVE-only bonuses from PVP bonuses.
+- Distinguish a gamepass feature from a normal gameplay unlock.
+- Distinguish an in-game currency or reward track from real-money gambling. The ranked PVP "Casino" wording refers to an in-game battlepass/reward system; it is not a real-money casino.
+- The existing files in knowledge/trello/cards/ remain the detailed references for cards already imported, including Weapons.txt. This addendum is supplementary and avoids duplicating those files.
