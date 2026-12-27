@@ -1,0 +1,10 @@
+Jujutsu Infinite — Ancient Construction
+Source: Public Trello card: https://trello.com/c/hJCFxYyo/517-ancient-construction
+
+Ancient Construction is an innate technique with a liquid-metal-themed moveset.
+- Insect Armor enables flight. Double-jump activates flight.
+- Flight ends when the player dashes, rushes, is stunned, or uses a non-Ancient-Construction ability; excessive altitude also ends flight.
+- Domain Expansion: Threefold Affliction improves flight speed and modifies several ability limits while granting general combat buffs.
+- Maximum Technique: True Sphere requires three Black Flash tokens.
+
+This summary omits detailed attack descriptions.
