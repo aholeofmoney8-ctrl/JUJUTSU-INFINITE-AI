@@ -1,0 +1,10 @@
+Jujutsu Infinite — Thunder God
+Source: Public Trello card: https://trello.com/c/IwLUWrdI/521-thunder-god
+
+Thunder God uses a Volume Meter passive.
+- The meter builds through use of the Thunder God moveset.
+- Several abilities have enhanced variants when the meter is full.
+- Domain Expansion: Raijin applies an electrified status effect and improves the user's overall damage and defense.
+- Maximum Technique: Mythical Beast Amber requires three Black Flash tokens and enhances parts of the moveset.
+
+This summary focuses on the technique's meters, forms, and domain mechanics rather than individual attack descriptions.
