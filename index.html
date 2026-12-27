@@ -727,6 +727,9 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
   }
 
   .sidebar.open{transform:translateX(0)}
+  .brand{display:flex;align-items:center;justify-content:space-between}
+  .sidebar-close{display:grid;place-items:center;flex:0 0 38px;width:38px;height:38px;border:1px solid rgba(185,154,232,.24);border-radius:11px;background:rgba(185,154,232,.09);color:#e8dcf7;font-size:27px;line-height:1}
+  .sidebar-close:active{background:rgba(185,154,232,.2)}
 
   .mobile-menu{display:grid}
 
@@ -870,6 +873,7 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
         <div class="brand-name">JJI AI</div>
         <div class="brand-sub">Jujutsu Infinite assistant</div>
       </div>
+      <button class="sidebar-close" id="closeSidebarBtn" type="button" aria-label="Close menu" title="Close menu">×</button>
     </div>
 
     <button class="new-chat" id="newChat">
@@ -1814,9 +1818,32 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
     }
   });
 
+  function closeSidebar(){
+    $("sidebar").classList.remove("open");
+    $("menuBtn").setAttribute("aria-expanded","false");
+  }
+
   $("menuBtn").onclick=()=>{
-    $("sidebar").classList.toggle("open");
+    const isOpen=$("sidebar").classList.toggle("open");
+    $("menuBtn").setAttribute("aria-expanded",String(isOpen));
   };
+  $("closeSidebarBtn").onclick=closeSidebar;
+
+  // A deliberate horizontal swipe closes the mobile history drawer.
+  let sidebarTouchStart=null;
+  $("sidebar").addEventListener("touchstart",event=>{
+    if(event.touches.length!==1)return;
+    const touch=event.touches[0];
+    sidebarTouchStart={x:touch.clientX,y:touch.clientY};
+  },{passive:true});
+  $("sidebar").addEventListener("touchend",event=>{
+    if(!sidebarTouchStart||event.changedTouches.length!==1){sidebarTouchStart=null;return;}
+    const touch=event.changedTouches[0];
+    const dx=touch.clientX-sidebarTouchStart.x;
+    const dy=touch.clientY-sidebarTouchStart.y;
+    if(dx < -65 && Math.abs(dx)>Math.abs(dy)*1.25) closeSidebar();
+    sidebarTouchStart=null;
+  },{passive:true});
 
   $("clearBtn").onclick=()=>{
     const c=current();
@@ -1829,7 +1856,7 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
     showToast("Current conversation cleared.");
   };
 
-  $("settingsBtn").onclick=()=>showPage("settings");
+  $("settingsBtn").onclick=()=>{showPage("settings");closeSidebar()};
 
   document.querySelectorAll("[data-theme-choice]").forEach(button=>{
     button.onclick=()=>{settings.theme=button.dataset.themeChoice;saveSettings()};
@@ -1924,11 +1951,13 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
 
   $("completionBtn").onclick=()=>{
     showPage("completion");
+    closeSidebar();
   };
 
   $("aboutBtn").onclick=()=>{
     showPage("about");
     showAboutTab("overview");
+    closeSidebar();
   };
 
   document.querySelectorAll("[data-back-chat]").forEach(b=>{
@@ -1985,9 +2014,7 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
   document.addEventListener("keydown",event=>{
     if(event.key==="Escape")$("sidebar").classList.remove("open");
   });
-  $("menuBtn").addEventListener("click",()=>{
-    $("menuBtn").setAttribute("aria-expanded",String($("sidebar").classList.contains("open")));
-  });
+
 
   // INITIALIZATION
 
