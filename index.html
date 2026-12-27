@@ -382,6 +382,18 @@ button:focus-visible,textarea:focus-visible,input:focus-visible{
 
 .composer textarea::placeholder{color:#758195}
 
+.composer-tools{display:flex;align-items:center;gap:9px;min-width:0}
+.attach-btn{width:35px;height:35px;flex:0 0 35px;border:1px solid #354153;border-radius:11px;background:#171e29;color:#dce7f7;font-size:24px;line-height:1;display:grid;place-items:center;transition:background .15s,border-color .15s}
+.attach-btn:hover{background:#202938;border-color:#52627a}
+.attach-btn:disabled{opacity:.35;cursor:not-allowed}
+.attachment-preview{display:flex;flex-wrap:wrap;gap:9px;padding:9px 4px 4px}
+.attachment-preview[hidden]{display:none}
+.attachment-card{position:relative;width:66px;height:66px;border:1px solid #354153;border-radius:10px;background:#0b0f16}
+.attachment-card img{width:100%;height:100%;object-fit:cover;border-radius:9px}
+.attachment-remove{position:absolute;right:-7px;top:-7px;width:22px;height:22px;border:1px solid #52627a;border-radius:50%;background:#202938;color:#fff;font-size:15px;line-height:1;display:grid;place-items:center}
+.message-images{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px}
+.message-images img{display:block;max-width:min(100%,260px);max-height:220px;object-fit:contain;border:1px solid var(--line);border-radius:10px;background:#0b0f16}
+
 .composer-foot{
   display:flex;
   align-items:center;
@@ -918,8 +930,13 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
     <div class="composer-area">
       <div class="composer">
         <textarea id="prompt" rows="1" placeholder="Message JJI AI..." aria-label="Message JJI AI"></textarea>
+        <div id="attachmentPreview" class="attachment-preview" hidden aria-label="Selected image attachments"></div>
+        <input id="imageInput" type="file" accept="image/*" multiple hidden>
         <div class="composer-foot">
-          <span class="hint">Enter to send · Shift + Enter for a new line</span>
+          <div class="composer-tools">
+            <button type="button" class="attach-btn" id="attachBtn" aria-label="Add image" title="Add image">+</button>
+            <span class="hint">Enter to send · Shift + Enter for a new line</span>
+          </div>
           <button class="send" id="sendBtn" aria-label="Send message" disabled>↑</button>
         </div>
       </div>
@@ -1103,6 +1120,8 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
   let chats = [];
   let activeId = null;
   let busy = false;
+  let selectedImages = [];
+  const MAX_ATTACHMENTS = 3;
 
   function normalizeChats(value){
     if(!Array.isArray(value)) return [];
@@ -1112,7 +1131,13 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
         id:c.id,
         title:typeof c.title === "string" ? c.title : "New chat",
         messages:Array.isArray(c.messages)
-          ? c.messages.filter(m => m && ["user","assistant"].includes(m.role) && typeof m.content === "string")
+          ? c.messages.filter(m => m && ["user","assistant"].includes(m.role) && typeof m.content === "string").map(m=>({
+              role:m.role,
+              content:m.content,
+              createdAt:Number.isFinite(m.createdAt)?m.createdAt:null,
+              error:!!m.error,
+              images:Array.isArray(m.images)?m.images.filter(src=>typeof src==="string"&&/^data:image\\/(?:jpeg|png|webp);base64,/i.test(src)&&src.length<=3600000).slice(0,MAX_ATTACHMENTS):[]
+            }))
           : [],
         updated:Number.isFinite(c.updated) ? c.updated : Date.now()
       }))
@@ -1161,7 +1186,13 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
     indexed.forEach(chat=>merged.set(chat.id,chat));
     local.forEach(chat=>{
       const previous=merged.get(chat.id);
-      if(!previous || chat.updated>=previous.updated) merged.set(chat.id,chat);
+      if(!previous || chat.updated>=previous.updated){
+        const withImages={...chat,messages:chat.messages.map(message=>{
+          const indexedMessage=previous?.messages?.find(item=>item.role===message.role&&item.createdAt===message.createdAt&&item.content===message.content);
+          return {...message,images:message.images?.length?message.images:(indexedMessage?.images||[])};
+        })};
+        merged.set(chat.id,withImages);
+      }
     });
     return Array.from(merged.values()).sort((a,b)=>b.updated-a.updated);
   }
@@ -1173,9 +1204,11 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
       messages:c.messages,
       updated:c.updated
     }));
+    // Keep image bytes in IndexedDB; localStorage is a small, text-only fallback.
+    const localSnapshot=snapshot.map(chat=>({...chat,messages:chat.messages.map(message=>({...message,images:[]}))}));
     // localStorage is written immediately so a reload cannot race an async DB write.
     try{
-      window.localStorage.setItem(STORAGE_KEY,JSON.stringify(snapshot));
+      window.localStorage.setItem(STORAGE_KEY,JSON.stringify(localSnapshot));
     }catch(error){
       console.warn("JJI AI localStorage save failed:",error);
     }
@@ -1351,7 +1384,7 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
     $("welcome").classList.toggle("empty-hidden",!!c.messages.length);
 
     c.messages.forEach(m=>{
-      appendMessage(m.role,m.content,m.error,m.createdAt);
+      appendMessage(m.role,m.content,m.error,m.createdAt,m.images);
     });
 
     if(settings.autoScroll!==false)area.scrollTop=area.scrollHeight;
@@ -1390,7 +1423,7 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
     }
   }
 
-  function appendMessage(role,content,error=false,createdAt=null){
+  function appendMessage(role,content,error=false,createdAt=null,images=[]){
     $("welcome").classList.add("empty-hidden");
 
     const wrap=document.createElement("div");
@@ -1405,6 +1438,20 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
     if(role==="assistant"&&!error)renderAssistantMarkdown(bubble,content);
     else bubble.textContent=content;
 
+    if(Array.isArray(images)&&images.length){
+      const imageStrip=document.createElement("div");
+      imageStrip.className="message-images";
+      images.slice(0,MAX_ATTACHMENTS).forEach(source=>{
+        if(typeof source!=="string"||!/^data:image\\/(?:jpeg|png|webp);base64,/i.test(source))return;
+        const image=document.createElement("img");
+        image.src=source;
+        image.alt="User attached image";
+        image.loading="lazy";
+        imageStrip.appendChild(image);
+      });
+      if(imageStrip.childElementCount)bubble.appendChild(imageStrip);
+    }
+
     wrap.append(avatar,bubble);
     if(settings.showTimestamps&&createdAt){
       const stamp=document.createElement("time");stamp.className="message-time";
@@ -1418,18 +1465,66 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
     return bubble;
   }
 
+  function renderAttachmentPreview(){
+    const preview=$("attachmentPreview");
+    preview.replaceChildren();
+    preview.hidden=selectedImages.length===0;
+    selectedImages.forEach((item,index)=>{
+      const card=document.createElement("div");card.className="attachment-card";
+      const image=document.createElement("img");image.src=item.dataUrl;image.alt=item.name||"Selected image";
+      const remove=document.createElement("button");remove.type="button";remove.className="attachment-remove";remove.textContent="×";remove.setAttribute("aria-label","Remove image");
+      remove.onclick=()=>{selectedImages.splice(index,1);renderAttachmentPreview();syncSendButton()};
+      card.append(image,remove);preview.appendChild(card);
+    });
+  }
+
+  function clearSelectedImages(){
+    selectedImages=[];
+    renderAttachmentPreview();
+    if($("imageInput"))$("imageInput").value="";
+    syncSendButton();
+  }
+
+  function compressImage(file){
+    return new Promise((resolve,reject)=>{
+      if(!file||!/^image\\/(jpeg|png|webp|gif)$/i.test(file.type||"")){reject(new Error("Please choose a JPEG, PNG, WebP or GIF image."));return;}
+      const objectUrl=URL.createObjectURL(file);
+      const image=new Image();
+      image.onload=()=>{
+        URL.revokeObjectURL(objectUrl);
+        const maxSide=2048;
+        const scale=Math.min(1,maxSide/Math.max(image.naturalWidth,image.naturalHeight));
+        const width=Math.max(1,Math.round(image.naturalWidth*scale));
+        const height=Math.max(1,Math.round(image.naturalHeight*scale));
+        const canvas=document.createElement("canvas");canvas.width=width;canvas.height=height;
+        const context=canvas.getContext("2d");
+        if(!context){reject(new Error("This browser could not process the image."));return;}
+        context.fillStyle="#ffffff";context.fillRect(0,0,width,height);
+        context.drawImage(image,0,0,width,height);
+        let dataUrl=canvas.toDataURL("image/jpeg",0.88);
+        if(dataUrl.length>3400000)dataUrl=canvas.toDataURL("image/jpeg",0.76);
+        if(dataUrl.length>3400000){reject(new Error("That image is too large after compression. Try a smaller image."));return;}
+        resolve({dataUrl,name:file.name||"image.jpg"});
+      };
+      image.onerror=()=>{URL.revokeObjectURL(objectUrl);reject(new Error("This image could not be opened on this device."));};
+      image.src=objectUrl;
+    });
+  }
+
   function syncSendButton(){
-    const hasText=!!$("prompt").value.trim();
+    const hasContent=!!$("prompt").value.trim()||selectedImages.length>0;
     const button=$("sendBtn");
-    button.disabled=busy;
-    button.classList.toggle("ready",hasText&&!busy);
+    button.disabled=busy||!hasContent;
+    button.classList.toggle("ready",hasContent&&!busy);
     button.classList.toggle("busy",busy);
-    button.setAttribute("aria-disabled",String(busy));
+    button.setAttribute("aria-disabled",String(busy||!hasContent));
   }
 
   function setBusy(v){
     busy=v;
     $("sendBtn").textContent=v?"…":"↑";
+    $("attachBtn").disabled=v;
+    $("imageInput").disabled=v;
     syncSendButton();
   }
 
@@ -1443,19 +1538,19 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
     save();
   }
 
-  async function send(text){
-    text=text.trim();
-
-    if(!text||busy)return;
+  async function send(text,attachments=selectedImages){
+    text=String(text||"").trim();
+    const images=(Array.isArray(attachments)?attachments:[]).map(item=>typeof item==="string"?item:item?.dataUrl).filter(src=>typeof src==="string"&&/^data:image\\/jpeg;base64,/i.test(src)).slice(0,MAX_ATTACHMENTS);
+    if(!text&&!images.length) return;
+    if(busy)return;
+    if(!text)text="Please analyze the attached image in the context of Jujutsu Infinite. Describe what is visible and clearly separate what you can identify from what is uncertain.";
 
     const c=current();
-
     c.messages=c.messages.slice(-MAX_HISTORY);
-
-    const userMessage={role:"user",content:text,createdAt:Date.now()};
+    const userMessage={role:"user",content:text,images,createdAt:Date.now()};
     c.messages.push(userMessage);
-    appendMessage("user",text,false,userMessage.createdAt);
-
+    appendMessage("user",text,false,userMessage.createdAt,images);
+    clearSelectedImages();
     $("prompt").value="";
     resize();
     setBusy(true);
@@ -1465,70 +1560,40 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
     const pending=appendMessage("assistant","Thinking…",false,assistantCreatedAt);
 
     try{
-
-      const history=c.messages.slice(-MAX_HISTORY).map(m=>({
-        role:m.role,
-        content:m.content
-      }));
+      const recent=c.messages.slice(-MAX_HISTORY);
+      let imageSlots=3;
+      const history=recent.slice().reverse().map(message=>{
+        const item={role:message.role,content:message.content};
+        if(Array.isArray(message.images)&&message.images.length&&imageSlots>0){
+          const keep=Math.min(imageSlots,message.images.length);
+          if(keep>0)item.images=message.images.slice(-keep);
+          imageSlots-=keep;
+        }
+        return item;
+      }).reverse();
 
       const response=await fetch(API_URL,{
         method:"POST",
         headers:{"Content-Type":"application/json"},
-        body:JSON.stringify({
-          conversationId:c.id,
-          messages:history
-        })
+        body:JSON.stringify({conversationId:c.id,messages:history})
       });
-
       const data=await response.json().catch(()=>({}));
-
       if(!response.ok){
-        const details=[
-          data.error,
-          data.details,
-          data.upstreamStatus ? "Upstream HTTP "+data.upstreamStatus : null
-        ].filter(Boolean).join(" — ");
-        throw new Error(details || "Backend returned HTTP "+response.status);
+        const details=[data.error,data.details,data.upstreamStatus?"Upstream HTTP "+data.upstreamStatus:null].filter(Boolean).join(" — ");
+        throw new Error(details||"Backend returned HTTP "+response.status);
       }
-
-      const answer=
-        data.reply||
-        data.response||
-        data.message||
-        data.choices?.[0]?.message?.content;
-
-      if(typeof answer!=="string"||!answer.trim()){
-        throw new Error("The backend response did not contain a reply.");
-      }
-
+      const answer=data.reply||data.response||data.message||data.choices?.[0]?.message?.content;
+      if(typeof answer!=="string"||!answer.trim())throw new Error("The backend response did not contain a reply.");
       renderAssistantMarkdown(pending,answer);
-
-      c.messages.push({
-        role:"assistant",
-        content:answer,
-        createdAt:assistantCreatedAt
-      });
-
+      c.messages.push({role:"assistant",content:answer,createdAt:assistantCreatedAt});
       c.messages=c.messages.slice(-MAX_HISTORY);
       save();
-
     }catch(err){
-
-      pending.textContent=
-        "I couldn't get a response from JJI AI. Please try again in a moment. ("+err.message+")";
-
+      pending.textContent="I couldn't get a response from JJI AI. Please try again in a moment. ("+err.message+")";
       pending.parentElement.classList.add("error");
-
-      c.messages.push({
-        role:"assistant",
-        content:pending.textContent,
-        error:true,
-        createdAt:assistantCreatedAt
-      });
-
+      c.messages.push({role:"assistant",content:pending.textContent,error:true,createdAt:assistantCreatedAt});
       c.messages=c.messages.slice(-MAX_HISTORY);
       save();
-
     }finally{
       setBusy(false);
       $("prompt").focus();
@@ -1719,6 +1784,7 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
   // EVENT LISTENERS
 
   $("newChat").onclick=()=>{
+    clearSelectedImages();
     activeId=createChat();
     render();
     showPage("chat");
@@ -1727,6 +1793,17 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
   };
 
   $("sendBtn").onclick=()=>send($("prompt").value);
+  $("attachBtn").onclick=()=>{if(!busy)$("imageInput").click()};
+  $("imageInput").onchange=async event=>{
+    const files=Array.from(event.target.files||[]);
+    for(const file of files){
+      if(selectedImages.length>=MAX_ATTACHMENTS){showToast("You can attach up to 3 images per message.","error");break;}
+      try{selectedImages.push(await compressImage(file));renderAttachmentPreview();}
+      catch(error){showToast(error.message||"Could not add that image.","error");}
+    }
+    event.target.value="";
+    syncSendButton();
+  };
 
   $("prompt").addEventListener("input",resize);
 
