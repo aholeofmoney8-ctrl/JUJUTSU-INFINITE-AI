@@ -1,0 +1,6 @@
+Jujutsu Infinite — Curse Market
+Source: Public Jujutsu Infinite Trello board.
+
+The Curse Market NPC is located at Jujutsu High in Zen Forest. The NPC cycles through eight different trade deals. The market refreshes its deal every three hours in real time.
+
+The specific deal contents are not listed here; check the in-game NPC for the current offer.
