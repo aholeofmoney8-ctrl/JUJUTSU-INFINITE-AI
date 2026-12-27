@@ -726,7 +726,10 @@ body[data-theme="light"] .setting-row{border-color:#e4e9f0}
     box-shadow:20px 0 60px #0008;
   }
 
-  .sidebar.open{transform:translateX(0)}
+  .sidebar{visibility:hidden;pointer-events:none;transition:transform .22s ease,visibility 0s linear .22s}
+  .sidebar.open{transform:translateX(0);visibility:visible;pointer-events:auto;transition:transform .22s ease,visibility 0s}
+  .sidebar-backdrop{position:fixed;inset:0;z-index:9;background:rgba(0,0,0,.58);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .22s ease,visibility 0s linear .22s}
+  .sidebar-backdrop.visible{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .22s ease,visibility 0s}
   .brand{display:flex;align-items:center;justify-content:space-between}
   .sidebar-close{display:grid;place-items:center;flex:0 0 38px;width:38px;height:38px;border:1px solid rgba(185,154,232,.24);border-radius:11px;background:rgba(185,154,232,.09);color:#e8dcf7;font-size:27px;line-height:1}
   .sidebar-close:active{background:rgba(185,154,232,.2)}
@@ -889,6 +892,7 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
       <button class="nav-btn" id="aboutBtn">ⓘ <span>About JJI AI</span></button>
     </div>
   </aside>
+  <div class="sidebar-backdrop" id="sidebarBackdrop" aria-hidden="true"></div>
 
   <main class="main">
     <div id="actionToast" class="action-toast" role="status" aria-live="polite"></div>
@@ -1818,16 +1822,27 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
     }
   });
 
+  function openSidebar(){
+    $("sidebar").classList.add("open");
+    $("sidebarBackdrop").classList.add("visible");
+    $("menuBtn").setAttribute("aria-expanded","true");
+  }
   function closeSidebar(){
     $("sidebar").classList.remove("open");
+    $("sidebarBackdrop").classList.remove("visible");
     $("menuBtn").setAttribute("aria-expanded","false");
   }
 
   $("menuBtn").onclick=()=>{
-    const isOpen=$("sidebar").classList.toggle("open");
-    $("menuBtn").setAttribute("aria-expanded",String(isOpen));
+    if($("sidebar").classList.contains("open"))closeSidebar();
+    else openSidebar();
   };
   $("closeSidebarBtn").onclick=closeSidebar;
+  $("sidebarBackdrop").onclick=closeSidebar;
+  document.addEventListener("pointerdown",event=>{
+    if(!$("sidebar").classList.contains("open"))return;
+    if(!$("sidebar").contains(event.target)&&!$("menuBtn").contains(event.target))closeSidebar();
+  });
 
   // A deliberate horizontal swipe closes the mobile history drawer.
   let sidebarTouchStart=null;
