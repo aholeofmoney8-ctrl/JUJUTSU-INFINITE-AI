@@ -1,0 +1,23 @@
+Source: Jujutsu Infinite Trello — Customization and Gamepasses cards
+Source URL: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+INNATE SPINS
+
+- The Innates section of the Customization menu is where players roll for Innate Techniques.
+- Pressing Spin rolls the selected innate slot and grants a random Innate Technique.
+- The current odds for each Innate Technique are displayed in the game's own UI. The Trello card does not provide a complete numerical odds table, so do not invent percentages.
+- Special Grade pity: after 749 spins without obtaining a Special Grade Innate, the 750th spin is guaranteed to give a Special Grade Innate.
+- Obtaining a Special Grade Innate before or on the pity spin resets the pity meter.
+- Each innate slot is rolled separately; the Spin action applies to the selected slot.
+
+RELATED FEATURES
+
+- Innate Bag: allows previously spun Innate Techniques to be equipped. The Trello lists this as an Innate Bag gamepass feature. Techniques spun before the gamepass is owned become accessible after purchase, and mastery progress is retained across techniques.
+- Skip Spins: the Trello lists this gamepass as skipping the spin animation. It also describes an auto-spin option that can stop when a selected rarity threshold is reached.
+- The Trello card lists the Skip Spins gamepass at 149 Robux and the Innate Bag gamepass at 799 Robux at the time the card was written. These listed prices may be outdated; check the current in-game UI.
+
+ACCURACY NOTES
+
+- These are fictional, in-game Jujutsu Infinite progression mechanics, not real-world gambling.
+- Do not claim exact innate percentages unless they are supplied by a current, reliable in-game odds display.
+- Trello details can become outdated. Use the current in-game UI for live odds, costs, and feature behavior.
