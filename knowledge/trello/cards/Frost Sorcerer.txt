@@ -1,0 +1,7 @@
+Jujutsu Infinite — Frost Sorcerer
+Source: Public Jujutsu Infinite Trello board.
+
+The Frost Sorcerer NPC is near Yuki Fortress in Zen Forest, standing in front of a building.
+
+The NPC starts a questline that unlocks Fuga for the Demon Vessel innate technique.
+Requirement: Demon Vessel must be equipped to accept the questline.
