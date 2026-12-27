@@ -1,0 +1,40 @@
+JUJUTSU INFINITE — WORLD LAYOUT & ACTIVITY DIRECTORY
+Source: public Jujutsu Infinite Trello board. Original factual summary; verify against current game because updates can change locations and availability.
+
+REALM ONE: ZEN FOREST
+Jujutsu High is the central hub. The board associates it with the Merger, Sorcerer Killer, Cash Market, Curse Market, Black Market, Awakening Storage, Sandbox, Funny Guy, Retry Max/Domain, Advanced Focus Trainer, crafting, Exchange Event, Calamity activity, Trade Hub, AFK Mode, Investigations, Boss activities, PvP modes and access to Realm Two.
+Yuki Fortress is associated with the Frost Sorcerer and the Fuga V2 quest.
+Calamity Rift is associated with Milestones and The Calamity.
+Progression towns listed by the board:
+- Shijo Town
+- Umi Village
+- Numa Temple
+- Kura Camp
+- Yuki Fortress
+These towns contain Clan Head access, Missions, Daily Quests and One Time Quests. Yuki Fortress additionally lists the Fuga V2 quest.
+World boss locations listed for Realm One:
+- Shijo Town: Mantis Curse
+- Umi Village: Monk of the Lake
+- Numa Temple: Egg Jaw
+
+REALM TWO
+The board identifies Star Chamber and Tomb of the Stars as NPC hubs. Star Chamber lists Star, Cash Market and Curse Market. Tomb of the Stars lists Sorcerer Killer, Funny Guy, Awakening Storage and Sandbox.
+Tomb of the Stars is the main activity hub in the Realm Two directory and is associated with Trade Hub, Exchange Event, Crafting, AFK Mode, Bosses, Investigations, PvP modes and travel back to Realm One.
+Progression areas:
+- Tokyo Colony One: Missions, Daily Quests and One Time Quests.
+- Sendai Colony: Missions, Daily Quests, One Time Quests and Merger access.
+World boss locations listed for Realm Two:
+- Tokyo Colony One: Contract Sorcerer.
+- Sendai Colony: Roach Curse.
+
+ACTIVITY DIRECTORY
+- Missions: available in progression areas and used for character progression, mastery, currency, experience and drops. Grade progression is handled through Clan Head after completing the relevant quest requirements.
+- Investigations: launched from the investigation portal at Jujutsu High; the board describes parties of up to four and map-specific rewards/keys. Realm Two has investigation-specific objectives and rewards.
+- Boss raids: launched through the raid teleporter; can be played solo or with a group of up to five. Difficulty affects reward drop rates.
+- Crafting: the crafting station is at spawn. Investigation keys and boss-specific drops are used for their corresponding craftable rewards.
+- Trade Hub: trading takes place in the dedicated Trade Hub. The board lists a daily trade cap, a trade cooldown, and a level requirement for certain rare/unique categories; check the current in-game UI for exact current restrictions.
+- AFK Mode: accessed through the wooden door at spawn or by being idle in the main world for an extended period. The board describes AFK rewards that can be redeemed after returning to the main game.
+- PvP: includes private duels, ranked 1v1/2v2 and the team-based Exchange Event. Exchange Event activities include Showdown, Exorcism, Deathmatch, Capture and Hardpoint.
+
+DATA NOTES
+This file is a location and activity index, not a replacement for the individual NPC, boss, event, technique, or reward cards. Names and placements reflect the Trello board snapshot and may become outdated. Where a specific NPC service or reward is needed, consult that NPC's dedicated knowledge file.
