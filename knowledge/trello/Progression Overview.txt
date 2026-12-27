@@ -1,0 +1,33 @@
+Source: Jujutsu Infinite Trello — Story, Missions, Investigations, and Boss Raids sections
+Source URL: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+
+Progression Overview
+
+Story progression
+- The main story questline begins by speaking to the Clan Head NPC inside the dojo at Jujutsu High.
+- The Trello describes the story as involving the player, the Merger, and rifts appearing throughout the world.
+- The board intentionally does not provide detailed story spoilers.
+
+Missions
+- Missions are a primary way to gain character EXP, money, innate technique mastery, and item drops.
+- Start a mission by entering the green aura in front of a mission board.
+- Missions have grade requirements ranging from Non-Sorcerer through Special Grade.
+- To advance to a higher grade, speak to the Clan Head at the relevant progression points.
+- The board notes that all quests in the player's current level range must be completed before their grade can be increased.
+- Mission Essence is used to increase sorcerer grade.
+
+Investigations
+- Investigations are available from the yellow portal at Jujutsu High and support parties of up to four players.
+- Each investigation has its own chest rewards, which are shown on its preparation screen.
+- Higher difficulty increases the drop rates for investigation rewards.
+- Completing investigation tasks grants keys associated with the selected map. These keys can be used to craft investigation-specific rewards.
+
+Boss Raids
+- Boss Raids can be started from the raid teleporter by selecting a boss and difficulty, then creating a lobby or starting solo.
+- The board says raids can be completed solo or with a group of up to five players.
+- Completing a raid grants boss chests and Mission Essence.
+- Higher raid difficulty increases the drop rates for raid rewards.
+
+Source note
+- This file summarizes only progression information visible in the public Trello board's main information sections. Individual linked card pages may contain additional details.
+- Game requirements, rewards, and locations can change as the game is updated.
