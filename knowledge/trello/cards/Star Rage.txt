@@ -1,0 +1,10 @@
+Jujutsu Infinite — Star Rage
+Source: Public Trello card: https://trello.com/c/nn7ZObO3/302-star-rage
+
+Star Rage has a Mass Meter passive and is accompanied by the shikigami Garuda.
+- The Mass Meter fills through use of the Star Rage moveset.
+- Some versions of its abilities change when the meter is full.
+- Domain Expansion: Celestial Opera applies a Gravity status effect, fills the Mass Meter for the domain's duration, reduces cooldowns, and improves the user's overall damage and defense.
+- Maximum Technique: Total Collapse requires three Black Flash tokens.
+
+The source card contains individual move descriptions and animations; this summary keeps the information at a high-level game-mechanics level.
