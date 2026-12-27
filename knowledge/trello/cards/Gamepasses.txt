@@ -1,0 +1,13 @@
+Jujutsu Infinite — Gamepasses
+Source: Public Jujutsu Infinite Trello board.
+
+Gamepasses can be purchased through the Roblox game Store page or the in-game shop. The game also allows players to gift gamepasses through the in-game shop.
+
+Gamepasses documented on the Trello card:
+- Innate Slots 3 and 4: each costs 399 Robux. Together they increase the number of equipped innate-technique slots to four.
+- Heavenly Restriction: listed at 1,699 Robux. It is an alternate moveset that disables innate techniques. The Mysterious Phantom NPC, found near starter areas on each map, is used to enable or disable it.
+- Extra Emote Slots: listed at 149 Robux; increases the emote wheel capacity from four to eight. Press B to open the emote wheel.
+- Item Notifier: listed at 2,699 Robux; notifies the player when an item spawns and identifies the relevant realm area if the player is elsewhere.
+- Innate Bag: listed at 799 Robux; allows the player to equip previously acquired innate techniques and retains their mastery progress.
+
+Prices and availability are copied from the Trello card and may change. Random-spin-related gamepass functionality is intentionally omitted.
