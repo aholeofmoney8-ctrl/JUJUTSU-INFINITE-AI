@@ -866,6 +866,10 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
   .messages{padding-top:22px;padding-bottom:24px}
   .composer{border-radius:17px}
   .chat-delete{opacity:1}
+  /* Keep the close button in the header row, never positioned outside the drawer. */
+  .brand{position:relative;display:flex;align-items:center;justify-content:flex-start;gap:11px;padding-right:0}
+  .brand>div:nth-child(2){min-width:0;flex:1}
+  .sidebar-close{position:static!important;inset:auto!important;z-index:31;display:grid!important;place-items:center;flex:0 0 40px;width:40px;height:40px;min-width:40px;min-height:40px;margin-left:auto;padding:0;border:1px solid rgba(185,154,232,.5);border-radius:11px;background:#252033;color:#fff;font-size:30px;font-weight:700;line-height:1;opacity:1;visibility:visible;pointer-events:auto}
 }
 
 </style>
