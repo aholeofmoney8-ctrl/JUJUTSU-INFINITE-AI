@@ -1,0 +1,11 @@
+Jujutsu Infinite — Customization
+Source: Public Jujutsu Infinite Trello board.
+
+The Customization menu covers equipped innate techniques, the Innate Bag feature, and cursed-energy color cosmetics.
+
+Cosmetics:
+- Cursed-energy color can be changed through the Cosmetics section.
+- The Trello card states that changing the color costs 49 Robux.
+- The card lists 14 cursed-energy colors.
+
+The menu also contains innate-technique and Innate Bag sections. This reference intentionally does not document random-spin or roll mechanics.
