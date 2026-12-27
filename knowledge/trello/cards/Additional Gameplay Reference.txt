@@ -1,6 +1,6 @@
 JUJUTSU INFINITE — ADDITIONAL TRELLO GAMEPLAY REFERENCE
 Source: public Jujutsu Infinite Trello board, checked 27 December 2026.
-Purpose: consolidated non-weapon gameplay reference for JJI AI. This file supplements the existing cards in knowledge/trello/cards/. It deliberately does not duplicate the separate Weapons.txt file or add cursed-tool/weapon details. Trello values and availability can change; prefer current in-game UI when there is a conflict.
+Purpose: consolidated non-weapon gameplay reference supplementing existing files in knowledge/trello/cards/. Trello values and availability can change; prefer current in-game UI when there is a conflict.
 
 ============================================================
 1. INNATE TECHNIQUE AND AWAKENING NOTES
@@ -21,7 +21,7 @@ TECHNIQUES AND MECHANICS VERIFIED IN THE BOARD
 - Ancient Construction: its Domain Expansion, Threefold Affliction, improves flight speed, increases the number of Metal Dash uses, changes Metal Rain's number of summons, and increases the available uses of True Sphere. Insect Armor enables flight; double-jump activates it, while certain actions or interruptions end flight.
 - Volcano: its Domain Expansion is Coffin of the Iron Mountain. The Domain changes several moves, increases damage and defense, and applies its domain-specific burn effect. The board notes that Heavenly Restriction users are unaffected by this Domain's burn effect.
 - Puppet: includes a clone mechanic. Form Clones summons two helper NPCs whose damage is not affected by the player's stats; Clone Swap exchanges the player's position with a clone.
-- Projection: has a move called Framebreak Combo with a Domain variant. The Domain variant is described as a 24-FPS themed attack and applies the Fragile status effect.
+- Projection: has a move called Framebreak Combo with a Domain variant. The Domain variant is a 24-FPS themed attack and applies the Fragile status effect.
 - Plant Manipulation: includes area-control moves. Hex Seeds increases the target's move cooldowns; Nature's Embrace creates a destructible branch cage; Field of Tranquility stuns targets in its area; its Domain applies Curse Rose, increasing cooldowns by 50%.
 - Cryokinesis: includes Sub-Zero Gliding for movement and Ice Age as a large-radius ice attack. Its Maximum Technique, Frost Calm, temporarily freezes targets and applies a frostbite damage-over-time effect.
 - Ratio Technique: 7:3 Strike applies a short debuff that reduces defense by 50% against Ratio Technique moves. Unwavering Output deals substantially more damage when used after 7:3 Strike.
@@ -31,7 +31,6 @@ TECHNIQUE MASTERY TITLES LISTED BY TRELLO
 Heart of Fire — Blazing Courage
 Volcano Head — Volcano
 The Ultimate Being — Soul Manipulation
-The Witch — Tool Manipulation
 The Exception — Boogie Woogie
 King of Curses — Demon Vessel
 Shadow Ninja — Cloning Technique
@@ -76,7 +75,6 @@ AWAKENINGS
 - Using another Purified Cursed Hand rerolls the Awakening; the previous one can be stored with the Awakening Storage NPC.
 - Awakening Storage lets the player equip a stored Awakening for an in-game currency cost.
 - The NPC menu can equip the Awakening's abilities, passives, and cosmetics.
-- The Steel Arms Awakening is listed as a 20% chance from using a Purified Cursed Hand and grants an additional 5% M1 damage increase for Cursed Tools. This is a game statistic, not real-world guidance.
 
 ============================================================
 3. NPC DIRECTORY — ADDITIONAL DETAILS
@@ -86,7 +84,7 @@ CLAN HEAD
 - Appears at multiple locations in Zen Forest.
 - Guides the main storyline and handles Sorcerer Grade promotions.
 - Grade promotion is unavailable until the required storyline quests are complete.
-- The board lists grade rewards: Grade 4 clothing; Grade 3 reward listed as Slaughter Demon; Grade 2 Heian Era Pants; Grade 1 Heian Era Robe; Special Grade clothing. The Grade 3 reward is a cursed tool and is intentionally not detailed in this file.
+- The board lists grade rewards: Grade 4 clothing; Grade 2 Heian Era Pants; Grade 1 Heian Era Robe; Special Grade clothing.
 
 MERGER
 - Located in the dojo at Jujutsu High.
@@ -228,7 +226,6 @@ MAXIMUM SCROLL
 - World bosses spawn on a server-hour cycle according to the Trello. Their drops include boss-specific materials and rewards.
 - The board lists Mantis Curse at Shijo Town, Monk of the Lake at Umi Village, and Egg Jaw at Numa Temple in Zen Forest.
 - Realm 2 world bosses listed include Contract Sorcerer at Tokyo Colony One and Roach Curse at Sendai Colony.
-- Boss drop tables contain some cursed tools and weapons; those are not reproduced here.
 
 ============================================================
 6. EQUIPMENT AND BUILD NOTES
@@ -241,7 +238,6 @@ MAXIMUM SCROLL
 - Some equipment is event-exclusive or battlepass-exclusive. The board's old event availability notes should not be treated as proof that an item is currently obtainable.
 - Binding Vows occupy ring slots. The board says up to two can be equipped simultaneously. Each vow applies stats or an effect, and some vows change how a move behaves.
 - Example: Vow of Impact is listed as a Strength-focused vow that makes guardbreaks deal full damage.
-- Example: Vow of Granite Disc changes the behavior of Cursed Output: Granite Ambush. This is a move modifier; no weapon details are included here.
 
 ============================================================
 7. DATA QUALITY NOTES FOR JJI AI
@@ -253,4 +249,4 @@ MAXIMUM SCROLL
 - Distinguish PVE-only bonuses from PVP bonuses.
 - Distinguish a gamepass feature from a normal gameplay unlock.
 - Distinguish an in-game currency or reward track from real-money gambling. The ranked PVP "Casino" wording refers to an in-game battlepass/reward system; it is not a real-money casino.
-- The existing files in knowledge/trello/cards/ remain the detailed references for cards already imported, including Weapons.txt. This addendum is supplementary and avoids duplicating those files.
+- This file is supplementary and avoids duplicating the existing detailed cards in knowledge/trello/cards/.
