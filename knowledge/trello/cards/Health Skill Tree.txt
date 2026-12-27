@@ -1,0 +1,22 @@
+Jujutsu Infinite — Health Skill Tree
+Source: Public Jujutsu Infinite Trello board.
+
+The Health skill tree focuses on survivability and healing. Investing in it unlocks Reverse Cursed Technique, at the cost of skill points.
+
+Some nodes have up to three upgrade levels. Their values are shown as three successive upgrade amounts in-game.
+
+Documented unlock and passive nodes:
+- Health Awaken: unlocks the Health tree and allows parries with precisely timed blocks.
+- Health Increase nodes: four separate upgrades that increase HP.
+- Parry Focus nodes: grant focus-meter progress when a parry succeeds.
+- Vampiric Parry nodes: restore a portion of HP after a parry.
+- Status Resistance: reduces the duration of status effects applied by others.
+- Death's Door: improves healing when HP is below the listed threshold.
+- Heal Support: allows Reverse Cursed Technique to heal a nearby party member.
+- Perfect Benediction: a successful focus action can grant damage and defense buffs to the user and healed allies; requires Advanced Focus Trainer training.
+- RCT Wave: a successful Reverse Cursed Technique focus can emit a healing wave for nearby allies; requires Advanced Focus Trainer training.
+
+Equippable skill:
+- Slow Reverse Cursed Technique: uses the focus meter to restore the user's HP. The board lists healing efficiency between 8% and 14%.
+
+The source card contains additional upgrade values; check the current in-game skill descriptions for exact values.
