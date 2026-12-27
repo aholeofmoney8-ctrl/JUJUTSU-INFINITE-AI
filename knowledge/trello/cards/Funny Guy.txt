@@ -1,0 +1,9 @@
+Jujutsu Infinite — Funny Guy
+Source: Public Jujutsu Infinite Trello board.
+
+The Funny Guy NPC is located at Jujutsu High.
+- Sells emotes for $10,000 each.
+- Hold B to open the emote wheel; emotes can be equipped and selected from the wheel.
+- The NPC also has a daily joke interaction.
+
+The board notes that this NPC was previously named The Comedian.
