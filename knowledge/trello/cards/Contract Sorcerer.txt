@@ -1,0 +1,9 @@
+Jujutsu Infinite — Contract Sorcerer
+Source: Public Jujutsu Infinite Trello board.
+
+The Contract Sorcerer is a Realm Two world boss found in Tokyo Colony One.
+- World bosses spawn once per server hour.
+- The Trello card describes the boss as awarding five world-boss chests.
+- The card also describes a guaranteed crafting-material reward used for its associated crafting recipes.
+
+This reference intentionally excludes the boss's randomized reward catalogue and any weapon-related drop details.
