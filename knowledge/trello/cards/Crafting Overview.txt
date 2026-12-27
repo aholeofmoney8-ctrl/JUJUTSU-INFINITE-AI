@@ -1,0 +1,11 @@
+JUJUTSU INFINITE — CRAFTING OVERVIEW
+Source: Public Jujutsu Infinite Trello board.
+This overview is limited to general crafting-system information and non-weapon progression.
+
+The crafting station is located at the spawn area. Its menu is divided into tabs, with different categories of craftable items associated with different mission modes.
+
+Crafting generally requires materials obtained through eligible Investigation Missions or Boss Raids. Investigation-related crafting uses mission keys/materials, while raid-related crafting uses materials associated with the relevant raid.
+
+Crafting provides an alternate route to eligible equipment and other items when direct mission rewards have not been obtained. It is a progression-system alternative, not a guarantee of a particular drop.
+
+This file intentionally does not catalogue weapons, cursed tools, or their recipes.
