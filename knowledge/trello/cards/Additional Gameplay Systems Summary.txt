@@ -1,0 +1,22 @@
+# Trello Mechanics Addendum
+
+This file records an original, concise summary of additional gameplay systems documented on the public Jujutsu Infinite Trello board. Treat exact values and availability as subject to change; verify against the live game when possible.
+
+## Player interface and progression
+The in-game menu provides access to settings, inventory, skills, stats, quests, and map travel. Inventory supports filtering and selling items. The stats interface contains skill trees and passive upgrades. Parties support up to four players; party members receive a share of experience earned by other members.
+
+## Missions and investigations
+Missions are a core source of experience, money, mastery progress, drops, and grade-up materials. The documented mission categories include exorcism, point capture, defeating individual or groups of curse users, and challenging stronger unregistered spirits. Grade advancement is tied to story progression and completing the required quests.
+
+Investigations are repeatable team activities for up to four players. They contain multiple objectives and boss encounters, award investigation chests, and provide map-specific keys. Those keys provide an alternate crafting path for investigation rewards. Higher difficulty improves reward chances.
+
+## Bosses and crafting
+Boss raids can be attempted solo or with a group. Higher difficulty improves the chance of receiving specialized raid rewards. The crafting station at spawn exchanges activity-specific keys or boss drops for corresponding rewards.
+
+## Combat systems
+Domain Expansion is available only to selected innate techniques. Full domains require a Domain Shard and the relevant skill unlock. Most domains use a meter charged through combat. Black Flash and Chanting require their respective skill-tree unlocks and a charged focus meter; compatible moves are indicated in the moveset.
+
+## Events and modes
+Limited-time events introduce themed activities, currencies, bosses, and rewards. Ranked PvP includes 1v1 and 2v2, with match progression and a reward track. Casual duels can be initiated through the in-game chat command.
+
+Source: public Jujutsu Infinite Trello board. This is a factual summary, not a verbatim card export.
