@@ -1,0 +1,141 @@
+Source: Jujutsu Infinite public Trello board — consolidated systems addendum
+Source: https://trello.com/b/mV6sSwXY/jujutsu-infinite
+Purpose: Supplement existing files in knowledge/trello/ and knowledge/trello/cards/ without duplicating their full contents.
+
+IMPORTANT SOURCE NOTE
+- This is a factual summary of the Trello board, not a guarantee that every value is current.
+- Where the live game UI differs, prefer the live game UI.
+- This file covers game systems and progression. It does not reproduce real-world weapon instructions or detailed weapon-use content.
+
+MENU, SETTINGS, AND GENERAL UI
+- The in-game menu tabs are displayed at the bottom-left, above the health bar.
+- Shop: used for gamepasses, developer products such as in-game cash or XP/Mastery boosts, and entering codes.
+- Settings include audio, debug, gameplay, graphics, miscellaneous, and social options.
+- Audio includes a music toggle.
+- Debug options include hitbox and UI debugging. The Trello says Debug UI functions such as cooldown controls and full-HP options work only in Sandbox.
+- Gameplay options listed include Auto Buff, Instant Teleport, Manual Focus, Manual Vent, PVP Enabled, Show Max Item Warning, Skip Calamity Intro, and Skip Chest Animation.
+- Graphics options listed include Awakening Cosmetics, Camera Shake, Disable Color Flashes, Disable Damage Effects, Innate Cosmetics, Low GFX, Show Controls, UI Movement, and Vignette.
+- Miscellaneous options include Manual Focus Mobile, Manual Vent Mobile, and Mobile Controls.
+- Social settings can toggle quest, duel, party, and trade invitations.
+- Some setting descriptions on the Trello are marked unknown; do not invent their behavior.
+
+PARTIES, INVENTORY, SKILLS, STATS, QUESTS, AND MAP
+- Parties allow shared XP progression. The Trello states that a party member receives 20% of the XP earned by another party member for enemies that member defeats. Maximum party size listed: four.
+- Inventory is used to equip owned armor and other obtained equipment, filter items, and sell items through Sell Mode.
+- Skills menu equips abilities unlocked through skill trees.
+- Stats menu contains skill trees for purchasing skills and passive abilities.
+- Quests menu shows acquired quests and provides access to Dailies; players can teleport directly to daily quests.
+- Map menu allows teleporting to zones. The Trello lists J as the keyboard shortcut for the map.
+- The menu's Shop is also where players enter game codes.
+
+CHAT COMMANDS
+- /tutorial — replay the tutorial.
+- /duel [Username] — send a private 1v1 duel request.
+- /trade [Username] — send a trade request.
+- /buff — automatically apply applicable buffs from gourds and vials.
+- /sandbox — teleport to the Sandbox server.
+- /invite [Username] — invite a player to ranked 2v2.
+- /luck — consume applicable luck-related items once.
+- /yaki — consume Takoyaki and Dorayaki.
+- Commands and availability may change with updates.
+
+PROGRESSION AND MISSIONS
+- Missions are a primary source of player level progress, Innate Technique mastery, money, EXP, item drops, and mission essence.
+- Start a mission by entering the green aura in front of a mission board.
+- Missions have grade requirements from Non-Sorcerer through Special Grade.
+- Grade advancement is handled by the Clan Head at progression points. The Trello says all quests in the current level range must be completed before grade advancement.
+- The Trello lists five mission types: Exorcise, Capture, Kill Curse User, Kill A Band, and Exorcise Unregistered Spirit.
+- Completing, failing, or cancelling an active mission removes it from the mission board and counts as a failed mission.
+- Mission sets have different special drops. The Trello says mission rewards include chests, money, EXP, and essence used for sorcerer grade progression.
+
+INVESTIGATIONS
+- Investigations are repeatable map-based missions available through the yellow portal at Jujutsu High.
+- Up to four players can participate.
+- Each investigation has its own chest rewards, visible in the preparation screen.
+- Higher difficulty increases drop rates.
+- Completing investigation tasks grants keys for that map. The keys act as a pity/crafting route for investigation-specific drops.
+- Realm One investigation task sequences can include collecting cursed objects or eliminating marked enemies, a miniboss, then either rescuing civilians or eliminating curse users, followed by a final encounter.
+- The Trello describes the final Realm One outcome as either two unregistered-spirit minibosses on Medium and lower difficulties, or the Finger Bearer.
+- Realm Two investigations have their own objectives and keys. The Trello names Clan Massacre and Sky Stadium investigations.
+
+BOSS RAIDS
+- Boss Raids are repeatable missions that reward specialized boss drops.
+- The Trello says a player can fight solo or with up to four other players.
+- Higher raid difficulty increases the drop rate for available rewards.
+- To begin, use the raid teleporter, choose a boss and difficulty, then create a lobby or start solo.
+- Completing a raid grants boss chests and mission essence. Rewards are viewable in the boss raid menu.
+
+CRAFTING
+- The crafting station is located at spawn.
+- Crafting tabs separate items by mission mode/source.
+- Investigation-specific crafting requires keys from the relevant investigation.
+- Boss-raid crafting requires items from the relevant boss raid.
+- The Trello notes that craftable rewards may also drop directly from their associated missions; crafting provides an alternate route when drops do not arrive.
+
+EVENTS
+- Events are limited-time holiday or special events that can introduce exclusive rewards and themed map changes.
+- Winter 2025: Santa boss and Candy Canes; Candy Canes were exchanged with the Black Market NPC.
+- Lunar New Year 2025: golden-aura enemies could drop Snake Talismans for the Black Market NPC.
+- Halloween 2025: Hallowed enemies could drop Candy for the Black Market NPC.
+- Winter 2026: Krampus boss, Frosty enemies, Frost Essence, and Winter Chests. The Trello states Krampus awarded 15 Frost Essence and 5 Winter Chests.
+- Lunar New Year 2026: Nian, the Lunar Curse; Lunar enemies dropped Horse Talismans, and the Nian boss had a stated 2x luck effect on its specific chests.
+- Halloween 2026: Undead Monarch; Hallowed enemies dropped Ghost Bones for the Black Market NPC.
+- Event dates and availability on the Trello are historical; do not imply an expired event is currently active.
+
+DOMAIN EXPANSION
+- The Trello lists these Innate Techniques as having Domain Expansion access: Infinity, Demon Vessel, Gambler Fever, Soul Manipulation, Ancient Construction, Star Rage, Curse Queen, Thunder God, Soul King, Volcano, Hydrokinesis, Judgeman, Plant Manipulation, and Projection.
+- Story progression unlocks an incomplete Domain Expansion, which the Trello describes as providing basic damage and defense buffs without a unique domain effect.
+- A Domain Shard is required to unlock a full Domain Expansion. The associated ability must also be purchased in the Skill Shop in the Skills menu and equipped to a keybind.
+- Most domains require a full 100% domain meter. The Trello says the meter fills by dealing or receiving damage.
+- Idle Death Gamble is noted as an exception to the usual domain-meter rule; consult the Gambler Fever entry for its in-game description.
+- Domain clashes occur when players activate domains near one another. The clash UI uses a timing bar; precision in timing M1 presses affects clash strength.
+
+BLACK FLASH AND CHANTING — SYSTEM SUMMARY
+- Black Flash requires the Focus Awaken node in the Focus skill tree.
+- Fill a focus bar by dealing damage; the Trello describes using the right-mouse input followed by the prompted heavy attack, or a compatible Black Flash-enabled move.
+- Compatible moves are highlighted in the moveset UI.
+- Successful Black Flashes grant Black Flash tokens. The Trello says these tokens are used for certain Maximum Techniques and are not required to perform Black Flash itself.
+- Further Focus skill-tree investment unlocks Black Flash-related buffs.
+- Chanting requires the Chanting node in the Technique skill tree.
+- Fill a focus bar, use the prompted input, then use a compatible move. Chantable moves are highlighted in the moveset UI.
+- Chanting amplifies compatible Innate Technique abilities; some abilities can be combined while in specified Maximum Technique modes.
+- Use current in-game prompts and compatibility highlights if controls have changed.
+
+PVP MODES
+- Casual PVP: /duel [PlayerName] starts a private duel from the main world.
+- Ranked PVP includes 1v1 and 2v2 matches. The Trello describes match wins as granting casino chips and rank progress.
+- The Trello's “Casino” option is described as the ranked battlepass: chips earned from ranked matches are spent to unlock battlepass rewards. This is an in-game progression/reward track, not a real-money casino.
+- Exchange Event is a team-based event with its own quests, reward tracks, and battlepass. The Trello lists free spins, cash, armor, binding vows, skill scrolls, and other in-game rewards.
+- Exchange Event modes listed: Showdown, Exorcism, Deathmatch, Capture, and Hardpoint.
+- Showdown assigns special boss roles to opposing teams; teammates support their boss and can earn a temporary team-boss damage buff by defeating an opponent.
+- Exorcism is a race between teams to defeat a boss; the mode also includes an invasion portal mechanic.
+- Deathmatch scores teams by player eliminations.
+- Capture awards points over time for holding map objectives.
+- Hardpoint awards points for holding a rotating objective.
+- PVP modes can award accessories and titles. Details can change between seasons.
+
+TRADING
+- Trading takes place in the Trade Hub.
+- The Trello lists /trade [USERNAME] and the menu as ways to send a trade request.
+- Listed restrictions: maximum 20 trades per day; five-minute trading cooldown; level 300+ required for unobtainable, unique, and Special Grade items; trading is restricted to the Trade Hub.
+- Treat these restrictions as Trello-sourced and verify against the current game UI.
+
+AFK MODE
+- AFK Mode is a separate realm where players can accumulate spins and earn chests to redeem after returning to the main game.
+- The Trello says players can enter through a wooden door at spawn, or may be moved there automatically after remaining AFK in the main world.
+- Do not recommend third-party automation tools; use the game's own AFK feature and current rules.
+
+REALMS AND PROGRESSION LOCATIONS
+- Realm One locations listed include Jujutsu High, Shijo Town, Umi Village, Numa Temple, Kura Camp, and Yuki Fortress.
+- Realm Two locations listed include Star Chamber, Tomb of the Stars, Tokyo Colony One, and Sendai Colony.
+- Jujutsu High progression/service access listed: Crafting, Exchange Event, The Calamity, Trade Hub, AFK Mode, Investigations, Bosses, PVP Modes, and Realm 2 access.
+- Shijo Town, Umi Village, Numa Temple, Kura Camp, and Yuki Fortress list Clan Head, Missions, Daily Quests, and One Time Quests. Yuki Fortress also lists the Fuga V2 Quest.
+- Realm Two's Star Chamber lists Star, Cash Market, and Curse Market NPCs. Tomb of the Stars lists Sorcerer Killer, Funny Guy, Awakening Storage, and Sandbox NPCs.
+- Realm Two progression access listed at Tomb of the Stars includes Trade Hub, Exchange Event, Crafting, AFK Mode, Bosses, Investigations, PVP Modes, and Realm One access.
+- Realm Two mission/quest locations listed: Tokyo Colony One and Sendai Colony; Sendai Colony also lists the Merger.
+- World-boss locations listed: Mantis Curse at Shijo Town, Monk of the Lake at Umi Village, Egg Jaw at Numa Temple, Contract Sorcerer at Tokyo Colony One, and Roach Curse at Sendai Colony.
+- NPC and location lists may change as new realms are added.
+
+SOURCE COVERAGE / DUPLICATION
+- Existing repository files already cover many of these subjects, including Controls, Menu, Customization, Gamepasses, Daily Login, Titles and Auras, Chat Commands, Story, Missions, Investigations, Boss Raids, Crafting Overview, Events, Domain Expansion Guide, Black Flash and Chanting, PVP Modes, Trading and Trade Hub, AFK Mode-related content, Realms and Locations, and NPC service cards.
+- This addendum is intended to collect cross-system details that may be missing from the shorter topic files. It does not claim that every individual Trello card or every Innate Technique move description has been imported.
