@@ -1,0 +1,15 @@
+Jujutsu Infinite — Titles & Auras
+Source: Public Jujutsu Infinite Trello board.
+
+Titles appear next to a player's name in chat. Some titles have an associated aura visible around the avatar when equipped.
+
+Title categories described by the Trello card:
+- Grade titles: earned by increasing sorcerer grade (Grade 4, Grade 3, Grade 2, Grade 1, Special Grade).
+- Unobtainable titles: legacy titles from testing or earlier milestones that can no longer be earned normally.
+- Event titles: tied to limited-time events or event participation.
+- Ranked PVP titles: tied to ranked progression.
+- Innate-technique mastery titles: earned by reaching the listed mastery milestone for a technique.
+
+Examples of event-title themes listed on the board include Winter, Lunar New Year, Halloween, anniversary, Exchange Event, and Realm 2. Ranked titles are associated with ranked tiers. The board credits 7A_NV for compiling the title-aura images.
+
+The Trello page contains long title-by-title lists and notes that some titles are unobtainable. Do not imply that a legacy title is currently earnable.
