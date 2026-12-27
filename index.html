@@ -94,6 +94,11 @@ button:focus-visible,textarea:focus-visible,input:focus-visible{
 .brand-name{font-weight:750;letter-spacing:.2px}
 .brand-sub{font-size:11px;color:var(--muted);margin-top:1px}
 
+/* Keep the close control pinned in the sidebar header on mobile Safari. */
+.sidebar{position:relative}
+.sidebar-close{position:absolute;top:max(12px,env(safe-area-inset-top));right:14px;z-index:30;display:grid;place-items:center;flex:0 0 40px;width:40px;height:40px;min-width:40px;min-height:40px;border:1px solid rgba(185,154,232,.5);border-radius:11px;background:#252033;color:#fff;font-size:30px;font-weight:700;line-height:1;opacity:1;visibility:visible;pointer-events:auto}
+.brand{padding-right:48px}
+
 .new-chat{
   border:1px solid #354153;
   background:#171e29;
