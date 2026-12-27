@@ -1,0 +1,6 @@
+Jujutsu Infinite — Cash Market
+Source: Public Jujutsu Infinite Trello board.
+
+The Cash Market NPC sells in-game consumables and boss-related chests in exchange for in-game currency. The market refreshes every hour in real time.
+
+This note intentionally omits randomized-spin products and other gambling-like mechanics.
