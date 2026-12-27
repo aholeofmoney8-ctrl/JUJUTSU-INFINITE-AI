@@ -1,0 +1,12 @@
+Jujutsu Infinite — Six Eyed Calamity
+Source: Public Jujutsu Infinite Trello board.
+
+The Six Eyed Calamity is a siege-style boss unlocked through story progression. After the initial unlock, players can rematch the boss.
+
+The board describes this encounter as best suited to a sizeable group and requiring team coordination, although solo attempts are possible.
+- Starting a fight costs energy; higher difficulties cost more.
+- Each difficulty grants one free attempt every two hours.
+- The raid shop is available before entering the queue and uses raid energy.
+- Completing the fight on different difficulties grants one-time milestone rewards.
+
+This reference intentionally excludes the boss's weapon and equipment drop catalogue.
