@@ -1,0 +1,22 @@
+JUJUTSU INFINITE — NPC SERVICES INDEX
+Source: Public Jujutsu Infinite Trello board.
+
+SANDBOX NPC
+Provides access to Sandbox servers, where players can test Innate Techniques and experiment with character builds.
+
+FUNNY GUY
+Sells emotes for in-game currency. Emotes can be equipped and used from the emote wheel. Hold B to open the emote wheel on supported keyboard controls.
+
+RETRY MAX/DOMAIN NPC
+Allows players to retry certain progression quests related to Maximum or Domain unlock progression if they missed the opportunity previously. The Trello guide lists level and retry-time requirements for the relevant quest.
+
+AWAKENING STORAGE
+Lets players manage awakenings they have already unlocked. Available options can separate ability/passive selections from cosmetic selections. Swapping stored awakenings has an in-game currency cost.
+
+FOCUS TRAINER
+Provides the Advanced Focus Training quest. Completing it unlocks additional skill-tree upgrade nodes and changes Focus-related progression mechanics.
+
+FROST SORCERER
+Provides a questline associated with an Innate Technique progression unlock. The relevant Innate Technique must be equipped to begin the questline.
+
+NPC placement can vary by realm and game updates. Check the in-game map and the Realms and NPC Index knowledge file for the location directory.
