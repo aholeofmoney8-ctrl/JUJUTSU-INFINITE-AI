@@ -1,0 +1,18 @@
+Jujutsu Infinite — Clan Head NPC
+Source: Public Jujutsu Infinite Trello board, Clan Head card.
+URL: https://trello.com/c/QzcTUg6v/101-clan-head
+
+The Clan Head NPC appears at multiple locations throughout Zen Forest and serves as the player's main guide through the main storyline.
+
+The Clan Head also handles Sorcerer Grade promotions. A player must complete the relevant storyline quests before the NPC will allow a grade increase.
+
+Grade promotion checkpoints documented by the card:
+- Grade 4
+- Grade 3
+- Grade 2
+- Grade 1
+- Special Grade
+
+Important distinction: storyline progression is a prerequisite for grade promotion; visiting the NPC alone does not bypass the required quests.
+
+Note: The source card also lists grade-related equipment rewards. Those item details are intentionally not reproduced here.
