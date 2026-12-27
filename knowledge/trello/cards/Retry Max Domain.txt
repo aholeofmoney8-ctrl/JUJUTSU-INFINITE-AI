@@ -1,0 +1,8 @@
+Jujutsu Infinite — Retry Max/Domain NPC
+Source: Public Jujutsu Infinite Trello board.
+
+The Retry NPC is in Zen Forest at Jujutsu High, near the back-right side of the crafting area.
+
+The NPC allows players to retry the questline for the Dimensional Maximum Scroll or Incomplete Domain Expansion if they missed the reward the first time.
+- The retry quest for the Dimensional Maximum Scroll requires level 360 or higher.
+- If the retry quest is failed, it can be attempted again after five minutes.
