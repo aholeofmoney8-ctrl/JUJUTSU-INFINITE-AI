@@ -1,0 +1,24 @@
+Jujutsu Infinite — Menu
+Source: Public Jujutsu Infinite Trello board.
+
+The in-game menu tabs are displayed at the bottom-left of the screen above the health bar.
+
+Main menu areas:
+- Shop: purchase gamepasses and developer products, and redeem game codes.
+- Settings: audio, debug, gameplay, graphics, miscellaneous, and social options.
+- Parties: parties share XP progression. A party can contain up to four players. When another party member defeats an enemy, the other party members receive 20% of the XP that member earned.
+- Inventory: equip owned gear, filter/sort items, and use Sell Mode to sell eligible inventory items.
+- Skills: equip abilities unlocked through skill trees.
+- Stats: view skill trees and purchase build-related skills and passive abilities.
+- Quests: review acquired quests and access the Dailies menu to teleport to daily quests.
+- Map: teleport to zones. On keyboard, J opens the map.
+
+Settings categories and options:
+- Audio: Music Enabled.
+- Debug: Debug Hitbox and Debug UI. Debug UI's extra functions are limited to Sandbox.
+- Gameplay: Auto Buff, Instant Teleport, Manual Focus, Manual Vent, PVP Enabled, Show Max Item Warning, Skip Calamity Intro, and Skip Chest Animation.
+- Graphics: Awakening Cosmetics, Camera Shake Enabled, Disable Color Flashes, Disable Damage Effects, Innate Cosmetics, Low GFX, Show Controls, UI Movement, and Vignette Enabled.
+- Miscellaneous: Manual Focus Mobile, Manual Vent Mobile, Mobile Controls, and Quest Invites Enabled.
+- Social: Duel Invites Enabled, Party Invites Enabled, and Trade Invites Enabled.
+
+The Trello card marks Manual Focus and Manual Focus Mobile descriptions as unknown; do not invent their behavior.
