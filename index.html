@@ -201,9 +201,14 @@ button:focus-visible,textarea:focus-visible,input:focus-visible{
   -webkit-backdrop-filter:blur(16px);
 }
 
-.top-left{display:flex;align-items:center;gap:12px}
+.top-left{display:flex;align-items:center;gap:12px;min-width:0}
 .model-label{font-size:13px;font-weight:650}
-.top-actions{display:flex;gap:8px}
+.top-actions{display:flex;gap:8px;align-items:center}
+.model-switcher{display:flex;flex-direction:column;gap:1px;min-width:130px;margin-right:5px}
+.model-switcher-label{font-size:9px;line-height:1.1;letter-spacing:1.2px;text-transform:uppercase;color:#8d98aa;font-weight:800}
+.model-switcher select{max-width:180px;width:100%;height:28px;padding:2px 24px 2px 8px;border:1px solid #354153;border-radius:8px;background:#151d29;color:#eef2f8;font-size:11px;font-weight:700}
+.model-switcher small{font-size:9px;line-height:1.1;color:#8d98aa;white-space:nowrap}
+@media(max-width:520px){.topbar{padding-left:12px;padding-right:10px}.top-actions{gap:2px}.model-switcher{min-width:105px;margin-right:2px}.model-switcher select{max-width:135px;font-size:10px;padding-left:6px}.top-actions .icon-btn{width:30px;height:34px}.model-label{font-size:12px}}
 
 .icon-btn{
   width:36px;
@@ -917,6 +922,14 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
       </div>
 
       <div class="top-actions">
+        <div class="model-switcher">
+          <label class="model-switcher-label" for="modelSelect">Models</label>
+          <select id="modelSelect" aria-label="Choose AI model">
+            <option value="gpt-oss-120b">GPT-OSS-120B</option>
+            <option value="gemma-4">Gemma 4 26B</option>
+          </select>
+          <small id="modelStatus" aria-live="polite">Checking availability…</small>
+        </div>
         <button class="icon-btn" id="copyReplyBtn" title="Copy latest reply" aria-label="Copy latest reply">⧉</button>
         <button class="icon-btn" id="exportChatBtn" title="Export this chat" aria-label="Export this chat">⇩</button>
         <button class="icon-btn" id="clearBtn" title="Clear current chat" aria-label="Clear current chat">⌫</button>
@@ -1116,6 +1129,10 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
   const API_URL = "https://jji-ai-backend.aholeofmoney8.workers.dev/chat";
 
   const STORAGE_KEY = "jji-ai-conversations-v1";
+  const MODEL_STORAGE_KEY = "jji-ai-selected-model-v1";
+  let selectedModel = localStorage.getItem(MODEL_STORAGE_KEY)==="gemma-4" ? "gemma-4" : "gpt-oss-120b";
+  let modelStatusSnapshot = null;
+  let modelStatusFetchedAt = 0;
   const MAX_HISTORY = 100;
   const SETTINGS_KEY = "jji-ai-settings-v1";
   const DEFAULT_SETTINGS = {theme:"dark",accent:"violet",enterToSend:true,compact:false,textSize:"normal",confirmDelete:true,showTimestamps:false,showAvatars:true,autoScroll:true,reducedMotion:false,showSuggestions:true};
@@ -1592,13 +1609,15 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
       const response=await fetch(API_URL,{
         method:"POST",
         headers:{"Content-Type":"application/json"},
-        body:JSON.stringify({conversationId:c.id,messages:history})
+        body:JSON.stringify({conversationId:c.id,messages:history,model:selectedModel})
       });
       const data=await response.json().catch(()=>({}));
       if(!response.ok){
+        if(data.cooldown){modelStatusSnapshot={models:{[selectedModel]:data.cooldown}};modelStatusFetchedAt=Date.now();renderModelStatus();}
         const details=[data.error,data.details,data.upstreamStatus?"Upstream HTTP "+data.upstreamStatus:null].filter(Boolean).join(" — ");
         throw new Error(details||"Backend returned HTTP "+response.status);
       }
+      if(data.cooldown){modelStatusSnapshot={models:{[selectedModel]:data.cooldown}};modelStatusFetchedAt=Date.now();renderModelStatus();}
       const answer=data.reply||data.response||data.message||data.choices?.[0]?.message?.content;
       if(typeof answer!=="string"||!answer.trim())throw new Error("The backend response did not contain a reply.");
       renderAssistantMarkdown(pending,answer);
@@ -1625,6 +1644,32 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
 
     syncSendButton();
   }
+
+  // MODEL PICKER AND SHARED AVAILABILITY STATUS
+  function renderModelStatus(){
+    const node=$("modelStatus");if(!node)return;
+    const state=modelStatusSnapshot?.models?.[selectedModel];
+    if(!state){node.textContent="Availability status unavailable";return;}
+    if(state.phase==="ready"){node.textContent="Ready · starts on first request";return;}
+    const left=Math.max(0,(state.remainingMs||0)-(Date.now()-modelStatusFetchedAt));
+    const time=String(Math.floor(left/60000)).padStart(2,"0")+":"+String(Math.floor((left%60000)/1000)).padStart(2,"0");
+    node.textContent=state.phase==="cooldown"?"Cooldown · "+time:"Available · "+time;
+  }
+  async function refreshModelStatus(){
+    try{
+      const response=await fetch(API_URL.replace(/\\/chat$/,"/status"),{cache:"no-store"});
+      if(!response.ok)throw new Error("Status request failed");
+      modelStatusSnapshot=await response.json();modelStatusFetchedAt=Date.now();renderModelStatus();
+    }catch(error){$("modelStatus").textContent="Status unavailable";}
+  }
+  $("modelSelect").value=selectedModel;
+  $("modelSelect").onchange=()=>{
+    selectedModel=$("modelSelect").value==="gemma-4"?"gemma-4":"gpt-oss-120b";
+    localStorage.setItem(MODEL_STORAGE_KEY,selectedModel);renderModelStatus();refreshModelStatus();
+  };
+  refreshModelStatus();
+  setInterval(renderModelStatus,1000);
+  setInterval(refreshModelStatus,15000);
 
   // COMPLETION RATE DATA
 
