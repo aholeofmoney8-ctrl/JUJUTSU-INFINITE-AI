@@ -2091,7 +2091,8 @@ body.reduced-motion *,body.reduced-motion *::before,body.reduced-motion *::after
   // before drawing the sidebar, so previous chats survive browser reloads.
   (async()=>{
     chats=await loadChats();
-    activeId=chats[0]?.id || createChat();
+    // Always start in a fresh chat. Saved conversations stay in the sidebar and only open when selected.
+    activeId=createChat();
     applySettings();
     render();
     renderCompletion();
